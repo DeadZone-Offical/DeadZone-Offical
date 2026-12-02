@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T22:57:38.214139Z",
+  "generatedAt": "2026-12-02T23:07:24.714615Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "luming",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_LUMING_A17_CN_20261203.zip",
+      "size": 7768598918,
+      "modifiedAt": "2026-12-02T23:07:06.275Z",
+      "url": "https://pixeldrain.com/u/2URSN1cV"
+    },
     {
       "project": "GamingPlus",
       "codename": "luming",
