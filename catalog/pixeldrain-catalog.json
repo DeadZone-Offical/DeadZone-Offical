@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T20:00:09.443575Z",
+  "generatedAt": "2026-12-02T20:08:12.745423Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "duchamp",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_DUCHAMP_A16_CN_20261202.zip",
+      "size": 6289928258,
+      "modifiedAt": "2026-12-02T20:08:08.021Z",
+      "url": "https://pixeldrain.com/u/SrC3FQey"
+    },
     {
       "project": "GamingPlus",
       "codename": "degas",
