@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T20:10:11.803422Z",
+  "generatedAt": "2026-12-02T20:19:08.095255Z",
   "artifacts": [
     {
       "id": "15qdbRwIgjLB-quplNfBBhsxwiNyUvSfN",
@@ -71,6 +71,28 @@
       "url": "https://drive.google.com/file/d/1RYrSNlEZcq03EKWgoIfiaCMvazMZ0HNr/view?usp=drivesdk"
     },
     {
+      "id": "1x95KH17ZYwq32XIHZayZAt9aPdKhyueH",
+      "path": "Stable/GARNET/OS3/DeadZone_Stable_V2.08_GARNET_OS3.0.306.0.WNRCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "garnet",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_GARNET_OS3.0.306.0.WNRCNXM_ChinaStable-A16.zip",
+      "size": 5581798863,
+      "modifiedAt": "2026-11-30T17:13:21.226000Z",
+      "url": "https://drive.google.com/file/d/1x95KH17ZYwq32XIHZayZAt9aPdKhyueH/view?usp=drivesdk"
+    },
+    {
+      "id": "1ykL-PC0imaVyACze67nhMo6TndP9-W4g",
+      "path": "Stable/ZORN/OS3/DeadZone_Stable_V2.08_ZORN_OS3.0.303.0.WOKTWXM_GlobalStable-A16.zip",
+      "project": "Stable",
+      "codename": "zorn",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_ZORN_OS3.0.303.0.WOKTWXM_GlobalStable-A16.zip",
+      "size": 5493733599,
+      "modifiedAt": "2026-11-30T08:30:22.812000Z",
+      "url": "https://drive.google.com/file/d/1ykL-PC0imaVyACze67nhMo6TndP9-W4g/view?usp=drivesdk"
+    },
+    {
       "id": "1mIM6Z4tIrXOnsXarfG3dRUo_F-gIh_ZB",
       "path": "Stable/HOUJI/OS3/DeadZone_Stable_V2.08_HOUJI_OS3.0.307.0.WNCCNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -104,6 +126,39 @@
       "url": "https://drive.google.com/file/d/16PXdO3fyberPFdAAPMoi8mnvSN4idJHh/view?usp=drivesdk"
     },
     {
+      "id": "1mS1hpqFi8EyO78qjCyO9ujK9jwsy2bxS",
+      "path": "Stable/ONYX/OS3/DeadZone_Stable_V2.08_ONYX_OS3.0.306.0.WOLCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "onyx",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_ONYX_OS3.0.306.0.WOLCNXM_ChinaStable-A16.zip",
+      "size": 7544736182,
+      "modifiedAt": "2026-11-28T20:57:47.099000Z",
+      "url": "https://drive.google.com/file/d/1mS1hpqFi8EyO78qjCyO9ujK9jwsy2bxS/view?usp=drivesdk"
+    },
+    {
+      "id": "1L0CyC0edcoQXoFRJCNEUA53JtrcEbOEW",
+      "path": "Stable/MYRON/OS3/DeadZone_Stable_V2.08_MYRON_OS3.0.310.0.WPMCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "myron",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_MYRON_OS3.0.310.0.WPMCNXM_ChinaStable-A16.zip",
+      "size": 9059260672,
+      "modifiedAt": "2026-11-28T20:37:38.742000Z",
+      "url": "https://drive.google.com/file/d/1L0CyC0edcoQXoFRJCNEUA53JtrcEbOEW/view?usp=drivesdk"
+    },
+    {
+      "id": "1g9YttjNcM9P5_iDArZtOS-mOgeUxjdl-",
+      "path": "Stable/MADRID/OS4/DeadZone_Stable_V2.08_MADRID_OS4.0.29.0.XEOCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "madrid",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_MADRID_OS4.0.29.0.XEOCNXM_ChinaStable-A17.zip",
+      "size": 11758187120,
+      "modifiedAt": "2026-11-28T20:21:46.640000Z",
+      "url": "https://drive.google.com/file/d/1g9YttjNcM9P5_iDArZtOS-mOgeUxjdl-/view?usp=drivesdk"
+    },
+    {
       "id": "11Ds_HOiX1D9zUGuEJl7eshHIfd1yz6t1",
       "path": "Stable/LUMING/OS3/DeadZone_Stable_V2.08_LUMING_OS3.0.303.0.WOICNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -124,6 +179,17 @@
       "size": 6354780313,
       "modifiedAt": "2026-11-28T19:37:53.855000Z",
       "url": "https://drive.google.com/file/d/1c0UimRpf77CznPQOE8duTqXCGNxcQOu8/view?usp=drivesdk"
+    },
+    {
+      "id": "12rFq_OMe6cPyHozDZTMP1Hn2rzXin5hw",
+      "path": "Stable/MIRO/OS4/DeadZone_Stable_V2.08_MIRO_OS4.0.1.0.XOMMIXM_GlobalStable-A17.zip",
+      "project": "Stable",
+      "codename": "miro",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_MIRO_OS4.0.1.0.XOMMIXM_GlobalStable-A17.zip",
+      "size": 7210567235,
+      "modifiedAt": "2026-11-28T19:37:50.829000Z",
+      "url": "https://drive.google.com/file/d/12rFq_OMe6cPyHozDZTMP1Hn2rzXin5hw/view?usp=drivesdk"
     },
     {
       "id": "1wxjB2L-DduuRWjnLe8TM4lJxMtipka85",
@@ -157,6 +223,28 @@
       "size": 6212465208,
       "modifiedAt": "2026-11-28T18:34:52.799000Z",
       "url": "https://drive.google.com/file/d/1-C9TTioMWSLuR7U2pWF47FCVYcxcCkIK/view?usp=drivesdk"
+    },
+    {
+      "id": "19bqf5nn8qwY0kABaf2tnjpBGyGR9UgvD",
+      "path": "Stable/FLOURITE/OS3/DeadZone_Stable_V2.08_FLOURITE_OS3.0.318.0.WPRCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "flourite",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_FLOURITE_OS3.0.318.0.WPRCNXM_ChinaStable-A16.zip",
+      "size": 6406188351,
+      "modifiedAt": "2026-11-28T18:04:44.633000Z",
+      "url": "https://drive.google.com/file/d/19bqf5nn8qwY0kABaf2tnjpBGyGR9UgvD/view?usp=drivesdk"
+    },
+    {
+      "id": "1kKH7_K_PPpmhx4dEC8D2coD6aBIfABUY",
+      "path": "Stable/FLOURITE/OS2/DeadZone_Stable_V2.08_FLOURITE_OS2.0.209.0.VPRCNXM_ChinaStable-A15.zip",
+      "project": "Stable",
+      "codename": "flourite",
+      "os": "OS2",
+      "name": "DeadZone_Stable_V2.08_FLOURITE_OS2.0.209.0.VPRCNXM_ChinaStable-A15.zip",
+      "size": 6110590648,
+      "modifiedAt": "2026-11-28T18:02:44.514000Z",
+      "url": "https://drive.google.com/file/d/1kKH7_K_PPpmhx4dEC8D2coD6aBIfABUY/view?usp=drivesdk"
     },
     {
       "id": "1VLOIuXlQhP0fWJ9e3HeOdQgIqIVm1_wx",
@@ -201,7 +289,18 @@
       "size": 9063539341,
       "modifiedAt": "2026-11-28T16:49:53.725000Z",
       "url": "https://drive.google.com/file/d/1GbaxuIbBdYGQ-KenIjezruiCFW_8W8mg/view?usp=drivesdk"
+    },
+    {
+      "id": "17ct1iDSZAU5BY1XEWF9EbR5NBIefLex_",
+      "path": "Stable/ZIRCON/OS3/DeadZone_Stable_V2.08_ZIRCON_OS3.0.301.0.WNOMIXM_GlobalStable-A16.zip",
+      "project": "Stable",
+      "codename": "zircon",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_ZIRCON_OS3.0.301.0.WNOMIXM_GlobalStable-A16.zip",
+      "size": 5672928242,
+      "modifiedAt": "2026-11-28T11:42:59.800000Z",
+      "url": "https://drive.google.com/file/d/17ct1iDSZAU5BY1XEWF9EbR5NBIefLex_/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "048b7021b55e1e77bbe2ab78d04c0d3cbb2c9a1d4cc4d97448eed1e008dae2124"
+  "scanAfter": "077aa6d3178351275af8f49ce7f92787315453b39e0a588d7d593a3058bcd7c77"
 }
