@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T19:40:04.459824Z",
+  "generatedAt": "2026-12-02T19:42:00.641076Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "daumier",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_DAUMIER_A14_CN_20261202.zip",
+      "size": 5212073359,
+      "modifiedAt": "2026-12-02T19:41:40.344Z",
+      "url": "https://pixeldrain.com/u/ji6QypzG"
+    },
     {
       "project": "GamingPlus",
       "codename": "cupid",
