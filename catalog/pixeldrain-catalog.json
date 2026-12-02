@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T21:39:17.156904Z",
+  "generatedAt": "2026-12-02T21:50:14.879341Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_HOUJI_A15_CN_20261202.zip",
+      "size": 6205618240,
+      "modifiedAt": "2026-12-02T21:49:57.581Z",
+      "url": "https://pixeldrain.com/u/i5cKzWGP"
+    },
     {
       "project": "GamingPlus",
       "codename": "goku",
