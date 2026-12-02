@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T22:17:15.546930Z",
+  "generatedAt": "2026-12-02T22:25:17.112172Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "kunzite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_KUNZITE_A15_CN_20261203.zip",
+      "size": 4497980371,
+      "modifiedAt": "2026-12-02T22:24:59.150Z",
+      "url": "https://pixeldrain.com/u/nv67LrXv"
+    },
     {
       "project": "GamingPlus",
       "codename": "kunzite",
