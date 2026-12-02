@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T21:31:08.858669Z",
+  "generatedAt": "2026-12-02T21:35:09.618118Z",
   "artifacts": [
+    {
+      "id": "1IshVLtmFsH4OGvFrIDIL04VH_eLcQpYe",
+      "path": "GamingPlus/goku/OS3/DeadZone_GamingPlus_V1.1_GOKU_A16_CN_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "goku",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_GOKU_A16_CN_20261202.zip",
+      "size": 7066109166,
+      "modifiedAt": "2026-12-02T21:33:48.524000Z",
+      "url": "https://drive.google.com/file/d/1IshVLtmFsH4OGvFrIDIL04VH_eLcQpYe/view?usp=drivesdk"
+    },
     {
       "id": "1Z-9OvKfVTdlWDjifgO3PdvurTnYimECK",
       "path": "GamingPlus/flourite/OS2/DeadZone_GamingPlus_V1.1_FLOURITE_A15_CN_20261202.zip",
@@ -80,6 +91,17 @@
       "size": 4432561439,
       "modifiedAt": "2026-12-02T20:23:45.273000Z",
       "url": "https://drive.google.com/file/d/1Ew-D-sV7eKisC2Z7HlTDa69O0NFEn0n4/view?usp=drivesdk"
+    },
+    {
+      "id": "1x2mryw2exJLz0lYUdNQQd3UMMpMTxTQq",
+      "path": "GamingPlus/elish/OS1/DeadZone_GamingPlus_V1.1_ELISH_A13_CN_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "elish",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_ELISH_A13_CN_20261202.zip",
+      "size": 3876495679,
+      "modifiedAt": "2026-12-02T20:23:45.025000Z",
+      "url": "https://drive.google.com/file/d/1x2mryw2exJLz0lYUdNQQd3UMMpMTxTQq/view?usp=drivesdk"
     },
     {
       "id": "1rPNM8KXG3NeO78E26XFYZZcxTguaSlGs",
@@ -234,6 +256,17 @@
       "size": 7017453073,
       "modifiedAt": "2026-12-02T16:57:37.731000Z",
       "url": "https://drive.google.com/file/d/1Ek1dVCr2kpmNXaiWBqlfexTE-xzb4ESn/view?usp=drivesdk"
+    },
+    {
+      "id": "131BWsI7OZ5VmsTlOcnuazfRCOUGaIEZC",
+      "path": "GamingPlus/annibale/OS3/DeadZone_GamingPlus_V1.1_ANNIBALE_A16_CN_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "annibale",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_ANNIBALE_A16_CN_20261202.zip",
+      "size": 8161657318,
+      "modifiedAt": "2026-12-02T16:34:38.802000Z",
+      "url": "https://drive.google.com/file/d/131BWsI7OZ5VmsTlOcnuazfRCOUGaIEZC/view?usp=drivesdk"
     },
     {
       "id": "1EA4-nuBUhJ69p8_KKrr0ZrfSAGMz-oXV",
@@ -885,6 +918,17 @@
       "url": "https://drive.google.com/file/d/1f3kP-0ShXsfI29BvGV6gWzCcfECJB09T/view?usp=drivesdk"
     },
     {
+      "id": "1j0t2oqJ-gemKhJUrSLIQ_4CIfolTwo9p",
+      "path": "Port/REDWOOD/OS3/DeadZone_Port_V1.06_REDWOOD_OS3.0.307.0.WPREUXM_EEAStable-A16.zip",
+      "project": "Port",
+      "codename": "redwood",
+      "os": "OS3",
+      "name": "DeadZone_Port_V1.06_REDWOOD_OS3.0.307.0.WPREUXM_EEAStable-A16.zip",
+      "size": 9449254994,
+      "modifiedAt": "2026-11-27T23:48:38.648000Z",
+      "url": "https://drive.google.com/file/d/1j0t2oqJ-gemKhJUrSLIQ_4CIfolTwo9p/view?usp=drivesdk"
+    },
+    {
       "id": "1XZva9lz8MuSsFaONgiz0kqKBbHVtqS5g",
       "path": "Port/SAPPHIRE/OS3/DeadZone_Port_V1.06_SAPPHIRE_OS3.0.303.0.WNREUXM_GlobalStable-A16.zip",
       "project": "Port",
@@ -1028,6 +1072,17 @@
       "url": "https://drive.google.com/file/d/14_74tyfkpsn_K5GVCqh5f05oiggY8BDq/view?usp=drivesdk"
     },
     {
+      "id": "1LeOJAk0LDs-BgxU-bNXOHhK9WEugYHxT",
+      "path": "Port/FIRE/OS4/DeadZone_Port_V1.06_FIRE_OS4.0.3.0.XPTCNXM_GlobalStable-A17.zip",
+      "project": "Port",
+      "codename": "fire",
+      "os": "OS4",
+      "name": "DeadZone_Port_V1.06_FIRE_OS4.0.3.0.XPTCNXM_GlobalStable-A17.zip",
+      "size": 9916529647,
+      "modifiedAt": "2026-11-26T02:48:33.679000Z",
+      "url": "https://drive.google.com/file/d/1LeOJAk0LDs-BgxU-bNXOHhK9WEugYHxT/view?usp=drivesdk"
+    },
+    {
       "id": "167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ",
       "path": "Port/FIRE/OS4/DeadZone_Port_V1.06_FIRE_OS4.0.6.0.XPSMIXM_IndiaStable-A17.zip",
       "project": "Port",
@@ -1039,5 +1094,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1c820904f9ddf302645000fb5cc9f9decbb8a6fa22d390e90a3e6fac76c08edc6"
+  "scanAfter": "1fa05a24d2e9d20598cf1df290c322587e6895dfafe531c114eb93d6c34f73377"
 }
