@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T19:42:00.641076Z",
+  "generatedAt": "2026-12-02T19:44:09.665793Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "dada",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_DADA_A16_CN_20261202.zip",
+      "size": 8285325548,
+      "modifiedAt": "2026-12-02T19:44:09.198Z",
+      "url": "https://pixeldrain.com/u/zT8j3Tnt"
+    },
     {
       "project": "GamingPlus",
       "codename": "daumier",
