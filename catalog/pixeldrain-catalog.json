@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T21:29:38.588591Z",
+  "generatedAt": "2026-12-02T21:38:34.278350Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "haotian",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_HAOTIAN_A15_CN_20261202.zip",
+      "size": 7510261700,
+      "modifiedAt": "2026-12-02T21:38:13.002Z",
+      "url": "https://pixeldrain.com/u/g7SrT6Xp"
+    },
     {
       "project": "GamingPlus",
       "codename": "haydn",
