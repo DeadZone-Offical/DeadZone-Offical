@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T20:26:02.794029Z",
+  "generatedAt": "2026-12-02T20:36:32.203805Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "fire",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_FIRE_A15_EU_20261202.zip",
+      "size": 3718518086,
+      "modifiedAt": "2026-12-02T20:36:14.788Z",
+      "url": "https://pixeldrain.com/u/Sa46mof1"
+    },
     {
       "project": "GamingPlus",
       "codename": "earth",
