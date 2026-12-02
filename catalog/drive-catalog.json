@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T21:58:12.723555Z",
+  "generatedAt": "2026-12-02T22:17:09.812843Z",
   "artifacts": [
     {
       "id": "1IshVLtmFsH4OGvFrIDIL04VH_eLcQpYe",
@@ -665,6 +665,17 @@
       "url": "https://drive.google.com/file/d/1g9YttjNcM9P5_iDArZtOS-mOgeUxjdl-/view?usp=drivesdk"
     },
     {
+      "id": "182xUf2f7tLsC3aGuONJlrf6C2v9fBzKS",
+      "path": "Stable/MIRO/OS3/DeadZone_Stable_V2.08_MIRO_OS3.0.305.0.WOMCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "miro",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_MIRO_OS3.0.305.0.WOMCNXM_ChinaStable-A16.zip",
+      "size": 8080143746,
+      "modifiedAt": "2026-11-28T20:06:29.987000Z",
+      "url": "https://drive.google.com/file/d/182xUf2f7tLsC3aGuONJlrf6C2v9fBzKS/view?usp=drivesdk"
+    },
+    {
       "id": "1BawkizmOhD96XMxgi2aJ05MVHVjEFNVu",
       "path": "Stable/MAYFLY/OS3/DeadZone_Stable_V2.08_MAYFLY_OS3.0.3.0.VLTCNXM_ChinaStable-A15.zip",
       "project": "Stable",
@@ -806,6 +817,17 @@
       "size": 9078081454,
       "modifiedAt": "2026-11-28T18:13:57.546000Z",
       "url": "https://drive.google.com/file/d/1HalPV3uyPu4xdN_8vtf8ETKYXaMlOcwE/view?usp=drivesdk"
+    },
+    {
+      "id": "1VS-9x1M8XinSq6gleisLdH36uetSmGGY",
+      "path": "Stable/PERIDOT/OS3/DeadZone_Stable_V2.08_PERIDOT_OS3.0.305.0.WNPCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "peridot",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_PERIDOT_OS3.0.305.0.WNPCNXM_ChinaStable-A16.zip",
+      "size": 6183399452,
+      "modifiedAt": "2026-11-28T18:09:51.219000Z",
+      "url": "https://drive.google.com/file/d/1VS-9x1M8XinSq6gleisLdH36uetSmGGY/view?usp=drivesdk"
     },
     {
       "id": "19bqf5nn8qwY0kABaf2tnjpBGyGR9UgvD",
@@ -1149,5 +1171,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "091f7517411793115b99d946de685d85c2631324d4661d08a00c121d7bacc6d51"
+  "scanAfter": "09be51bce757526a4e3ceeb9f5018109da5649bc8d655168200a1706fbc508dd8"
 }
