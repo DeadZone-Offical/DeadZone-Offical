@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T20:37:46.476512Z",
+  "generatedAt": "2026-12-02T20:52:11.206604Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "flare",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_FLARE_A15_TR_20261202.zip",
+      "size": 3647738437,
+      "modifiedAt": "2026-12-02T20:51:49.613Z",
+      "url": "https://pixeldrain.com/u/uwjCfPNZ"
+    },
     {
       "project": "GamingPlus",
       "codename": "emerald",
