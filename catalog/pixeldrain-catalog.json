@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T20:24:04.331242Z",
+  "generatedAt": "2026-12-02T20:26:02.794029Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "earth",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_EARTH_A14_CN_20261202.zip",
+      "size": 3516932193,
+      "modifiedAt": "2026-12-02T20:25:43.239Z",
+      "url": "https://pixeldrain.com/u/wyfQtxsg"
+    },
     {
       "project": "GamingPlus",
       "codename": "degas",
