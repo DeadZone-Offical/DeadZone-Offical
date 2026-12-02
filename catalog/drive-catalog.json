@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T20:32:08.344756Z",
+  "generatedAt": "2026-12-02T20:43:09.968420Z",
   "artifacts": [
     {
       "id": "15qdbRwIgjLB-quplNfBBhsxwiNyUvSfN",
@@ -269,6 +269,17 @@
       "url": "https://drive.google.com/file/d/11Ds_HOiX1D9zUGuEJl7eshHIfd1yz6t1/view?usp=drivesdk"
     },
     {
+      "id": "1vN9NXXF8vHkmBQhUwtz-PQfXVrp1zm-D",
+      "path": "Stable/MARBLE/OS3/DeadZone_Stable_V2.08_MARBLE_OS3.0.4.0.VMRCNXM_ChinaStable-A15.zip",
+      "project": "Stable",
+      "codename": "marble",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_MARBLE_OS3.0.4.0.VMRCNXM_ChinaStable-A15.zip",
+      "size": 5588601073,
+      "modifiedAt": "2026-11-28T19:38:51.415000Z",
+      "url": "https://drive.google.com/file/d/1vN9NXXF8vHkmBQhUwtz-PQfXVrp1zm-D/view?usp=drivesdk"
+    },
+    {
       "id": "1c0UimRpf77CznPQOE8duTqXCGNxcQOu8",
       "path": "Stable/MANET/OS3/DeadZone_Stable_V2.08_MANET_OS3.0.306.0.WNMCNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -423,6 +434,17 @@
       "url": "https://drive.google.com/file/d/1talkgXERJMBeqlp2RbdVr31Vpr145mA6/view?usp=drivesdk"
     },
     {
+      "id": "1UYa-b0ZC_PMKtuS-wpz1_LlNCiKBzunN",
+      "path": "Stable/DADA/OS4/DeadZone_Stable_V2.08_DADA_OS4.0.4.0.XOCCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "dada",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_DADA_OS4.0.4.0.XOCCNXM_ChinaStable-A17.zip",
+      "size": 8678589360,
+      "modifiedAt": "2026-11-28T17:18:48.772000Z",
+      "url": "https://drive.google.com/file/d/1UYa-b0ZC_PMKtuS-wpz1_LlNCiKBzunN/view?usp=drivesdk"
+    },
+    {
       "id": "1IXmr-WnWkPb_VkJxpE9buf_eChZmVrso",
       "path": "Stable/BIXI/OS4/DeadZone_Stable_V2.08_BIXI_OS4.0.4.0.XOHCNXM_ChinaStable-A17.zip",
       "project": "Stable",
@@ -432,6 +454,17 @@
       "size": 8850581850,
       "modifiedAt": "2026-11-28T17:04:46.170000Z",
       "url": "https://drive.google.com/file/d/1IXmr-WnWkPb_VkJxpE9buf_eChZmVrso/view?usp=drivesdk"
+    },
+    {
+      "id": "1ikUJ1vGWAeiUxizNXh19b05-JUfxSfBR",
+      "path": "Stable/ANNIBALE/OS4/DeadZone_Stable_V2.08_ANNIBALE_OS4.0.6.0.XPKCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "annibale",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ANNIBALE_OS4.0.6.0.XPKCNXM_ChinaStable-A17.zip",
+      "size": 8613196149,
+      "modifiedAt": "2026-11-28T16:51:39.006000Z",
+      "url": "https://drive.google.com/file/d/1ikUJ1vGWAeiUxizNXh19b05-JUfxSfBR/view?usp=drivesdk"
     },
     {
       "id": "1GbaxuIbBdYGQ-KenIjezruiCFW_8W8mg",
@@ -467,5 +500,5 @@
       "url": "https://drive.google.com/file/d/1f3kP-0ShXsfI29BvGV6gWzCcfECJB09T/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "0bc1d840daa30cd5cffc73bd5d433efbaff24d3710bfc7851993a69df06ededd0"
+  "scanAfter": "0c662de9cf72bfeabb14ff772510d0fdc500950e42fb0ee23aadcb0548c7d728f"
 }
