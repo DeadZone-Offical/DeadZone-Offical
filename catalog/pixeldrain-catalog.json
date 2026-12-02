@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T19:28:17.609679Z",
+  "generatedAt": "2026-12-02T19:29:54.241210Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "dagu",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_DAGU_A14_CN_20261202.zip",
+      "size": 4242100506,
+      "modifiedAt": "2026-12-02T19:29:32.148Z",
+      "url": "https://pixeldrain.com/u/uwGMYhEj"
+    },
     {
       "project": "GamingPlus",
       "codename": "dagu",
