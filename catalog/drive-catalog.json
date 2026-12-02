@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T21:19:11.593078Z",
+  "generatedAt": "2026-12-02T21:31:08.858669Z",
   "artifacts": [
     {
       "id": "1Z-9OvKfVTdlWDjifgO3PdvurTnYimECK",
@@ -25,6 +25,17 @@
       "size": 3013706346,
       "modifiedAt": "2026-12-02T20:48:47.281000Z",
       "url": "https://drive.google.com/file/d/1ERy3FX_oeDyUVzNnkTm16io9ukwRJoCD/view?usp=drivesdk"
+    },
+    {
+      "id": "1Sl_pSucQ-HuXIwyh67ULpAdIAGowF9f4",
+      "path": "GamingPlus/flare/OS3/DeadZone_GamingPlus_V1.1_FLARE_A16_GL_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "flare",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_FLARE_A16_GL_20261202.zip",
+      "size": 3947127075,
+      "modifiedAt": "2026-12-02T20:46:33.393000Z",
+      "url": "https://drive.google.com/file/d/1Sl_pSucQ-HuXIwyh67ULpAdIAGowF9f4/view?usp=drivesdk"
     },
     {
       "id": "1L8UwTs1b06fvTpbc8K7-gRC7h0thMNjK",
@@ -146,6 +157,17 @@
       "size": 5257228938,
       "modifiedAt": "2026-12-02T18:48:37.429000Z",
       "url": "https://drive.google.com/file/d/1QxkBG5SsHj4DbUIG8mH8sJcyoUayQgXA/view?usp=drivesdk"
+    },
+    {
+      "id": "1uoiApcFlbSOKdKMcbSuN004sO4pcZP0g",
+      "path": "GamingPlus/charoite/OS2/DeadZone_GamingPlus_V1.1_CHAROITE_A15_RU_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "charoite",
+      "os": "OS2",
+      "name": "DeadZone_GamingPlus_V1.1_CHAROITE_A15_RU_20261202.zip",
+      "size": 4227139259,
+      "modifiedAt": "2026-12-02T18:39:46.713000Z",
+      "url": "https://drive.google.com/file/d/1uoiApcFlbSOKdKMcbSuN004sO4pcZP0g/view?usp=drivesdk"
     },
     {
       "id": "1B9WDepYSSrvcHHLDiLUhPOezDycuIN-C",
@@ -410,6 +432,17 @@
       "size": 14964831449,
       "modifiedAt": "2026-11-29T21:22:28.366000Z",
       "url": "https://drive.google.com/file/d/1JY0mU45Rl4elu7D2b4VJx4KWp8fiyHhp/view?usp=drivesdk"
+    },
+    {
+      "id": "19U9-61bTn_zyPcheIUp0mkFC2pz3mPRD",
+      "path": "Port/RODIN/OS4/DeadZone_Port_V1.06_RODIN_OS4.0.8.0.XPTEUXM_GlobalStable-A17.zip",
+      "project": "Port",
+      "codename": "rodin",
+      "os": "OS4",
+      "name": "DeadZone_Port_V1.06_RODIN_OS4.0.8.0.XPTEUXM_GlobalStable-A17.zip",
+      "size": 12098481202,
+      "modifiedAt": "2026-11-29T21:16:48.746000Z",
+      "url": "https://drive.google.com/file/d/19U9-61bTn_zyPcheIUp0mkFC2pz3mPRD/view?usp=drivesdk"
     },
     {
       "id": "1IQK49nmTnzXvItAzK3n4U4GHYn96JzLW",
@@ -907,6 +940,17 @@
       "url": "https://drive.google.com/file/d/1cauLFLVJjVRmeXaAsf0M6C3l7B-87YSF/view?usp=drivesdk"
     },
     {
+      "id": "1bjg-NrrFFoxWPvIUabFh2nKrTATHauCP",
+      "path": "Port/FIRE/OS4/DeadZone_Port_V1.06_FIRE_OS4.0.8.0.XBNMIXM_IndiaStable-A17.zip",
+      "project": "Port",
+      "codename": "fire",
+      "os": "OS4",
+      "name": "DeadZone_Port_V1.06_FIRE_OS4.0.8.0.XBNMIXM_IndiaStable-A17.zip",
+      "size": 9916518586,
+      "modifiedAt": "2026-11-27T12:52:47.084000Z",
+      "url": "https://drive.google.com/file/d/1bjg-NrrFFoxWPvIUabFh2nKrTATHauCP/view?usp=drivesdk"
+    },
+    {
       "id": "1jJ5xzaAYL5_imBrsnazSniYTxATg4L39",
       "path": "Port/GARNET/OS4/DeadZone_Port_V1.06_GARNET_OS4.0.8.0.XPREUXM_ChinaStable-A17.zip",
       "project": "Port",
@@ -973,6 +1017,17 @@
       "url": "https://drive.google.com/file/d/1aLKY4P4fzMbEhzsPq6BKmaXpdoVIjHV0/view?usp=drivesdk"
     },
     {
+      "id": "14_74tyfkpsn_K5GVCqh5f05oiggY8BDq",
+      "path": "Port/DUCHAMP/OS4/DeadZone_Port_V1.06_DUCHAMP_OS4.0.4.0.XOEEUXM_EEAStable-A17.zip",
+      "project": "Port",
+      "codename": "duchamp",
+      "os": "OS4",
+      "name": "DeadZone_Port_V1.06_DUCHAMP_OS4.0.4.0.XOEEUXM_EEAStable-A17.zip",
+      "size": 9951742033,
+      "modifiedAt": "2026-11-26T03:06:42.832000Z",
+      "url": "https://drive.google.com/file/d/14_74tyfkpsn_K5GVCqh5f05oiggY8BDq/view?usp=drivesdk"
+    },
+    {
       "id": "167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ",
       "path": "Port/FIRE/OS4/DeadZone_Port_V1.06_FIRE_OS4.0.6.0.XPSMIXM_IndiaStable-A17.zip",
       "project": "Port",
@@ -984,5 +1039,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1b13b0e105eb4e8908a387728ee726f9e2e036bcb3aa0582adc3647e0ca523743"
+  "scanAfter": "1c820904f9ddf302645000fb5cc9f9decbb8a6fa22d390e90a3e6fac76c08edc6"
 }
