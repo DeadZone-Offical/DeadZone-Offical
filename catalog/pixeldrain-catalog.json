@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T22:40:41.511924Z",
+  "generatedAt": "2026-12-02T22:48:36.319158Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "liuqin",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_LIUQIN_A14_CN_20261203.zip",
+      "size": 4894227279,
+      "modifiedAt": "2026-12-02T22:48:15.355Z",
+      "url": "https://pixeldrain.com/u/wM1GdTW9"
+    },
     {
       "project": "GamingPlus",
       "codename": "leedsa",
