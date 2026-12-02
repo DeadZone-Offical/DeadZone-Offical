@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T23:19:58.477200Z",
+  "generatedAt": "2026-12-02T23:28:03.339027Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "marble",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MARBLE_A15_CN_20261203.zip",
+      "size": 5505703196,
+      "modifiedAt": "2026-12-02T23:27:44.919Z",
+      "url": "https://pixeldrain.com/u/wKhgnZ6u"
+    },
     {
       "project": "GamingPlus",
       "codename": "manet",
