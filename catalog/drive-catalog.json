@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T20:02:09.881406Z",
+  "generatedAt": "2026-12-02T20:10:11.803422Z",
   "artifacts": [
     {
       "id": "15qdbRwIgjLB-quplNfBBhsxwiNyUvSfN",
@@ -38,6 +38,28 @@
       "url": "https://drive.google.com/file/d/1SYJkliOh2GrL_kr89I5uOaKH7M-8rdcM/view?usp=drivesdk"
     },
     {
+      "id": "1AnmQzpbvK1Be4GCis1DUWM52eL0c5ZYk",
+      "path": "Stable/PISSARRO/OS1/DeadZone_Stable_V2.08_PISSARRO_OS1.0.9.0.TKTTWXM_GlobalStable-A13.zip",
+      "project": "Stable",
+      "codename": "pissarro",
+      "os": "OS1",
+      "name": "DeadZone_Stable_V2.08_PISSARRO_OS1.0.9.0.TKTTWXM_GlobalStable-A13.zip",
+      "size": 3406879913,
+      "modifiedAt": "2026-12-02T11:49:47.077000Z",
+      "url": "https://drive.google.com/file/d/1AnmQzpbvK1Be4GCis1DUWM52eL0c5ZYk/view?usp=drivesdk"
+    },
+    {
+      "id": "1cfJYxgNiTAmDUK3W4z5G5dLHk42nVBA2",
+      "path": "Stable/PISSARRO/OS1/DeadZone_Stable_V2.08_PISSARRO_OS1.0.12.0.TKTTWXM_GlobalStable-A13.zip",
+      "project": "Stable",
+      "codename": "pissarro",
+      "os": "OS1",
+      "name": "DeadZone_Stable_V2.08_PISSARRO_OS1.0.12.0.TKTTWXM_GlobalStable-A13.zip",
+      "size": 3404114467,
+      "modifiedAt": "2026-12-02T07:00:48.477000Z",
+      "url": "https://drive.google.com/file/d/1cfJYxgNiTAmDUK3W4z5G5dLHk42nVBA2/view?usp=drivesdk"
+    },
+    {
       "id": "1RYrSNlEZcq03EKWgoIfiaCMvazMZ0HNr",
       "path": "Stable/MIRO/OS4/DeadZone_Stable_V2.08_MIRO_OS4.0.4.0.XOMCNXM_ChinaStable-A17.zip",
       "project": "Stable",
@@ -60,6 +82,28 @@
       "url": "https://drive.google.com/file/d/1mIM6Z4tIrXOnsXarfG3dRUo_F-gIh_ZB/view?usp=drivesdk"
     },
     {
+      "id": "1DjkqqRttfmY8Q5qQr3DchDeJwh90xYBc",
+      "path": "Stable/VERMEER/OS3/DeadZone_Stable_V2.08_VERMEER_OS3.0.308.0.WNKCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "vermeer",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_VERMEER_OS3.0.308.0.WNKCNXM_ChinaStable-A16.zip",
+      "size": 6771999013,
+      "modifiedAt": "2026-11-28T22:49:46.141000Z",
+      "url": "https://drive.google.com/file/d/1DjkqqRttfmY8Q5qQr3DchDeJwh90xYBc/view?usp=drivesdk"
+    },
+    {
+      "id": "16PXdO3fyberPFdAAPMoi8mnvSN4idJHh",
+      "path": "Stable/SOCRATES/OS3/DeadZone_Stable_V2.08_SOCRATES_OS3.0.304.0.WMKCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "socrates",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_SOCRATES_OS3.0.304.0.WMKCNXM_ChinaStable-A16.zip",
+      "size": 6283691571,
+      "modifiedAt": "2026-11-28T21:55:50.866000Z",
+      "url": "https://drive.google.com/file/d/16PXdO3fyberPFdAAPMoi8mnvSN4idJHh/view?usp=drivesdk"
+    },
+    {
       "id": "11Ds_HOiX1D9zUGuEJl7eshHIfd1yz6t1",
       "path": "Stable/LUMING/OS3/DeadZone_Stable_V2.08_LUMING_OS3.0.303.0.WOICNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -69,6 +113,28 @@
       "size": 7588582919,
       "modifiedAt": "2026-11-28T19:46:27.487000Z",
       "url": "https://drive.google.com/file/d/11Ds_HOiX1D9zUGuEJl7eshHIfd1yz6t1/view?usp=drivesdk"
+    },
+    {
+      "id": "1c0UimRpf77CznPQOE8duTqXCGNxcQOu8",
+      "path": "Stable/MANET/OS3/DeadZone_Stable_V2.08_MANET_OS3.0.306.0.WNMCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "manet",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_MANET_OS3.0.306.0.WNMCNXM_ChinaStable-A16.zip",
+      "size": 6354780313,
+      "modifiedAt": "2026-11-28T19:37:53.855000Z",
+      "url": "https://drive.google.com/file/d/1c0UimRpf77CznPQOE8duTqXCGNxcQOu8/view?usp=drivesdk"
+    },
+    {
+      "id": "1wxjB2L-DduuRWjnLe8TM4lJxMtipka85",
+      "path": "Stable/HONGKONG/OS4/DeadZone_Stable_V2.08_HONGKONG_OS4.0.29.0.XFRCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "hongkong",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_HONGKONG_OS4.0.29.0.XFRCNXM_ChinaStable-A17.zip",
+      "size": 11609526221,
+      "modifiedAt": "2026-11-28T18:59:37.227000Z",
+      "url": "https://drive.google.com/file/d/1wxjB2L-DduuRWjnLe8TM4lJxMtipka85/view?usp=drivesdk"
     },
     {
       "id": "1FTNgBQl7UjIn3D1RhLVd7hgY5_jJnzSS",
@@ -115,6 +181,17 @@
       "url": "https://drive.google.com/file/d/1Y7tbJ4TS0wwGYqf3A1dMnzpzQkQNGpt3/view?usp=drivesdk"
     },
     {
+      "id": "1IXmr-WnWkPb_VkJxpE9buf_eChZmVrso",
+      "path": "Stable/BIXI/OS4/DeadZone_Stable_V2.08_BIXI_OS4.0.4.0.XOHCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "bixi",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_BIXI_OS4.0.4.0.XOHCNXM_ChinaStable-A17.zip",
+      "size": 8850581850,
+      "modifiedAt": "2026-11-28T17:04:46.170000Z",
+      "url": "https://drive.google.com/file/d/1IXmr-WnWkPb_VkJxpE9buf_eChZmVrso/view?usp=drivesdk"
+    },
+    {
       "id": "1GbaxuIbBdYGQ-KenIjezruiCFW_8W8mg",
       "path": "Stable/ATHENS/OS4/DeadZone_Stable_V2.08_ATHENS_OS4.0.6.0.XPICNXM_ChinaStable-A17.zip",
       "project": "Stable",
@@ -126,5 +203,5 @@
       "url": "https://drive.google.com/file/d/1GbaxuIbBdYGQ-KenIjezruiCFW_8W8mg/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "01ca4f0ca6f57e0f0f984a4a3c2554dc4ceee626eff8b5bd7997e73e1856e0701"
+  "scanAfter": "048b7021b55e1e77bbe2ab78d04c0d3cbb2c9a1d4cc4d97448eed1e008dae2124"
 }
