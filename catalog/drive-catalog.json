@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T21:35:09.618118Z",
+  "generatedAt": "2026-12-02T21:48:09.700053Z",
   "artifacts": [
     {
       "id": "1IshVLtmFsH4OGvFrIDIL04VH_eLcQpYe",
@@ -476,6 +476,17 @@
       "size": 12098481202,
       "modifiedAt": "2026-11-29T21:16:48.746000Z",
       "url": "https://drive.google.com/file/d/19U9-61bTn_zyPcheIUp0mkFC2pz3mPRD/view?usp=drivesdk"
+    },
+    {
+      "id": "1mJJHczNE920zeAYX3AOnL48YbM2Bm1Db",
+      "path": "GamingPlus/zorn/OS4/DeadZone_GamingPlus_V1.0_ZORN.zip",
+      "project": "GamingPlus",
+      "codename": "zorn",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.0_ZORN.zip",
+      "size": 5828950105,
+      "modifiedAt": "2026-11-29T18:59:41.930000Z",
+      "url": "https://drive.google.com/file/d/1mJJHczNE920zeAYX3AOnL48YbM2Bm1Db/view?usp=drivesdk"
     },
     {
       "id": "1IQK49nmTnzXvItAzK3n4U4GHYn96JzLW",
@@ -1094,5 +1105,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1fa05a24d2e9d20598cf1df290c322587e6895dfafe531c114eb93d6c34f73377"
+  "scanAfter": "0031ee422c6bf8c619ab5250563514a6f0b84f92b4fa4700517c839fb6612429a"
 }
