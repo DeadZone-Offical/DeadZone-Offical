@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T21:50:52.730849Z",
+  "generatedAt": "2026-12-02T21:54:04.099425Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_HOUJI_A14_CN_20261202.zip",
+      "size": 5728362851,
+      "modifiedAt": "2026-12-02T21:53:40.900Z",
+      "url": "https://pixeldrain.com/u/ndBxN7ny"
+    },
     {
       "project": "GamingPlus",
       "codename": "ingres",
