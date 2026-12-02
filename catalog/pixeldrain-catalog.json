@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T22:34:37.021926Z",
+  "generatedAt": "2026-12-02T22:40:41.511924Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "leedsa",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_LEEDSA_A16_GL_20261203.zip",
+      "size": 4222764818,
+      "modifiedAt": "2026-12-02T22:40:25.778Z",
+      "url": "https://pixeldrain.com/u/SxyKrXtt"
+    },
     {
       "project": "GamingPlus",
       "codename": "lake",
