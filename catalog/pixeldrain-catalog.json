@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T20:08:12.745423Z",
+  "generatedAt": "2026-12-02T20:08:49.068357Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "diting",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_DITING_A15_CN_20261202.zip",
+      "size": 5320345404,
+      "modifiedAt": "2026-12-02T20:08:32.958Z",
+      "url": "https://pixeldrain.com/u/BZ214ecc"
+    },
     {
       "project": "GamingPlus",
       "codename": "duchamp",
