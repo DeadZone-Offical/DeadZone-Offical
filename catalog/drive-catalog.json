@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T20:58:11.968638Z",
+  "generatedAt": "2026-12-02T21:04:08.605686Z",
   "artifacts": [
+    {
+      "id": "1Z-9OvKfVTdlWDjifgO3PdvurTnYimECK",
+      "path": "GamingPlus/flourite/OS2/DeadZone_GamingPlus_V1.1_FLOURITE_A15_CN_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "flourite",
+      "os": "OS2",
+      "name": "DeadZone_GamingPlus_V1.1_FLOURITE_A15_CN_20261202.zip",
+      "size": 6067779616,
+      "modifiedAt": "2026-12-02T20:55:49.065000Z",
+      "url": "https://drive.google.com/file/d/1Z-9OvKfVTdlWDjifgO3PdvurTnYimECK/view?usp=drivesdk"
+    },
     {
       "id": "1ERy3FX_oeDyUVzNnkTm16io9ukwRJoCD",
       "path": "GamingPlus/fleur/OS1/DeadZone_GamingPlus_V1.1_FLEUR_A13_TW_20261202.zip",
@@ -47,6 +58,17 @@
       "size": 3501414550,
       "modifiedAt": "2026-12-02T20:29:51.189000Z",
       "url": "https://drive.google.com/file/d/1z-peFu98C8D8hGgzjHa7JGoQJhW9TkGb/view?usp=drivesdk"
+    },
+    {
+      "id": "1Ew-D-sV7eKisC2Z7HlTDa69O0NFEn0n4",
+      "path": "GamingPlus/emerald/OS3/DeadZone_GamingPlus_V1.1_EMERALD_A16_TR_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "emerald",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_EMERALD_A16_TR_20261202.zip",
+      "size": 4432561439,
+      "modifiedAt": "2026-12-02T20:23:45.273000Z",
+      "url": "https://drive.google.com/file/d/1Ew-D-sV7eKisC2Z7HlTDa69O0NFEn0n4/view?usp=drivesdk"
     },
     {
       "id": "1o7uajd2um7OE_BHO6tehn4lrZQMTh8dL",
@@ -302,6 +324,17 @@
       "url": "https://drive.google.com/file/d/1mIM6Z4tIrXOnsXarfG3dRUo_F-gIh_ZB/view?usp=drivesdk"
     },
     {
+      "id": "1JY0mU45Rl4elu7D2b4VJx4KWp8fiyHhp",
+      "path": "Port/MYRON/OS4/DeadZone_Port_V1.06_MYRON_OS4.0.2.0.XPMMIXM_GlobalStable-A17.zip",
+      "project": "Port",
+      "codename": "myron",
+      "os": "OS4",
+      "name": "DeadZone_Port_V1.06_MYRON_OS4.0.2.0.XPMMIXM_GlobalStable-A17.zip",
+      "size": 14964831449,
+      "modifiedAt": "2026-11-29T21:22:28.366000Z",
+      "url": "https://drive.google.com/file/d/1JY0mU45Rl4elu7D2b4VJx4KWp8fiyHhp/view?usp=drivesdk"
+    },
+    {
       "id": "1IQK49nmTnzXvItAzK3n4U4GHYn96JzLW",
       "path": "Stable/ANNIBALE/OS4/DeadZone_Stable_V2.08_ANNIBALE_OS4.0.7.0.XPKCNXM_ChinaStable-A17.zip",
       "project": "Stable",
@@ -322,6 +355,17 @@
       "size": 9916519314,
       "modifiedAt": "2026-11-29T13:51:33.676000Z",
       "url": "https://drive.google.com/file/d/1eepbW_eROizaTMTCwTcg4nlBhGcttE2H/view?usp=drivesdk"
+    },
+    {
+      "id": "1yvLov0l-eUbhfwJrjzFOtN61K78__ev_",
+      "path": "Port/FIRE/OS3/DeadZone_Port_V1.06_FIRE_OS3.0.305.0.WNEIDXM_IndonesiaStable-A16.zip",
+      "project": "Port",
+      "codename": "fire",
+      "os": "OS3",
+      "name": "DeadZone_Port_V1.06_FIRE_OS3.0.305.0.WNEIDXM_IndonesiaStable-A16.zip",
+      "size": 9916519259,
+      "modifiedAt": "2026-11-29T13:10:49.530000Z",
+      "url": "https://drive.google.com/file/d/1yvLov0l-eUbhfwJrjzFOtN61K78__ev_/view?usp=drivesdk"
     },
     {
       "id": "11otFgItsFZ3VASCS2a7-phUbEelPxDbW",
@@ -753,6 +797,17 @@
       "url": "https://drive.google.com/file/d/1tt7y4ay9FDXoIcRGl8RXtIaClFYMvp7c/view?usp=drivesdk"
     },
     {
+      "id": "1cauLFLVJjVRmeXaAsf0M6C3l7B-87YSF",
+      "path": "Port/FIRE/OS4/DeadZone_Port_V1.06_FIRE_OS4.0.6.0.XPSMIXM_GlobalStable-A17.zip",
+      "project": "Port",
+      "codename": "fire",
+      "os": "OS4",
+      "name": "DeadZone_Port_V1.06_FIRE_OS4.0.6.0.XPSMIXM_GlobalStable-A17.zip",
+      "size": 9916529647,
+      "modifiedAt": "2026-11-27T14:30:39.688000Z",
+      "url": "https://drive.google.com/file/d/1cauLFLVJjVRmeXaAsf0M6C3l7B-87YSF/view?usp=drivesdk"
+    },
+    {
       "id": "1U9wXVji-2AmqYjBfoyIhF-iu-bKk0VBK",
       "path": "Port/FIRE/OS4/DeadZone_Port_V1.06_FIRE_OS4.0.5.0.XPTCNXM_IndonesiaStable-A17.zip",
       "project": "Port",
@@ -762,6 +817,17 @@
       "size": 9916519321,
       "modifiedAt": "2026-11-26T06:22:48.278000Z",
       "url": "https://drive.google.com/file/d/1U9wXVji-2AmqYjBfoyIhF-iu-bKk0VBK/view?usp=drivesdk"
+    },
+    {
+      "id": "1_5OZeoMZCgp-myT6pjKUC_ApnrD_g2_8",
+      "path": "Port/TAPAS/OS4/DeadZone_Port_V1.06_TAPAS_OS4.0.31.0.XEOCNXM_GlobalStable-A17.zip",
+      "project": "Port",
+      "codename": "tapas",
+      "os": "OS4",
+      "name": "DeadZone_Port_V1.06_TAPAS_OS4.0.31.0.XEOCNXM_GlobalStable-A17.zip",
+      "size": 7802295888,
+      "modifiedAt": "2026-11-26T05:35:45.958000Z",
+      "url": "https://drive.google.com/file/d/1_5OZeoMZCgp-myT6pjKUC_ApnrD_g2_8/view?usp=drivesdk"
     },
     {
       "id": "1RZcgQLI6GKl2qmvpyB1c3jYklYXUJZnH",
@@ -795,7 +861,18 @@
       "size": 9916519318,
       "modifiedAt": "2026-11-26T03:59:45.551000Z",
       "url": "https://drive.google.com/file/d/1aLKY4P4fzMbEhzsPq6BKmaXpdoVIjHV0/view?usp=drivesdk"
+    },
+    {
+      "id": "167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ",
+      "path": "Port/FIRE/OS4/DeadZone_Port_V1.06_FIRE_OS4.0.6.0.XPSMIXM_IndiaStable-A17.zip",
+      "project": "Port",
+      "codename": "fire",
+      "os": "OS4",
+      "name": "DeadZone_Port_V1.06_FIRE_OS4.0.6.0.XPSMIXM_IndiaStable-A17.zip",
+      "size": 9916518617,
+      "modifiedAt": "2026-11-26T01:48:34.153000Z",
+      "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1696b4a8966fcbe788cc4aded4bf6573018a0cf8498aa2ecb6ad630d838cff41c"
+  "scanAfter": "183ec5c915165d14337d80ed3bf15ab1e64649e00dd9dad4f87124ea14b8f72b9"
 }
