@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T21:53:11.528795Z",
+  "generatedAt": "2026-12-02T21:56:10.422522Z",
   "artifacts": [
     {
       "id": "1IshVLtmFsH4OGvFrIDIL04VH_eLcQpYe",
@@ -300,6 +300,17 @@
       "size": 4080114920,
       "modifiedAt": "2026-12-02T16:09:48.816000Z",
       "url": "https://drive.google.com/file/d/1nerdQzuCgMrredmJu8lushRR9U8NzHhx/view?usp=drivesdk"
+    },
+    {
+      "id": "1lVt9zUiznh3k5_pX1_wmpG4EpRUhGqDk",
+      "path": "Stable/PANDORA/OS4/DeadZone_Stable_V2.08_PANDORA_OS4.0.6.0.XBLCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "pandora",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_PANDORA_OS4.0.6.0.XBLCNXM_ChinaStable-A17.zip",
+      "size": 9081817463,
+      "modifiedAt": "2026-12-02T15:59:20.843000Z",
+      "url": "https://drive.google.com/file/d/1lVt9zUiznh3k5_pX1_wmpG4EpRUhGqDk/view?usp=drivesdk"
     },
     {
       "id": "1GJ1_KHHIG8ARtTS3ZDzqJGM2UPYQSDUD",
@@ -1116,5 +1127,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "03648e4c311fa9f88bd415422a88fe652bbf59b2d53456b163801ec1b45cf739a"
+  "scanAfter": "06439ceef7ccb03cd052a91273a073f26c7d663c2928b3618d4bdc273b5125814"
 }
