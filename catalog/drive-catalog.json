@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T19:59:01.028138Z",
+  "generatedAt": "2026-12-02T20:02:09.881406Z",
   "artifacts": [
     {
       "id": "15qdbRwIgjLB-quplNfBBhsxwiNyUvSfN",
@@ -36,6 +36,95 @@
       "size": 5546174137,
       "modifiedAt": "2026-12-02T18:54:38.819000Z",
       "url": "https://drive.google.com/file/d/1SYJkliOh2GrL_kr89I5uOaKH7M-8rdcM/view?usp=drivesdk"
+    },
+    {
+      "id": "1RYrSNlEZcq03EKWgoIfiaCMvazMZ0HNr",
+      "path": "Stable/MIRO/OS4/DeadZone_Stable_V2.08_MIRO_OS4.0.4.0.XOMCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "miro",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_MIRO_OS4.0.4.0.XOMCNXM_ChinaStable-A17.zip",
+      "size": 8381243135,
+      "modifiedAt": "2026-11-30T20:32:55.041000Z",
+      "url": "https://drive.google.com/file/d/1RYrSNlEZcq03EKWgoIfiaCMvazMZ0HNr/view?usp=drivesdk"
+    },
+    {
+      "id": "1mIM6Z4tIrXOnsXarfG3dRUo_F-gIh_ZB",
+      "path": "Stable/HOUJI/OS3/DeadZone_Stable_V2.08_HOUJI_OS3.0.307.0.WNCCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "houji",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_HOUJI_OS3.0.307.0.WNCCNXM_ChinaStable-A16.zip",
+      "size": 6357999310,
+      "modifiedAt": "2026-11-29T23:20:33.531000Z",
+      "url": "https://drive.google.com/file/d/1mIM6Z4tIrXOnsXarfG3dRUo_F-gIh_ZB/view?usp=drivesdk"
+    },
+    {
+      "id": "11Ds_HOiX1D9zUGuEJl7eshHIfd1yz6t1",
+      "path": "Stable/LUMING/OS3/DeadZone_Stable_V2.08_LUMING_OS3.0.303.0.WOICNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "luming",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_LUMING_OS3.0.303.0.WOICNXM_ChinaStable-A16.zip",
+      "size": 7588582919,
+      "modifiedAt": "2026-11-28T19:46:27.487000Z",
+      "url": "https://drive.google.com/file/d/11Ds_HOiX1D9zUGuEJl7eshHIfd1yz6t1/view?usp=drivesdk"
+    },
+    {
+      "id": "1FTNgBQl7UjIn3D1RhLVd7hgY5_jJnzSS",
+      "path": "Stable/HAOTIAN/OS3/DeadZone_Stable_V2.08_HAOTIAN_OS3.0.309.0.WOBCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "haotian",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_HAOTIAN_OS3.0.309.0.WOBCNXM_ChinaStable-A16.zip",
+      "size": 8526950338,
+      "modifiedAt": "2026-11-28T18:48:52.493000Z",
+      "url": "https://drive.google.com/file/d/1FTNgBQl7UjIn3D1RhLVd7hgY5_jJnzSS/view?usp=drivesdk"
+    },
+    {
+      "id": "1-C9TTioMWSLuR7U2pWF47FCVYcxcCkIK",
+      "path": "Stable/ZIRCON/OS3/DeadZone_Stable_V2.08_ZIRCON_OS3.0.305.0.WNOCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "zircon",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_ZIRCON_OS3.0.305.0.WNOCNXM_ChinaStable-A16.zip",
+      "size": 6212465208,
+      "modifiedAt": "2026-11-28T18:34:52.799000Z",
+      "url": "https://drive.google.com/file/d/1-C9TTioMWSLuR7U2pWF47FCVYcxcCkIK/view?usp=drivesdk"
+    },
+    {
+      "id": "1VLOIuXlQhP0fWJ9e3HeOdQgIqIVm1_wx",
+      "path": "Stable/DEGAS/OS3/DeadZone_Stable_V2.08_DEGAS_OS3.0.304.0.WNETWXM_GlobalStable-A16.zip",
+      "project": "Stable",
+      "codename": "degas",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_DEGAS_OS3.0.304.0.WNETWXM_GlobalStable-A16.zip",
+      "size": 5737807180,
+      "modifiedAt": "2026-11-28T17:28:50.029000Z",
+      "url": "https://drive.google.com/file/d/1VLOIuXlQhP0fWJ9e3HeOdQgIqIVm1_wx/view?usp=drivesdk"
+    },
+    {
+      "id": "1Y7tbJ4TS0wwGYqf3A1dMnzpzQkQNGpt3",
+      "path": "Stable/BYRON/OS4/DeadZone_Stable_V2.08_BYRON_OS4.0.4.0.XAFCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "byron",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_BYRON_OS4.0.4.0.XAFCNXM_ChinaStable-A17.zip",
+      "size": 8654497696,
+      "modifiedAt": "2026-11-28T17:24:53.995000Z",
+      "url": "https://drive.google.com/file/d/1Y7tbJ4TS0wwGYqf3A1dMnzpzQkQNGpt3/view?usp=drivesdk"
+    },
+    {
+      "id": "1GbaxuIbBdYGQ-KenIjezruiCFW_8W8mg",
+      "path": "Stable/ATHENS/OS4/DeadZone_Stable_V2.08_ATHENS_OS4.0.6.0.XPICNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "athens",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ATHENS_OS4.0.6.0.XPICNXM_ChinaStable-A17.zip",
+      "size": 9063539341,
+      "modifiedAt": "2026-11-28T16:49:53.725000Z",
+      "url": "https://drive.google.com/file/d/1GbaxuIbBdYGQ-KenIjezruiCFW_8W8mg/view?usp=drivesdk"
     }
-  ]
+  ],
+  "scanAfter": "01ca4f0ca6f57e0f0f984a4a3c2554dc4ceee626eff8b5bd7997e73e1856e0701"
 }
