@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T21:05:39.104362Z",
+  "generatedAt": "2026-12-02T21:06:51.478372Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "gale",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_GALE_A14_ID_20261202.zip",
+      "size": 3347682749,
+      "modifiedAt": "2026-12-02T21:06:23.300Z",
+      "url": "https://pixeldrain.com/u/WegKB2du"
+    },
     {
       "project": "GamingPlus",
       "codename": "gale",
