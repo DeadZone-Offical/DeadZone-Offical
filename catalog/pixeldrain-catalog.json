@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T19:44:09.665793Z",
+  "generatedAt": "2026-12-02T19:57:33.485068Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "diting",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_DITING_A14_CN_20261202.zip",
+      "size": 4908397198,
+      "modifiedAt": "2026-12-02T19:57:11.450Z",
+      "url": "https://pixeldrain.com/u/weze3J5H"
+    },
     {
       "project": "GamingPlus",
       "codename": "dada",
