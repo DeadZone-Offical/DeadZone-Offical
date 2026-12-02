@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T21:48:09.700053Z",
+  "generatedAt": "2026-12-02T21:53:11.528795Z",
   "artifacts": [
     {
       "id": "1IshVLtmFsH4OGvFrIDIL04VH_eLcQpYe",
@@ -830,6 +830,17 @@
       "url": "https://drive.google.com/file/d/1VLOIuXlQhP0fWJ9e3HeOdQgIqIVm1_wx/view?usp=drivesdk"
     },
     {
+      "id": "1BUAoa8Xx4NLwp-4LmxNuGr1wcq5Y3MFa",
+      "path": "Stable/DEGAS/OS2/DeadZone_Stable_V2.08_DEGAS_OS2.0.207.0.VNETWXM_GlobalStable-A15.zip",
+      "project": "Stable",
+      "codename": "degas",
+      "os": "OS2",
+      "name": "DeadZone_Stable_V2.08_DEGAS_OS2.0.207.0.VNETWXM_GlobalStable-A15.zip",
+      "size": 5312045709,
+      "modifiedAt": "2026-11-28T17:25:51.620000Z",
+      "url": "https://drive.google.com/file/d/1BUAoa8Xx4NLwp-4LmxNuGr1wcq5Y3MFa/view?usp=drivesdk"
+    },
+    {
       "id": "1Y7tbJ4TS0wwGYqf3A1dMnzpzQkQNGpt3",
       "path": "Stable/BYRON/OS4/DeadZone_Stable_V2.08_BYRON_OS4.0.4.0.XAFCNXM_ChinaStable-A17.zip",
       "project": "Stable",
@@ -1105,5 +1116,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "0031ee422c6bf8c619ab5250563514a6f0b84f92b4fa4700517c839fb6612429a"
+  "scanAfter": "03648e4c311fa9f88bd415422a88fe652bbf59b2d53456b163801ec1b45cf739a"
 }
