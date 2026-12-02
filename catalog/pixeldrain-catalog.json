@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T20:57:04.729690Z",
+  "generatedAt": "2026-12-02T20:59:33.877812Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "flourite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_FLOURITE_A16_CN_20261202.zip",
+      "size": 6313803407,
+      "modifiedAt": "2026-12-02T20:59:16.614Z",
+      "url": "https://pixeldrain.com/u/15n1ZFU3"
+    },
     {
       "project": "GamingPlus",
       "codename": "fuxi",
