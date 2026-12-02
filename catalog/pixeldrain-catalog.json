@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T22:10:38.908514Z",
+  "generatedAt": "2026-12-02T22:17:15.546930Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "kunzite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_KUNZITE_A16_CN_20261203.zip",
+      "size": 4798384937,
+      "modifiedAt": "2026-12-02T22:16:56.976Z",
+      "url": "https://pixeldrain.com/u/qd9HfxBr"
+    },
     {
       "project": "GamingPlus",
       "codename": "ishtar",
