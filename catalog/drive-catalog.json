@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T21:56:10.422522Z",
+  "generatedAt": "2026-12-02T21:58:12.723555Z",
   "artifacts": [
     {
       "id": "1IshVLtmFsH4OGvFrIDIL04VH_eLcQpYe",
@@ -665,6 +665,17 @@
       "url": "https://drive.google.com/file/d/1g9YttjNcM9P5_iDArZtOS-mOgeUxjdl-/view?usp=drivesdk"
     },
     {
+      "id": "1BawkizmOhD96XMxgi2aJ05MVHVjEFNVu",
+      "path": "Stable/MAYFLY/OS3/DeadZone_Stable_V2.08_MAYFLY_OS3.0.3.0.VLTCNXM_ChinaStable-A15.zip",
+      "project": "Stable",
+      "codename": "mayfly",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_MAYFLY_OS3.0.3.0.VLTCNXM_ChinaStable-A15.zip",
+      "size": 5561700953,
+      "modifiedAt": "2026-11-28T19:48:40.979000Z",
+      "url": "https://drive.google.com/file/d/1BawkizmOhD96XMxgi2aJ05MVHVjEFNVu/view?usp=drivesdk"
+    },
+    {
       "id": "11Ds_HOiX1D9zUGuEJl7eshHIfd1yz6t1",
       "path": "Stable/LUMING/OS3/DeadZone_Stable_V2.08_LUMING_OS3.0.303.0.WOICNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -929,6 +940,17 @@
       "url": "https://drive.google.com/file/d/1QAXA92sczSU7sQXgeeHK-st4GXDeXQSz/view?usp=drivesdk"
     },
     {
+      "id": "1kKJnSs7qliBnkVDm0UHJrxcAn68NG6NP",
+      "path": "Stable/POPSICLE/OS4/DeadZone_Stable_V2.08_POPSICLE_OS4.0.8.0.XPBCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "popsicle",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_POPSICLE_OS4.0.8.0.XPBCNXM_ChinaStable-A17.zip",
+      "size": 9078587287,
+      "modifiedAt": "2026-11-28T12:05:46.978000Z",
+      "url": "https://drive.google.com/file/d/1kKJnSs7qliBnkVDm0UHJrxcAn68NG6NP/view?usp=drivesdk"
+    },
+    {
       "id": "17ct1iDSZAU5BY1XEWF9EbR5NBIefLex_",
       "path": "Stable/ZIRCON/OS3/DeadZone_Stable_V2.08_ZIRCON_OS3.0.301.0.WNOMIXM_GlobalStable-A16.zip",
       "project": "Stable",
@@ -1127,5 +1149,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "06439ceef7ccb03cd052a91273a073f26c7d663c2928b3618d4bdc273b5125814"
+  "scanAfter": "091f7517411793115b99d946de685d85c2631324d4661d08a00c121d7bacc6d51"
 }
