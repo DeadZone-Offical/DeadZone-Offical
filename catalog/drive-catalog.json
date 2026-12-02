@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T22:17:09.812843Z",
+  "generatedAt": "2026-12-02T22:19:08.831705Z",
   "artifacts": [
     {
       "id": "1IshVLtmFsH4OGvFrIDIL04VH_eLcQpYe",
@@ -322,6 +322,28 @@
       "size": 3803993764,
       "modifiedAt": "2026-12-02T15:32:49.757000Z",
       "url": "https://drive.google.com/file/d/1GJ1_KHHIG8ARtTS3ZDzqJGM2UPYQSDUD/view?usp=drivesdk"
+    },
+    {
+      "id": "16WyIHRuIzAZR6OlwK28yHm4Ooj4qcfXx",
+      "path": "Stable/PISSARRO/OS1/DeadZone_Stable_V2.08_PISSARRO_OS1.0.18.0.TKTMIXM_GlobalStable-A13.zip",
+      "project": "Stable",
+      "codename": "pissarro",
+      "os": "OS1",
+      "name": "DeadZone_Stable_V2.08_PISSARRO_OS1.0.18.0.TKTMIXM_GlobalStable-A13.zip",
+      "size": 3430997746,
+      "modifiedAt": "2026-12-02T15:23:49.851000Z",
+      "url": "https://drive.google.com/file/d/16WyIHRuIzAZR6OlwK28yHm4Ooj4qcfXx/view?usp=drivesdk"
+    },
+    {
+      "id": "1Vgf6HfoAJRZtNw63V0D3_4X3_ANgmk7E",
+      "path": "Stable/PANDORA/OS4/DeadZone_Stable_V2.08_PANDORA_OS4.0.8.0.XBLCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "pandora",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_PANDORA_OS4.0.8.0.XBLCNXM_ChinaStable-A17.zip",
+      "size": 9082928791,
+      "modifiedAt": "2026-12-02T15:17:49.478000Z",
+      "url": "https://drive.google.com/file/d/1Vgf6HfoAJRZtNw63V0D3_4X3_ANgmk7E/view?usp=drivesdk"
     },
     {
       "id": "1AnmQzpbvK1Be4GCis1DUWM52eL0c5ZYk",
@@ -775,6 +797,17 @@
       "url": "https://drive.google.com/file/d/1FTNgBQl7UjIn3D1RhLVd7hgY5_jJnzSS/view?usp=drivesdk"
     },
     {
+      "id": "1yMFrUleorwVNvWsNSoNP2-yfF86da7vq",
+      "path": "Stable/HAOTIAN/OS4/DeadZone_Stable_V2.08_HAOTIAN_OS4.0.4.0.XOBCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "haotian",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_HAOTIAN_OS4.0.4.0.XOBCNXM_ChinaStable-A17.zip",
+      "size": 8836456983,
+      "modifiedAt": "2026-11-28T18:44:54.461000Z",
+      "url": "https://drive.google.com/file/d/1yMFrUleorwVNvWsNSoNP2-yfF86da7vq/view?usp=drivesdk"
+    },
+    {
       "id": "1-C9TTioMWSLuR7U2pWF47FCVYcxcCkIK",
       "path": "Stable/ZIRCON/OS3/DeadZone_Stable_V2.08_ZIRCON_OS3.0.305.0.WNOCNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -1171,5 +1204,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "09be51bce757526a4e3ceeb9f5018109da5649bc8d655168200a1706fbc508dd8"
+  "scanAfter": "1033b56c3b5c71e26eb3eb772e797af3292d93b233c6a33c87a2cbce8dd98de78"
 }
