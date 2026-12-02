@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T22:27:09.189481Z",
+  "generatedAt": "2026-12-02T22:37:09.464602Z",
   "artifacts": [
     {
       "id": "19kz6OZwWjvHJ07K0LUErnR6l6AJjEZqH",
@@ -25,6 +25,17 @@
       "size": 6014989937,
       "modifiedAt": "2026-12-02T22:18:34.022000Z",
       "url": "https://drive.google.com/file/d/1LiQyUZXUoWFRMsBJBpqNqYcbtwD8OPyF/view?usp=drivesdk"
+    },
+    {
+      "id": "1fn08AT2YF6fBp5e2-3H8gAnkCySoDJTA",
+      "path": "GamingPlus/koto/OS3/DeadZone_GamingPlus_V1.1_KOTO_A16_TW_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "koto",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_KOTO_A16_TW_20261203.zip",
+      "size": 4551309663,
+      "modifiedAt": "2026-12-02T22:17:37.040000Z",
+      "url": "https://drive.google.com/file/d/1fn08AT2YF6fBp5e2-3H8gAnkCySoDJTA/view?usp=drivesdk"
     },
     {
       "id": "1w3bkbhcNhx9Oenihqxx3pyj0wU5w1Ogc",
@@ -278,6 +289,17 @@
       "size": 8856254974,
       "modifiedAt": "2026-12-02T17:36:31.489000Z",
       "url": "https://drive.google.com/file/d/1JJDYkfcIDbcXmaD5cS0zz_OCstzfO5tw/view?usp=drivesdk"
+    },
+    {
+      "id": "108YHhx7HIV8qDxf5gPH_N2QKqzxljt5v",
+      "path": "GamingPlus/breeze/OS3/DeadZone_GamingPlus_V1.1_BREEZE_A16_CN_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "breeze",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_BREEZE_A16_CN_20261202.zip",
+      "size": 4536233202,
+      "modifiedAt": "2026-12-02T17:20:44.963000Z",
+      "url": "https://drive.google.com/file/d/108YHhx7HIV8qDxf5gPH_N2QKqzxljt5v/view?usp=drivesdk"
     },
     {
       "id": "13M4DiW2wMNOAnf0DUVSvKFSAiI-FDxVZ",
@@ -1281,5 +1303,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "19e60a50470403d5a286c808ed6310ebd3a68d14c50ec41a2be6c43849d1b7b1f"
+  "scanAfter": "1bcc8d37b1f745ca9762efb7fb2aedbf37e5d9336a9aac563aa243023b2e6c777"
 }
