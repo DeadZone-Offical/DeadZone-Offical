@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T20:28:11.467282Z",
+  "generatedAt": "2026-12-02T20:29:11.034657Z",
   "artifacts": [
     {
       "id": "15qdbRwIgjLB-quplNfBBhsxwiNyUvSfN",
@@ -36,6 +36,28 @@
       "size": 5546174137,
       "modifiedAt": "2026-12-02T18:54:38.819000Z",
       "url": "https://drive.google.com/file/d/1SYJkliOh2GrL_kr89I5uOaKH7M-8rdcM/view?usp=drivesdk"
+    },
+    {
+      "id": "13M4DiW2wMNOAnf0DUVSvKFSAiI-FDxVZ",
+      "path": "Stable/NEZHA/OS4/DeadZone_Stable_V2.08_NEZHA_OS4.0.7.0.XPACNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "nezha",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_NEZHA_OS4.0.7.0.XPACNXM_ChinaStable-A17.zip",
+      "size": 9776916529,
+      "modifiedAt": "2026-12-02T17:11:59.462000Z",
+      "url": "https://drive.google.com/file/d/13M4DiW2wMNOAnf0DUVSvKFSAiI-FDxVZ/view?usp=drivesdk"
+    },
+    {
+      "id": "1nerdQzuCgMrredmJu8lushRR9U8NzHhx",
+      "path": "Stable/LAKE/OS3/DeadZone_Stable_V2.08_LAKE_OS3.0.307.0.WGTMIXM_GlobalStable-A16.zip",
+      "project": "Stable",
+      "codename": "lake",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_LAKE_OS3.0.307.0.WGTMIXM_GlobalStable-A16.zip",
+      "size": 4080114920,
+      "modifiedAt": "2026-12-02T16:09:48.816000Z",
+      "url": "https://drive.google.com/file/d/1nerdQzuCgMrredmJu8lushRR9U8NzHhx/view?usp=drivesdk"
     },
     {
       "id": "1AnmQzpbvK1Be4GCis1DUWM52eL0c5ZYk",
@@ -115,6 +137,17 @@
       "url": "https://drive.google.com/file/d/1DjkqqRttfmY8Q5qQr3DchDeJwh90xYBc/view?usp=drivesdk"
     },
     {
+      "id": "1z147CshFhBkabTOEuk2cR4V28498NKdx",
+      "path": "Stable/SHENNONG/OS3/DeadZone_Stable_V2.08_SHENNONG_OS3.0.310.0.WNBCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "shennong",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_SHENNONG_OS3.0.310.0.WNBCNXM_ChinaStable-A16.zip",
+      "size": 6491598402,
+      "modifiedAt": "2026-11-28T22:08:48.889000Z",
+      "url": "https://drive.google.com/file/d/1z147CshFhBkabTOEuk2cR4V28498NKdx/view?usp=drivesdk"
+    },
+    {
       "id": "16PXdO3fyberPFdAAPMoi8mnvSN4idJHh",
       "path": "Stable/SOCRATES/OS3/DeadZone_Stable_V2.08_SOCRATES_OS3.0.304.0.WMKCNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -192,6 +225,17 @@
       "url": "https://drive.google.com/file/d/12rFq_OMe6cPyHozDZTMP1Hn2rzXin5hw/view?usp=drivesdk"
     },
     {
+      "id": "1FTgJt8EJuE68nni25o7rNX5lngIwL7G9",
+      "path": "Stable/ISHTAR/OS3/DeadZone_Stable_V2.08_ISHTAR_OS3.0.308.0.WMACNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "ishtar",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_ISHTAR_OS3.0.308.0.WMACNXM_ChinaStable-A16.zip",
+      "size": 6802703808,
+      "modifiedAt": "2026-11-28T19:10:47.821000Z",
+      "url": "https://drive.google.com/file/d/1FTgJt8EJuE68nni25o7rNX5lngIwL7G9/view?usp=drivesdk"
+    },
+    {
       "id": "1wxjB2L-DduuRWjnLe8TM4lJxMtipka85",
       "path": "Stable/HONGKONG/OS4/DeadZone_Stable_V2.08_HONGKONG_OS4.0.29.0.XFRCNXM_ChinaStable-A17.zip",
       "project": "Stable",
@@ -234,6 +278,17 @@
       "size": 8377825152,
       "modifiedAt": "2026-11-28T18:18:49.373000Z",
       "url": "https://drive.google.com/file/d/15-XOl3hnwZ82lbDOyA5RpZYUXwHivbWA/view?usp=drivesdk"
+    },
+    {
+      "id": "1HalPV3uyPu4xdN_8vtf8ETKYXaMlOcwE",
+      "path": "Stable/POPSICLE/OS4/DeadZone_Stable_V2.08_POPSICLE_OS4.0.6.0.XPBCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "popsicle",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_POPSICLE_OS4.0.6.0.XPBCNXM_ChinaStable-A17.zip",
+      "size": 9078081454,
+      "modifiedAt": "2026-11-28T18:13:57.546000Z",
+      "url": "https://drive.google.com/file/d/1HalPV3uyPu4xdN_8vtf8ETKYXaMlOcwE/view?usp=drivesdk"
     },
     {
       "id": "19bqf5nn8qwY0kABaf2tnjpBGyGR9UgvD",
@@ -313,5 +368,5 @@
       "url": "https://drive.google.com/file/d/17ct1iDSZAU5BY1XEWF9EbR5NBIefLex_/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "07b9f7e942e1584b1dad7395ec622adc608e9072435b8b3a785a5738b0e16ca2d"
+  "scanAfter": "095602c84059dfab6a4a92e3503c897129fba201d68bd818740774d12437c0c95"
 }
