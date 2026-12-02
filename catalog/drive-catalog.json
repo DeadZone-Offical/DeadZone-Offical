@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-02T20:19:08.095255Z",
+  "generatedAt": "2026-12-02T20:28:11.467282Z",
   "artifacts": [
     {
       "id": "15qdbRwIgjLB-quplNfBBhsxwiNyUvSfN",
@@ -225,6 +225,17 @@
       "url": "https://drive.google.com/file/d/1-C9TTioMWSLuR7U2pWF47FCVYcxcCkIK/view?usp=drivesdk"
     },
     {
+      "id": "15-XOl3hnwZ82lbDOyA5RpZYUXwHivbWA",
+      "path": "Stable/DADA/OS3/DeadZone_Stable_V2.08_DADA_OS3.0.307.0.WOCCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "dada",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_DADA_OS3.0.307.0.WOCCNXM_ChinaStable-A16.zip",
+      "size": 8377825152,
+      "modifiedAt": "2026-11-28T18:18:49.373000Z",
+      "url": "https://drive.google.com/file/d/15-XOl3hnwZ82lbDOyA5RpZYUXwHivbWA/view?usp=drivesdk"
+    },
+    {
       "id": "19bqf5nn8qwY0kABaf2tnjpBGyGR9UgvD",
       "path": "Stable/FLOURITE/OS3/DeadZone_Stable_V2.08_FLOURITE_OS3.0.318.0.WPRCNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -302,5 +313,5 @@
       "url": "https://drive.google.com/file/d/17ct1iDSZAU5BY1XEWF9EbR5NBIefLex_/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "077aa6d3178351275af8f49ce7f92787315453b39e0a588d7d593a3058bcd7c77"
+  "scanAfter": "07b9f7e942e1584b1dad7395ec622adc608e9072435b8b3a785a5738b0e16ca2d"
 }
