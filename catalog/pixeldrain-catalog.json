@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T22:50:48.052068Z",
+  "generatedAt": "2026-12-02T22:51:31.200089Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "liuqin",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_LIUQIN_A15_CN_20261203.zip",
+      "size": 5581722746,
+      "modifiedAt": "2026-12-02T22:51:13.567Z",
+      "url": "https://pixeldrain.com/u/EpcMkwNG"
+    },
     {
       "project": "GamingPlus",
       "codename": "liuqin",
