@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T23:07:24.714615Z",
+  "generatedAt": "2026-12-02T23:10:43.053485Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "malachite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MALACHITE_A14_CN_20261203.zip",
+      "size": 5692537570,
+      "modifiedAt": "2026-12-02T23:10:25.907Z",
+      "url": "https://pixeldrain.com/u/CAZNMep6"
+    },
     {
       "project": "GamingPlus",
       "codename": "luming",
