@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T23:39:33.535213Z",
+  "generatedAt": "2026-12-02T23:45:48.987960Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "mayfly",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MAYFLY_A15_CN_20261203.zip",
+      "size": 5248325947,
+      "modifiedAt": "2026-12-02T23:45:33.301Z",
+      "url": "https://pixeldrain.com/u/FS9dL3F7"
+    },
     {
       "project": "GamingPlus",
       "codename": "matisse",
