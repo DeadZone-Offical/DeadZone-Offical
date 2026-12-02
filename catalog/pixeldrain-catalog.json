@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T23:14:46.848037Z",
+  "generatedAt": "2026-12-02T23:17:43.207010Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "manet",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MANET_A14_CN_20261203.zip",
+      "size": 5579722007,
+      "modifiedAt": "2026-12-02T23:17:28.008Z",
+      "url": "https://pixeldrain.com/u/s1Ct9Bhm"
+    },
     {
       "project": "GamingPlus",
       "codename": "malachite",
