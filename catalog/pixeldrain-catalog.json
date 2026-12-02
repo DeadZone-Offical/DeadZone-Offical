@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T21:38:34.278350Z",
+  "generatedAt": "2026-12-02T21:39:17.156904Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "goku",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_GOKU_A14_CN_20261202.zip",
+      "size": 6608838022,
+      "modifiedAt": "2026-12-02T21:38:58.063Z",
+      "url": "https://pixeldrain.com/u/5NUT4EBY"
+    },
     {
       "project": "GamingPlus",
       "codename": "haotian",
