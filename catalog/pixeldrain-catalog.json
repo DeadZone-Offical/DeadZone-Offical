@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T02:15:04.272933Z",
+  "generatedAt": "2026-12-03T02:20:34.271073Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "redwood",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_REDWOOD_A14_CN_20261203.zip",
+      "size": 4938649174,
+      "modifiedAt": "2026-12-03T02:20:18.121Z",
+      "url": "https://pixeldrain.com/u/AuSvMPds"
+    },
     {
       "project": "GamingPlus",
       "codename": "plato",
