@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T03:46:11.722212Z",
+  "generatedAt": "2026-12-03T04:02:21.486083Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "songyuan",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SONGYUAN_A17_CN_20261203.zip",
+      "size": 9010319255,
+      "modifiedAt": "2026-12-03T04:02:04.065Z",
+      "url": "https://pixeldrain.com/u/QfAHhCyG"
+    },
     {
       "project": "GamingPlus",
       "codename": "socrates",
