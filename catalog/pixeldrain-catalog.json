@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T11:39:35.911142Z",
+  "generatedAt": "2026-12-03T12:07:11.044322Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "nezha",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_NEZHA_A17_GL_20261203.zip",
+      "size": 8747512590,
+      "modifiedAt": "2026-12-03T12:06:54.453Z",
+      "url": "https://pixeldrain.com/u/91nGs8BL"
+    },
     {
       "project": "GamingPlus",
       "codename": "amethyst",
