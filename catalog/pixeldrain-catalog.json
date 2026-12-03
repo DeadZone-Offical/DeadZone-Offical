@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T04:07:13.135787Z",
+  "generatedAt": "2026-12-03T04:15:31.245846Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "steppe",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_STEPPE_A16_CN_20261203.zip",
+      "size": 4270407928,
+      "modifiedAt": "2026-12-03T04:15:17.360Z",
+      "url": "https://pixeldrain.com/u/fhun6sSm"
+    },
     {
       "project": "GamingPlus",
       "codename": "spinel",
