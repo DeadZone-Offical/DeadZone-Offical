@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T01:27:48.461171Z",
+  "generatedAt": "2026-12-03T01:30:39.614813Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "pearl",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_PEARL_A15_CN_20261203.zip",
+      "size": 5421743015,
+      "modifiedAt": "2026-12-03T01:30:22.872Z",
+      "url": "https://pixeldrain.com/u/a73bbfLk"
+    },
     {
       "project": "GamingPlus",
       "codename": "pearl",
