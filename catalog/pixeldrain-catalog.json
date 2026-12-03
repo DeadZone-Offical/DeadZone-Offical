@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T00:00:42.553656Z",
+  "generatedAt": "2026-12-03T00:02:40.029645Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "mist",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MIST_A16_CN_20261203.zip",
+      "size": 4602962623,
+      "modifiedAt": "2026-12-03T00:02:23.522Z",
+      "url": "https://pixeldrain.com/u/C4zRMFGv"
+    },
     {
       "project": "GamingPlus",
       "codename": "mona",
