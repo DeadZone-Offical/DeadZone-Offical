@@ -2,8 +2,30 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T01:16:06.966107Z",
+  "generatedAt": "2026-12-03T02:36:19.871307Z",
   "artifacts": [
+    {
+      "id": "1sKPzdsAhEPssYJKa-pxX_7ut7rE7nckd",
+      "path": "GamingPlus/pipa/OS1/DeadZone_GamingPlus_V1.1_PIPA_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "pipa",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_PIPA_A14_CN_20261203.zip",
+      "size": 4386756724,
+      "modifiedAt": "2026-12-03T02:08:51.855000Z",
+      "url": "https://drive.google.com/file/d/1sKPzdsAhEPssYJKa-pxX_7ut7rE7nckd/view?usp=drivesdk"
+    },
+    {
+      "id": "1E4vD1rYThHNLg9bDAmLjvQm1zShYdWcP",
+      "path": "GamingPlus/odin/OS1/DeadZone_GamingPlus_V1.1_ODIN_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "odin",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_ODIN_A14_CN_20261203.zip",
+      "size": 4953283729,
+      "modifiedAt": "2026-12-03T01:14:46.347000Z",
+      "url": "https://drive.google.com/file/d/1E4vD1rYThHNLg9bDAmLjvQm1zShYdWcP/view?usp=drivesdk"
+    },
     {
       "id": "1iTc8fmRqu_bXyrt0fHOPKtPctA36wy-T",
       "path": "GamingPlus/nezha/OS3/DeadZone_GamingPlus_V1.1_NEZHA_A16_CN_20261203.zip",
@@ -1479,5 +1501,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "11057359449552c19db92a7e4d9891b08abef68f5c855fa30ac2d99ea57a321a2"
+  "scanAfter": "1348b16955532840477c8d76a7c91c184cb3f3235ac264eb8f9ee8868d27b0f55"
 }
