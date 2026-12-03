@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T00:23:58.315289Z",
+  "generatedAt": "2026-12-03T00:24:27.746991Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "munch",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MUNCH_A14_CN_20261203.zip",
+      "size": 4355582206,
+      "modifiedAt": "2026-12-03T00:24:10.617Z",
+      "url": "https://pixeldrain.com/u/HMK6UHnq"
+    },
     {
       "project": "GamingPlus",
       "codename": "moon",
