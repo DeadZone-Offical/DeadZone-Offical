@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T07:14:46.777526Z",
+  "generatedAt": "2026-12-03T07:17:16.637006Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "zizhan",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_ZIZHAN_A15_CN_20261203.zip",
+      "size": 5687631483,
+      "modifiedAt": "2026-12-03T07:16:51.336Z",
+      "url": "https://pixeldrain.com/u/tvpcdF1h"
+    },
     {
       "project": "GamingPlus",
       "codename": "yupei",
