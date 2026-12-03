@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T02:22:10.060034Z",
+  "generatedAt": "2026-12-03T02:35:09.321364Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "popsicle",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_POPSICLE_A17_CN_20261203.zip",
+      "size": 8914753392,
+      "modifiedAt": "2026-12-03T02:34:52.106Z",
+      "url": "https://pixeldrain.com/u/EK2Aatum"
+    },
     {
       "project": "GamingPlus",
       "codename": "redwood",
