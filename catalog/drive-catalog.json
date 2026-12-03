@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T03:10:10.561061Z",
+  "generatedAt": "2026-12-03T03:16:06.881358Z",
   "artifacts": [
     {
       "id": "1JuCZarFnt6uYY_daXrfepvKxT7ExbZfT",
@@ -14,6 +14,17 @@
       "size": 5459058187,
       "modifiedAt": "2026-12-03T03:08:34.549000Z",
       "url": "https://drive.google.com/file/d/1JuCZarFnt6uYY_daXrfepvKxT7ExbZfT/view?usp=drivesdk"
+    },
+    {
+      "id": "1pL3phcVeS9COzEKixmbXDhNLh0p24Zix",
+      "path": "GamingPlus/rothko/OS3/DeadZone_GamingPlus_V1.1_ROTHKO_A16_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "rothko",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_ROTHKO_A16_CN_20261203.zip",
+      "size": 6502767146,
+      "modifiedAt": "2026-12-03T02:49:47.680000Z",
+      "url": "https://drive.google.com/file/d/1pL3phcVeS9COzEKixmbXDhNLh0p24Zix/view?usp=drivesdk"
     },
     {
       "id": "1LjiTTkWUhZWqREqhHo5GNSfhvPJwzjl4",
@@ -1556,5 +1567,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "17dffa13ffe67242286700f08b9976b189dc2e267f86e7553af65a1d37ff51a6d"
+  "scanAfter": "18cf4287164fcc8e89ccf496029b6d33eb9c0af25a96763b205f7a6ab068816ea"
 }
