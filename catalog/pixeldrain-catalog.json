@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T04:35:09.478435Z",
+  "generatedAt": "2026-12-03T04:38:27.144877Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "thor",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_THOR_A15_CN_20261203.zip",
+      "size": 5627119347,
+      "modifiedAt": "2026-12-03T04:38:08.924Z",
+      "url": "https://pixeldrain.com/u/WsgQLedh"
+    },
     {
       "project": "GamingPlus",
       "codename": "taiko",
