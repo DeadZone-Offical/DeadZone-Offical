@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T00:13:09.541124Z",
+  "generatedAt": "2026-12-03T00:27:11.702309Z",
   "artifacts": [
+    {
+      "id": "1FLIgss9LMCQgaGgN4IfUwUFbyC-nb5P2",
+      "path": "GamingPlus/miro/OS3/DeadZone_GamingPlus_V1.1_MIRO_A16_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "miro",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_MIRO_A16_CN_20261203.zip",
+      "size": 7987803737,
+      "modifiedAt": "2026-12-02T23:54:53.352000Z",
+      "url": "https://drive.google.com/file/d/1FLIgss9LMCQgaGgN4IfUwUFbyC-nb5P2/view?usp=drivesdk"
+    },
     {
       "id": "1oRafpy3mWaEXasZPC6G4Flxn7W3SRHZx",
       "path": "GamingPlus/matisse/OS1/DeadZone_GamingPlus_V1.1_MATISSE_A14_CN_20261203.zip",
@@ -1369,5 +1380,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1411d14f5bc8f0753b42bad1daadf42a0e928297ae70db60413dfc9e1fdb5fb65"
+  "scanAfter": "165b3af9202dfa65b0a7f4b47cc83220b8a1f8b1b978b8822a315038732fd0df4"
 }
