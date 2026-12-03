@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T01:01:06.187285Z",
+  "generatedAt": "2026-12-03T01:16:06.966107Z",
   "artifacts": [
     {
       "id": "1iTc8fmRqu_bXyrt0fHOPKtPctA36wy-T",
@@ -38,6 +38,17 @@
       "url": "https://drive.google.com/file/d/1dpR8I-U92mJzFwP6R0lmLFQSd36i03Ns/view?usp=drivesdk"
     },
     {
+      "id": "1AKldkXI6hPzGikw0WLN2KfPohJc-j6_A",
+      "path": "GamingPlus/houji/OS3/DeadZone_GamingPlus_V1.1_HOUJI_A16_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_HOUJI_A16_CN_20261203.zip",
+      "size": 6264699488,
+      "modifiedAt": "2026-12-03T00:18:39.449000Z",
+      "url": "https://drive.google.com/file/d/1AKldkXI6hPzGikw0WLN2KfPohJc-j6_A/view?usp=drivesdk"
+    },
+    {
       "id": "1sUjmt-Nsb76duLfvnxlasXZrgn1mB_bZ",
       "path": "GamingPlus/mondrian/OS1/DeadZone_GamingPlus_V1.1_MONDRIAN_A14_CN_20261203.zip",
       "project": "GamingPlus",
@@ -58,6 +69,17 @@
       "size": 7987803737,
       "modifiedAt": "2026-12-02T23:54:53.352000Z",
       "url": "https://drive.google.com/file/d/1FLIgss9LMCQgaGgN4IfUwUFbyC-nb5P2/view?usp=drivesdk"
+    },
+    {
+      "id": "1oblV37NP7BWQgWS6ILGeT_phcL8MQhPp",
+      "path": "GamingPlus/mayfly/OS1/DeadZone_GamingPlus_V1.1_MAYFLY_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "mayfly",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_MAYFLY_A14_CN_20261203.zip",
+      "size": 4973417120,
+      "modifiedAt": "2026-12-02T23:54:41.556000Z",
+      "url": "https://drive.google.com/file/d/1oblV37NP7BWQgWS6ILGeT_phcL8MQhPp/view?usp=drivesdk"
     },
     {
       "id": "1oRafpy3mWaEXasZPC6G4Flxn7W3SRHZx",
@@ -1457,5 +1479,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1e6b97849c35df1ee32b564a94dca9ffbda34863bf601eeaafde0b088d0166cf0"
+  "scanAfter": "1fd2709b84a0d77281aa8216c982a14de18fecb6aa43953bbee3901c6e48ef914"
 }
