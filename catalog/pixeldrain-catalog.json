@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T00:55:05.856136Z",
+  "generatedAt": "2026-12-03T00:55:32.657401Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "nuwa",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_NUWA_A15_CN_20261203.zip",
+      "size": 5861323890,
+      "modifiedAt": "2026-12-03T00:55:16.306Z",
+      "url": "https://pixeldrain.com/u/rD72sJyJ"
+    },
     {
       "project": "GamingPlus",
       "codename": "nuwa",
