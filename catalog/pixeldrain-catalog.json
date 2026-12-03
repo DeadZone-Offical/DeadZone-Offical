@@ -1,8 +1,26 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T03:38:42.420168Z",
+  "generatedAt": "2026-12-03T03:46:11.722212Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "socrates",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SOCRATES_A15_CN_20261203.zip",
+      "size": 5839867335,
+      "modifiedAt": "2026-12-03T03:46:05.340Z",
+      "url": "https://pixeldrain.com/u/mmxGm8a8"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "socrates",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SOCRATES_A14_CN_20261203.zip",
+      "size": 5478496606,
+      "modifiedAt": "2026-12-03T03:45:56.646Z",
+      "url": "https://pixeldrain.com/u/PjKrJfnJ"
+    },
     {
       "project": "GamingPlus",
       "codename": "shuntian",
