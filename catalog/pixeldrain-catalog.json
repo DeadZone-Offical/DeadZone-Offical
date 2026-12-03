@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T02:40:41.094811Z",
+  "generatedAt": "2026-12-03T02:51:01.078680Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "rubens",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_RUBENS_A14_CN_20261203.zip",
+      "size": 5252943722,
+      "modifiedAt": "2026-12-03T02:50:40.405Z",
+      "url": "https://pixeldrain.com/u/QbBMHD6n"
+    },
     {
       "project": "GamingPlus",
       "codename": "rembrandt",
