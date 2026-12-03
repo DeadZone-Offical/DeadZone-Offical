@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T05:46:32.068199Z",
+  "generatedAt": "2026-12-03T05:47:22.455352Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "xaga",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_XAGA_A14_CN_20261203.zip",
+      "size": 5323373188,
+      "modifiedAt": "2026-12-03T05:47:05.424Z",
+      "url": "https://pixeldrain.com/u/ULsY98Bn"
+    },
     {
       "project": "GamingPlus",
       "codename": "xaga",
