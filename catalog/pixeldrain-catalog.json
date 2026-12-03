@@ -1,8 +1,26 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T03:19:09.886299Z",
+  "generatedAt": "2026-12-03T03:25:01.929915Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "ruyi",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_RUYI_A14_CN_20261203.zip",
+      "size": 6435223260,
+      "modifiedAt": "2026-12-03T03:24:50.142Z",
+      "url": "https://pixeldrain.com/u/G1V2vQ8Z"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "shennong",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SHENNONG_A15_CN_20261203.zip",
+      "size": 6259680209,
+      "modifiedAt": "2026-12-03T03:24:42.078Z",
+      "url": "https://pixeldrain.com/u/U1z24tSq"
+    },
     {
       "project": "GamingPlus",
       "codename": "sheng",
