@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T06:30:30.442334Z",
+  "generatedAt": "2026-12-03T06:34:52.081146Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "yuechu",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_YUECHU_A15_CN_20261203.zip",
+      "size": 5764196262,
+      "modifiedAt": "2026-12-03T06:34:36.039Z",
+      "url": "https://pixeldrain.com/u/FE5aBQFi"
+    },
     {
       "project": "GamingPlus",
       "codename": "yunluo",
