@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T05:23:00.552239Z",
+  "generatedAt": "2026-12-03T05:29:07.815046Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "vermeer",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_VERMEER_A15_CN_20261203.zip",
+      "size": 6486919298,
+      "modifiedAt": "2026-12-03T05:28:53.421Z",
+      "url": "https://pixeldrain.com/u/RirW3PSS"
+    },
     {
       "project": "GamingPlus",
       "codename": "vili",
