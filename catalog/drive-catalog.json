@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T05:02:09.619239Z",
+  "generatedAt": "2026-12-03T05:04:07.418680Z",
   "artifacts": [
+    {
+      "id": "1gmHw_0YJoTBX6m1mXVgEBsX4oXYu1KCx",
+      "path": "GamingPlus/star/OS1/DeadZone_GamingPlus_V1.1_STAR_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "star",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_STAR_A14_CN_20261203.zip",
+      "size": 4834123651,
+      "modifiedAt": "2026-12-03T04:08:30.446000Z",
+      "url": "https://drive.google.com/file/d/1gmHw_0YJoTBX6m1mXVgEBsX4oXYu1KCx/view?usp=drivesdk"
+    },
     {
       "id": "1LJtDRrR-_Fv_Qir12Fpqn9eNW0JJ27S4",
       "path": "GamingPlus/socrates/OS3/DeadZone_GamingPlus_V1.1_SOCRATES_A16_CN_20261203.zip",
@@ -1699,5 +1710,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "11f4e5daad68aeba60b968dc1677b056ead7b607522d0a80a3c7e3b887a484a72"
+  "scanAfter": "12dbad338e8bfa3e657cab1cc8a8abbdc2d1b548997e98d95f73644f78322ff26"
 }
