@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T02:35:09.321364Z",
+  "generatedAt": "2026-12-03T02:40:41.094811Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "rembrandt",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_REMBRANDT_A14_CN_20261203.zip",
+      "size": 5038890678,
+      "modifiedAt": "2026-12-03T02:40:22.726Z",
+      "url": "https://pixeldrain.com/u/uxz1JgZs"
+    },
     {
       "project": "GamingPlus",
       "codename": "popsicle",
