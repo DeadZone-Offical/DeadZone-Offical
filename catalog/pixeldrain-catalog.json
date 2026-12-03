@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T00:24:27.746991Z",
+  "generatedAt": "2026-12-03T00:43:08.480582Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "muyu",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MUYU_A17_CN_20261203.zip",
+      "size": 8071402191,
+      "modifiedAt": "2026-12-03T00:42:50.766Z",
+      "url": "https://pixeldrain.com/u/X5TBPfGJ"
+    },
     {
       "project": "GamingPlus",
       "codename": "munch",
