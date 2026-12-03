@@ -2,8 +2,30 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T03:35:08.798505Z",
+  "generatedAt": "2026-12-03T03:48:16.651434Z",
   "artifacts": [
+    {
+      "id": "1FnL_pYrsip-cuN5HCKzi0redNeympO7n",
+      "path": "GamingPlus/ruyi/OS2/DeadZone_GamingPlus_V1.1_RUYI_A15_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "ruyi",
+      "os": "OS2",
+      "name": "DeadZone_GamingPlus_V1.1_RUYI_A15_CN_20261203.zip",
+      "size": 6884445114,
+      "modifiedAt": "2026-12-03T03:40:48.202000Z",
+      "url": "https://drive.google.com/file/d/1FnL_pYrsip-cuN5HCKzi0redNeympO7n/view?usp=drivesdk"
+    },
+    {
+      "id": "1rxrgW8G7K3WLdgs9gBUDd9SXXPaHznZu",
+      "path": "GamingPlus/sheng/OS2/DeadZone_GamingPlus_V1.1_SHENG_A15_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "sheng",
+      "os": "OS2",
+      "name": "DeadZone_GamingPlus_V1.1_SHENG_A15_CN_20261203.zip",
+      "size": 6783961655,
+      "modifiedAt": "2026-12-03T03:31:44.745000Z",
+      "url": "https://drive.google.com/file/d/1rxrgW8G7K3WLdgs9gBUDd9SXXPaHznZu/view?usp=drivesdk"
+    },
     {
       "id": "1JuCZarFnt6uYY_daXrfepvKxT7ExbZfT",
       "path": "GamingPlus/rubens/OS2/DeadZone_GamingPlus_V1.1_RUBENS_A14_CN_20261203.zip",
@@ -168,6 +190,17 @@
       "size": 4895625176,
       "modifiedAt": "2026-12-03T00:17:37.178000Z",
       "url": "https://drive.google.com/file/d/1sUjmt-Nsb76duLfvnxlasXZrgn1mB_bZ/view?usp=drivesdk"
+    },
+    {
+      "id": "1io0evBwCYsyyXZGGYZp2Gg4KsIGyXlL3",
+      "path": "GamingPlus/mondrian/OS3/DeadZone_GamingPlus_V1.1_MONDRIAN_A15_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "mondrian",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_MONDRIAN_A15_CN_20261203.zip",
+      "size": 5403506919,
+      "modifiedAt": "2026-12-03T00:10:28.715000Z",
+      "url": "https://drive.google.com/file/d/1io0evBwCYsyyXZGGYZp2Gg4KsIGyXlL3/view?usp=drivesdk"
     },
     {
       "id": "1FLIgss9LMCQgaGgN4IfUwUFbyC-nb5P2",
@@ -1600,5 +1633,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1c820904f9ddf302645000fb5cc9f9decbb8a6fa22d390e90a3e6fac76c08edc6"
+  "scanAfter": "1f88a84aee93eb20b7cb428f179235f9310f5985e64b34886c3b99645eebe059a"
 }
