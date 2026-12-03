@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T05:52:10.266580Z",
+  "generatedAt": "2026-12-03T06:14:09.474765Z",
   "artifacts": [
     {
       "id": "16X-fOoWicm_nwr4Ir0oczcSDMaABneHJ",
@@ -190,6 +190,17 @@
       "size": 5280249563,
       "modifiedAt": "2026-12-03T02:30:49.485000Z",
       "url": "https://drive.google.com/file/d/1LjiTTkWUhZWqREqhHo5GNSfhvPJwzjl4/view?usp=drivesdk"
+    },
+    {
+      "id": "1V_U76DZrPu3vfyOH-YscOgeMDI36V4P2",
+      "path": "GamingPlus/psyche/OS1/DeadZone_GamingPlus_V1.1_PSYCHE_A13_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "psyche",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_PSYCHE_A13_CN_20261203.zip",
+      "size": 3880826700,
+      "modifiedAt": "2026-12-03T02:15:38.932000Z",
+      "url": "https://drive.google.com/file/d/1V_U76DZrPu3vfyOH-YscOgeMDI36V4P2/view?usp=drivesdk"
     },
     {
       "id": "1sKPzdsAhEPssYJKa-pxX_7ut7rE7nckd",
@@ -1765,5 +1776,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "18e0c05762b9fb4eee48c8421ab07291df236a03dd443cba7699fabe8745e59fa"
+  "scanAfter": "19e60a50470403d5a286c808ed6310ebd3a68d14c50ec41a2be6c43849d1b7b1f"
 }
