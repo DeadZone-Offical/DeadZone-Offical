@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T05:30:07.343062Z",
+  "generatedAt": "2026-12-03T05:30:32.122062Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "viva",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_VIVA_A13_ID_20261203.zip",
+      "size": 3079771674,
+      "modifiedAt": "2026-12-03T05:30:14.049Z",
+      "url": "https://pixeldrain.com/u/1SFnpvQo"
+    },
     {
       "project": "GamingPlus",
       "codename": "vida",
