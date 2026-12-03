@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T05:54:56.328852Z",
+  "generatedAt": "2026-12-03T06:05:31.629943Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "xuanyuan",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_XUANYUAN_A16_CN_20261203.zip",
+      "size": 9204951782,
+      "modifiedAt": "2026-12-03T06:05:11.802Z",
+      "url": "https://pixeldrain.com/u/aL4SPZv1"
+    },
     {
       "project": "GamingPlus",
       "codename": "xun",
