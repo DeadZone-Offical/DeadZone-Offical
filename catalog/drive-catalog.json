@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T03:53:09.026941Z",
+  "generatedAt": "2026-12-03T05:02:09.619239Z",
   "artifacts": [
+    {
+      "id": "1LJtDRrR-_Fv_Qir12Fpqn9eNW0JJ27S4",
+      "path": "GamingPlus/socrates/OS3/DeadZone_GamingPlus_V1.1_SOCRATES_A16_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "socrates",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_SOCRATES_A16_CN_20261203.zip",
+      "size": 6189335089,
+      "modifiedAt": "2026-12-03T03:49:46.696000Z",
+      "url": "https://drive.google.com/file/d/1LJtDRrR-_Fv_Qir12Fpqn9eNW0JJ27S4/view?usp=drivesdk"
+    },
     {
       "id": "1FnL_pYrsip-cuN5HCKzi0redNeympO7n",
       "path": "GamingPlus/ruyi/OS2/DeadZone_GamingPlus_V1.1_RUYI_A15_CN_20261203.zip",
@@ -27,6 +38,17 @@
       "url": "https://drive.google.com/file/d/1rxrgW8G7K3WLdgs9gBUDd9SXXPaHznZu/view?usp=drivesdk"
     },
     {
+      "id": "14DF_OuTbSs9xURck-2LrQo_Acum5Bifo",
+      "path": "GamingPlus/ruyi/OS3/DeadZone_GamingPlus_V1.1_RUYI_A16_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "ruyi",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_RUYI_A16_CN_20261203.zip",
+      "size": 7106237651,
+      "modifiedAt": "2026-12-03T03:14:37.275000Z",
+      "url": "https://drive.google.com/file/d/14DF_OuTbSs9xURck-2LrQo_Acum5Bifo/view?usp=drivesdk"
+    },
+    {
       "id": "1JuCZarFnt6uYY_daXrfepvKxT7ExbZfT",
       "path": "GamingPlus/rubens/OS2/DeadZone_GamingPlus_V1.1_RUBENS_A14_CN_20261203.zip",
       "project": "GamingPlus",
@@ -36,6 +58,17 @@
       "size": 5459058187,
       "modifiedAt": "2026-12-03T03:08:34.549000Z",
       "url": "https://drive.google.com/file/d/1JuCZarFnt6uYY_daXrfepvKxT7ExbZfT/view?usp=drivesdk"
+    },
+    {
+      "id": "13uYPGrS5EXPhA7ORQM_aGULhYvQNwpqO",
+      "path": "GamingPlus/ruby/OS2/DeadZone_GamingPlus_V1.1_RUBY_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "ruby",
+      "os": "OS2",
+      "name": "DeadZone_GamingPlus_V1.1_RUBY_A14_CN_20261203.zip",
+      "size": 4807259969,
+      "modifiedAt": "2026-12-03T02:51:47.933000Z",
+      "url": "https://drive.google.com/file/d/13uYPGrS5EXPhA7ORQM_aGULhYvQNwpqO/view?usp=drivesdk"
     },
     {
       "id": "1attXPXvuSQDxNkkffzxvQUq9sMuE7u5P",
@@ -58,6 +91,17 @@
       "size": 6502767146,
       "modifiedAt": "2026-12-03T02:49:47.680000Z",
       "url": "https://drive.google.com/file/d/1pL3phcVeS9COzEKixmbXDhNLh0p24Zix/view?usp=drivesdk"
+    },
+    {
+      "id": "1anMOCAzJHMzzE1WI_mdce25uCF95YoiS",
+      "path": "GamingPlus/rothko/OS2/DeadZone_GamingPlus_V1.1_ROTHKO_A15_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "rothko",
+      "os": "OS2",
+      "name": "DeadZone_GamingPlus_V1.1_ROTHKO_A15_CN_20261203.zip",
+      "size": 6649484097,
+      "modifiedAt": "2026-12-03T02:45:45.355000Z",
+      "url": "https://drive.google.com/file/d/1anMOCAzJHMzzE1WI_mdce25uCF95YoiS/view?usp=drivesdk"
     },
     {
       "id": "1bhV_kV4RZ0oDm-cZwMKs7jqLf4hhsQjK",
@@ -102,6 +146,17 @@
       "size": 3865109876,
       "modifiedAt": "2026-12-03T01:59:33.713000Z",
       "url": "https://drive.google.com/file/d/1u5ddGcopL_GyFhROFGjf5MGkLV7JX-rM/view?usp=drivesdk"
+    },
+    {
+      "id": "1zTFnT7uLDVAxbu7Y712bq8Wu3mcNsnGc",
+      "path": "GamingPlus/pandora/OS4/DeadZone_GamingPlus_V1.1_PANDORA_A17_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "pandora",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.1_PANDORA_A17_CN_20261203.zip",
+      "size": 8920971796,
+      "modifiedAt": "2026-12-03T01:56:30.219000Z",
+      "url": "https://drive.google.com/file/d/1zTFnT7uLDVAxbu7Y712bq8Wu3mcNsnGc/view?usp=drivesdk"
     },
     {
       "id": "1E4vD1rYThHNLg9bDAmLjvQm1zShYdWcP",
@@ -1644,5 +1699,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "109213d8af8476cc15f824e667cf23e7b82f4f54682acf10407199a4d94d50324"
+  "scanAfter": "11f4e5daad68aeba60b968dc1677b056ead7b607522d0a80a3c7e3b887a484a72"
 }
