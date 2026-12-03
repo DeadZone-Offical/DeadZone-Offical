@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T10:48:47.531001Z",
+  "generatedAt": "2026-12-03T10:56:06.479479Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "pissarro",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_PISSARRO_A13_CN_20261203.zip",
+      "size": 3865109790,
+      "modifiedAt": "2026-12-03T10:55:47.040Z",
+      "url": "https://pixeldrain.com/u/pdQWuQzt"
+    },
     {
       "project": "GamingPlus",
       "codename": "fire",
