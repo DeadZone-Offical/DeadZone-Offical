@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T03:34:05.926321Z",
+  "generatedAt": "2026-12-03T03:38:42.420168Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "shuntian",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SHUNTIAN_A17_CN_20261203.zip",
+      "size": 8280990791,
+      "modifiedAt": "2026-12-03T03:38:27.193Z",
+      "url": "https://pixeldrain.com/u/SHvYscgD"
+    },
     {
       "project": "GamingPlus",
       "codename": "shennong",
