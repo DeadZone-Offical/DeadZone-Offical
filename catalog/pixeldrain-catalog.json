@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T04:49:46.743902Z",
+  "generatedAt": "2026-12-03T04:50:09.836199Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "thor",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_THOR_A15_CN_20261203.zip",
+      "size": 5419512401,
+      "modifiedAt": "2026-12-03T04:49:49.740Z",
+      "url": "https://pixeldrain.com/u/JquQ9AvS"
+    },
     {
       "project": "GamingPlus",
       "codename": "thyme",
