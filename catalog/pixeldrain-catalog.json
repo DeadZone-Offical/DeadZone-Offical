@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T05:29:07.815046Z",
+  "generatedAt": "2026-12-03T05:30:07.343062Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "vida",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_VIDA_A13_IN_20261203.zip",
+      "size": 3117911975,
+      "modifiedAt": "2026-12-03T05:29:49.007Z",
+      "url": "https://pixeldrain.com/u/QzdEDTiy"
+    },
     {
       "project": "GamingPlus",
       "codename": "vermeer",
