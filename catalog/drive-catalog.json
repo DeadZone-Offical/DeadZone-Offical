@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T00:27:11.702309Z",
+  "generatedAt": "2026-12-03T00:47:09.838896Z",
   "artifacts": [
     {
       "id": "1FLIgss9LMCQgaGgN4IfUwUFbyC-nb5P2",
@@ -58,6 +58,17 @@
       "size": 3754119239,
       "modifiedAt": "2026-12-02T22:32:34.107000Z",
       "url": "https://drive.google.com/file/d/1EWTgmFTp1znqTJpXfCKRjxqOhFIcxsR6/view?usp=drivesdk"
+    },
+    {
+      "id": "12h5qzyn5NOT2PGso7q2B6Kx08r8xSVsV",
+      "path": "GamingPlus/hongkong/OS4/DeadZone_GamingPlus_V1.1_HONGKONG_A17_CN_20261202.zip",
+      "project": "GamingPlus",
+      "codename": "hongkong",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.1_HONGKONG_A17_CN_20261202.zip",
+      "size": 11471731358,
+      "modifiedAt": "2026-12-02T22:25:29.403000Z",
+      "url": "https://drive.google.com/file/d/12h5qzyn5NOT2PGso7q2B6Kx08r8xSVsV/view?usp=drivesdk"
     },
     {
       "id": "19kz6OZwWjvHJ07K0LUErnR6l6AJjEZqH",
@@ -1380,5 +1391,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1674a5f85d493bb7cb7084b076fed74fca436ec8ffaa10e3a8104fac6ef59dcea"
+  "scanAfter": "17fae3726a2c07e5e138c6920f3c0be7e8c86a68f33252246e52b5d0fa5ec60e2"
 }
