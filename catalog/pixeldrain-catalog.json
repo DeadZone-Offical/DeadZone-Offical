@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T05:14:23.394841Z",
+  "generatedAt": "2026-12-03T05:23:00.552239Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "vili",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_VILI_A14_EU_20261203.zip",
+      "size": 4359952195,
+      "modifiedAt": "2026-12-03T05:22:50.451Z",
+      "url": "https://pixeldrain.com/u/Qdo1WQzB"
+    },
     {
       "project": "GamingPlus",
       "codename": "venus",
