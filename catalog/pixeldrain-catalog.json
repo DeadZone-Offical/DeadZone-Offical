@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T04:15:31.245846Z",
+  "generatedAt": "2026-12-03T04:22:30.232923Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "sunstone",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SUNSTONE_A14_CN_20261203.zip",
+      "size": 3878362146,
+      "modifiedAt": "2026-12-03T04:22:08.557Z",
+      "url": "https://pixeldrain.com/u/F9pasobc"
+    },
     {
       "project": "GamingPlus",
       "codename": "steppe",
