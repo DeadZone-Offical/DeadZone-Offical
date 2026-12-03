@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T15:24:09.707558Z",
+  "generatedAt": "2026-12-03T18:43:08.736929Z",
   "artifacts": [
+    {
+      "id": "1iP0Os3dwuhjCeMVAjztgB3MU-AB4xV9R",
+      "path": "Stable/ZORN/OS4/DeadZone_Stable_V2.08_ZORN_OS4.0.2.0.XOKMIXM_GlobalStable-A17.zip",
+      "project": "Stable",
+      "codename": "zorn",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ZORN_OS4.0.2.0.XOKMIXM_GlobalStable-A17.zip",
+      "size": 5859674572,
+      "modifiedAt": "2026-12-03T18:36:08.883000Z",
+      "url": "https://drive.google.com/file/d/1iP0Os3dwuhjCeMVAjztgB3MU-AB4xV9R/view?usp=drivesdk"
+    },
     {
       "id": "1Ch_FIoBFwxgM8vnd9J2WaZHFH-ZrNuxY",
       "path": "Stable/NEZHA/OS4/DeadZone_Stable_V2.08_NEZHA_OS4.0.3.0.XPAMIXM_GlobalStable-A17.zip",
@@ -14,6 +25,17 @@
       "size": 8792164778,
       "modifiedAt": "2026-12-03T15:16:45.868000Z",
       "url": "https://drive.google.com/file/d/1Ch_FIoBFwxgM8vnd9J2WaZHFH-ZrNuxY/view?usp=drivesdk"
+    },
+    {
+      "id": "1q3jH542SaUzDn2jvEHTfhkzx_ZlAsdDE",
+      "path": "GamingPlus/fire/OS1/DeadZone_GamingPlus_V1.1_FIRE_A14_EU_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "fire",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_FIRE_A14_EU_20261203.zip",
+      "size": 3485414543,
+      "modifiedAt": "2026-12-03T14:24:30.469000Z",
+      "url": "https://drive.google.com/file/d/1q3jH542SaUzDn2jvEHTfhkzx_ZlAsdDE/view?usp=drivesdk"
     },
     {
       "id": "1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU",
@@ -69,6 +91,17 @@
       "size": 6988225028,
       "modifiedAt": "2026-12-03T05:08:42.224000Z",
       "url": "https://drive.google.com/file/d/16X-fOoWicm_nwr4Ir0oczcSDMaABneHJ/view?usp=drivesdk"
+    },
+    {
+      "id": "1nu9_XVn0q2YocrUkAW1xFN6Gf4LB2DK9",
+      "path": "GamingPlus/tanzanite/OS1/DeadZone_GamingPlus_V1.1_TANZANITE_A14_EU_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "tanzanite",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_TANZANITE_A14_EU_20261203.zip",
+      "size": 3855084673,
+      "modifiedAt": "2026-12-03T04:29:39.346000Z",
+      "url": "https://drive.google.com/file/d/1nu9_XVn0q2YocrUkAW1xFN6Gf4LB2DK9/view?usp=drivesdk"
     },
     {
       "id": "1tA8IwsodZAc8cbmGSfItXPixkzcXEUlK",
@@ -1094,17 +1127,6 @@
       "url": "https://drive.google.com/file/d/1hG7fYlzGDZpwwsUtUl9rtFBf0hLXEQhr/view?usp=drivesdk"
     },
     {
-      "id": "1iP0Os3dwuhjCeMVAjztgB3MU-AB4xV9R",
-      "path": "Stable/ZORN/OS4/DeadZone_Stable_V2.08_ZORN_OS4.0.2.0.XOKMIXM_GlobalStable-A17.zip",
-      "project": "Stable",
-      "codename": "zorn",
-      "os": "OS4",
-      "name": "DeadZone_Stable_V2.08_ZORN_OS4.0.2.0.XOKMIXM_GlobalStable-A17.zip",
-      "size": 5859678766,
-      "modifiedAt": "2026-11-30T05:28:30.082000Z",
-      "url": "https://drive.google.com/file/d/1iP0Os3dwuhjCeMVAjztgB3MU-AB4xV9R/view?usp=drivesdk"
-    },
-    {
       "id": "16zKXSDp7j30VulhUn9Rz31M7wet93MIx",
       "path": "GamingPlus/houji/OS3/DeadZone_GamingPlus_V1.1_HOUJI.zip",
       "project": "GamingPlus",
@@ -1853,5 +1875,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "102e320b84fa11ae4b4e05a1ea5eb6e54ecf18765912c1bbcf4278eb2951b0af4"
+  "scanAfter": "10e43cdace8cc39fe5cdb59b7e2757f200a479f704406107c1da24588fea39244"
 }
