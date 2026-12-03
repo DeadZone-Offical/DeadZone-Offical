@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T05:02:21.568808Z",
+  "generatedAt": "2026-12-03T05:02:58.042231Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "uke",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_UKE_A16_CN_20261203.zip",
+      "size": 7584466510,
+      "modifiedAt": "2026-12-03T05:02:40.816Z",
+      "url": "https://pixeldrain.com/u/rwQUL5sq"
+    },
     {
       "project": "GamingPlus",
       "codename": "umi",
