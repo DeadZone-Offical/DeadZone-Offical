@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T06:59:18.486683Z",
+  "generatedAt": "2026-12-03T07:04:35.031024Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "ziyi",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_ZIYI_A15_CN_20261203.zip",
+      "size": 5332915504,
+      "modifiedAt": "2026-12-03T07:04:17.059Z",
+      "url": "https://pixeldrain.com/u/3e5aZX8M"
+    },
     {
       "project": "GamingPlus",
       "codename": "zircon",
