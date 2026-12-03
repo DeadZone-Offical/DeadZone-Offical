@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T06:36:09.239615Z",
+  "generatedAt": "2026-12-03T07:01:05.592018Z",
   "artifacts": [
+    {
+      "id": "1a-rhc5lCgKxsWx2qkS7-ISGMv_tA1-Q3",
+      "path": "GamingPlus/xuanyuan/OS4/DeadZone_GamingPlus_V1.1_XUANYUAN_A17_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "xuanyuan",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.1_XUANYUAN_A17_CN_20261203.zip",
+      "size": 9443435718,
+      "modifiedAt": "2026-12-03T06:10:51.191000Z",
+      "url": "https://drive.google.com/file/d/1a-rhc5lCgKxsWx2qkS7-ISGMv_tA1-Q3/view?usp=drivesdk"
+    },
     {
       "id": "17bv6u_7n-8RJAs_XEquu8ycCf1jt0wrJ",
       "path": "GamingPlus/xuanyuan/OS2/DeadZone_GamingPlus_V1.1_XUANYUAN_A15_CN_20261203.zip",
@@ -1820,5 +1831,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1f2eca6c4a8a50209d47c790bed74c6b1b5fa6fd7d8ea3a4c872b245906cf235b"
+  "scanAfter": "1f6c87cf399b80a2a79be957949b7e5d48f293bcdbf30eeb7b48cb1a9793a06e6"
 }
