@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T07:01:05.592018Z",
+  "generatedAt": "2026-12-03T07:46:25.034019Z",
   "artifacts": [
+    {
+      "id": "1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU",
+      "path": "Stable/DADA/OS4/DeadZone_Stable_V2.08_DADA_OS4.0.5.0.XOCCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "dada",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_DADA_OS4.0.5.0.XOCCNXM_ChinaStable-A17.zip",
+      "size": 8676541480,
+      "modifiedAt": "2026-12-03T07:04:25.429000Z",
+      "url": "https://drive.google.com/file/d/1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU/view?usp=drivesdk"
+    },
     {
       "id": "1a-rhc5lCgKxsWx2qkS7-ISGMv_tA1-Q3",
       "path": "GamingPlus/xuanyuan/OS4/DeadZone_GamingPlus_V1.1_XUANYUAN_A17_CN_20261203.zip",
@@ -1831,5 +1842,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "06cdb9a01dfc8e1873bee2570636babada1a32b300bde36fba68dfa0a103f80b9"
+  "scanAfter": "0b29bc7c0a363841819fc553ee5cac2948afaf56aa639a8946e88c13c67a34ac9"
 }
