@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T07:46:25.034019Z",
+  "generatedAt": "2026-12-03T15:24:09.707558Z",
   "artifacts": [
+    {
+      "id": "1Ch_FIoBFwxgM8vnd9J2WaZHFH-ZrNuxY",
+      "path": "Stable/NEZHA/OS4/DeadZone_Stable_V2.08_NEZHA_OS4.0.3.0.XPAMIXM_GlobalStable-A17.zip",
+      "project": "Stable",
+      "codename": "nezha",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_NEZHA_OS4.0.3.0.XPAMIXM_GlobalStable-A17.zip",
+      "size": 8792164778,
+      "modifiedAt": "2026-12-03T15:16:45.868000Z",
+      "url": "https://drive.google.com/file/d/1Ch_FIoBFwxgM8vnd9J2WaZHFH-ZrNuxY/view?usp=drivesdk"
+    },
     {
       "id": "1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU",
       "path": "Stable/DADA/OS4/DeadZone_Stable_V2.08_DADA_OS4.0.5.0.XOCCNXM_ChinaStable-A17.zip",
@@ -1842,5 +1853,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "0cc6d4b345085a25dc4e8848ab07379e2619ccce3d7a46f35ef4056092ac6ed01"
+  "scanAfter": "102e320b84fa11ae4b4e05a1ea5eb6e54ecf18765912c1bbcf4278eb2951b0af4"
 }
