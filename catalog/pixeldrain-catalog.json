@@ -1,8 +1,26 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T04:28:48.279595Z",
+  "generatedAt": "2026-12-03T04:35:09.478435Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "taiko",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_TAIKO_A15_CN_20261203.zip",
+      "size": 4171372972,
+      "modifiedAt": "2026-12-03T04:34:58.309Z",
+      "url": "https://pixeldrain.com/u/TJMTRVbV"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "tanzanite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_TANZANITE_A16_TW_20261203.zip",
+      "size": 4270496345,
+      "modifiedAt": "2026-12-03T04:34:51.304Z",
+      "url": "https://pixeldrain.com/u/hBdMacPZ"
+    },
     {
       "project": "GamingPlus",
       "codename": "sunstone",
