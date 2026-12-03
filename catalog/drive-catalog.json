@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T05:11:08.584459Z",
+  "generatedAt": "2026-12-03T05:25:08.764321Z",
   "artifacts": [
+    {
+      "id": "16X-fOoWicm_nwr4Ir0oczcSDMaABneHJ",
+      "path": "GamingPlus/uke/OS2/DeadZone_GamingPlus_V1.1_UKE_A15_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "uke",
+      "os": "OS2",
+      "name": "DeadZone_GamingPlus_V1.1_UKE_A15_CN_20261203.zip",
+      "size": 6988225028,
+      "modifiedAt": "2026-12-03T05:08:42.224000Z",
+      "url": "https://drive.google.com/file/d/16X-fOoWicm_nwr4Ir0oczcSDMaABneHJ/view?usp=drivesdk"
+    },
     {
       "id": "1gmHw_0YJoTBX6m1mXVgEBsX4oXYu1KCx",
       "path": "GamingPlus/star/OS1/DeadZone_GamingPlus_V1.1_STAR_A14_CN_20261203.zip",
@@ -14,6 +25,17 @@
       "size": 4834123651,
       "modifiedAt": "2026-12-03T04:08:30.446000Z",
       "url": "https://drive.google.com/file/d/1gmHw_0YJoTBX6m1mXVgEBsX4oXYu1KCx/view?usp=drivesdk"
+    },
+    {
+      "id": "1aAT24YlFJTjZE9jY578cw7XrXkBl1dqH",
+      "path": "GamingPlus/spark/OS2/DeadZone_GamingPlus_V1.1_SPARK_A15_IN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "spark",
+      "os": "OS2",
+      "name": "DeadZone_GamingPlus_V1.1_SPARK_A15_IN_20261203.zip",
+      "size": 3605676388,
+      "modifiedAt": "2026-12-03T03:57:30.090000Z",
+      "url": "https://drive.google.com/file/d/1aAT24YlFJTjZE9jY578cw7XrXkBl1dqH/view?usp=drivesdk"
     },
     {
       "id": "1p-F2TTFibo7POmq6M1kZlHyM58_mmNvA",
@@ -80,6 +102,17 @@
       "size": 5459058187,
       "modifiedAt": "2026-12-03T03:08:34.549000Z",
       "url": "https://drive.google.com/file/d/1JuCZarFnt6uYY_daXrfepvKxT7ExbZfT/view?usp=drivesdk"
+    },
+    {
+      "id": "1mmnGEc8k9htTFBbUw52jccqq6hviVDt-",
+      "path": "GamingPlus/ruby/OS1/DeadZone_GamingPlus_V1.1_RUBY_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "ruby",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_RUBY_A14_CN_20261203.zip",
+      "size": 4538415954,
+      "modifiedAt": "2026-12-03T03:05:41.221000Z",
+      "url": "https://drive.google.com/file/d/1mmnGEc8k9htTFBbUw52jccqq6hviVDt-/view?usp=drivesdk"
     },
     {
       "id": "13uYPGrS5EXPhA7ORQM_aGULhYvQNwpqO",
@@ -1721,5 +1754,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "143de9262746b03b0f6f40c8e25f721c03d58d05391ccc042fcde5b6e91f50186"
+  "scanAfter": "15c47ce997319faa472dafb7c9fe5622967844a7682635e0a485106d4ffc31072"
 }
