@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T06:10:56.339727Z",
+  "generatedAt": "2026-12-03T06:12:48.404566Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "yudi",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_YUDI_A15_CN_20261203.zip",
+      "size": 6206645094,
+      "modifiedAt": "2026-12-03T06:12:32.774Z",
+      "url": "https://pixeldrain.com/u/znEFcQJ3"
+    },
     {
       "project": "GamingPlus",
       "codename": "warsaw",
