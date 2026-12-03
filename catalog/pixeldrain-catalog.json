@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T02:54:10.803539Z",
+  "generatedAt": "2026-12-03T03:18:02.032666Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "sheng",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SHENG_A14_CN_20261203.zip",
+      "size": 5967780743,
+      "modifiedAt": "2026-12-03T03:17:44.674Z",
+      "url": "https://pixeldrain.com/u/SEpzV17A"
+    },
     {
       "project": "GamingPlus",
       "codename": "pudding",
