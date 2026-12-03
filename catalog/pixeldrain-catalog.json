@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T04:39:26.522523Z",
+  "generatedAt": "2026-12-03T04:43:56.842140Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "thor",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_THOR_A14_CN_20261203.zip",
+      "size": 5123331121,
+      "modifiedAt": "2026-12-03T04:43:38.730Z",
+      "url": "https://pixeldrain.com/u/Y6LzXYAD"
+    },
     {
       "project": "GamingPlus",
       "codename": "tanzanite",
