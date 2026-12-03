@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T10:56:06.479479Z",
+  "generatedAt": "2026-12-03T11:39:35.911142Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "amethyst",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_AMETHYST_A16_GL_20261203.zip",
+      "size": 5032888809,
+      "modifiedAt": "2026-12-03T11:39:12.500Z",
+      "url": "https://pixeldrain.com/u/GCwtvy6X"
+    },
     {
       "project": "GamingPlus",
       "codename": "pissarro",
