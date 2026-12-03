@@ -1,8 +1,26 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-02T23:45:48.987960Z",
+  "generatedAt": "2026-12-03T00:00:42.553656Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "mona",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MONA_A13_CN_20261203.zip",
+      "size": 4559015245,
+      "modifiedAt": "2026-12-03T00:00:26.322Z",
+      "url": "https://pixeldrain.com/u/2CcwcsyS"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "mayfly",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MAYFLY_A15_CN_20261203.zip",
+      "size": 5478312142,
+      "modifiedAt": "2026-12-03T00:00:25.168Z",
+      "url": "https://pixeldrain.com/u/D5poNjWw"
+    },
     {
       "project": "GamingPlus",
       "codename": "mayfly",
