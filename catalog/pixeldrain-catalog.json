@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T04:04:17.500145Z",
+  "generatedAt": "2026-12-03T04:06:53.871716Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "spring",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SPRING_A16_CN_20261203.zip",
+      "size": 4740082104,
+      "modifiedAt": "2026-12-03T04:06:31.091Z",
+      "url": "https://pixeldrain.com/u/VpLAkPco"
+    },
     {
       "project": "GamingPlus",
       "codename": "songyuan",
