@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T03:25:01.929915Z",
+  "generatedAt": "2026-12-03T03:34:05.926321Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "shennong",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_SHENNONG_A16_CN_20261203.zip",
+      "size": 6399221981,
+      "modifiedAt": "2026-12-03T03:33:48.458Z",
+      "url": "https://pixeldrain.com/u/f2tfJYcs"
+    },
     {
       "project": "GamingPlus",
       "codename": "ruyi",
