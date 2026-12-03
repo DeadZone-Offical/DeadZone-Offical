@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T00:02:40.029645Z",
+  "generatedAt": "2026-12-03T00:11:49.127938Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "miro",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MIRO_A17_CN_20261203.zip",
+      "size": 8218831386,
+      "modifiedAt": "2026-12-03T00:11:32.857Z",
+      "url": "https://pixeldrain.com/u/L7eBiLge"
+    },
     {
       "project": "GamingPlus",
       "codename": "mist",
