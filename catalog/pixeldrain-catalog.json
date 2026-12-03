@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T00:44:30.791932Z",
+  "generatedAt": "2026-12-03T00:48:46.294960Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "muyu",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_MUYU_A16_CN_20261203.zip",
+      "size": 7664362178,
+      "modifiedAt": "2026-12-03T00:48:27.590Z",
+      "url": "https://pixeldrain.com/u/nS5S7LxX"
+    },
     {
       "project": "GamingPlus",
       "codename": "nabu",
