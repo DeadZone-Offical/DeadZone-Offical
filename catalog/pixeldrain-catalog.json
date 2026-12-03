@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T01:59:22.635887Z",
+  "generatedAt": "2026-12-03T02:04:58.596879Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "plato",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_PLATO_A14_RU_20261203.zip",
+      "size": 4603722393,
+      "modifiedAt": "2026-12-03T02:04:43.547Z",
+      "url": "https://pixeldrain.com/u/7S16iMDP"
+    },
     {
       "project": "GamingPlus",
       "codename": "piano",
