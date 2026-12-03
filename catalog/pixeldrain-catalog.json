@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T02:51:01.078680Z",
+  "generatedAt": "2026-12-03T02:54:10.803539Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "pudding",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_PUDDING_A16_CN_20261203.zip",
+      "size": 7881635548,
+      "modifiedAt": "2026-12-03T02:53:51.188Z",
+      "url": "https://pixeldrain.com/u/QmM62aBZ"
+    },
     {
       "project": "GamingPlus",
       "codename": "rubens",
