@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T04:50:09.836199Z",
+  "generatedAt": "2026-12-03T04:58:44.973664Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "uke",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_UKE_A17_CN_20261203.zip",
+      "size": 8083545694,
+      "modifiedAt": "2026-12-03T04:58:28.347Z",
+      "url": "https://pixeldrain.com/u/RpKLrQmV"
+    },
     {
       "project": "GamingPlus",
       "codename": "thor",
