@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-03T18:43:08.736929Z",
+  "generatedAt": "2026-12-04T07:18:08.468757Z",
   "artifacts": [
     {
       "id": "1iP0Os3dwuhjCeMVAjztgB3MU-AB4xV9R",
@@ -11,8 +11,8 @@
       "codename": "zorn",
       "os": "OS4",
       "name": "DeadZone_Stable_V2.08_ZORN_OS4.0.2.0.XOKMIXM_GlobalStable-A17.zip",
-      "size": 5859674572,
-      "modifiedAt": "2026-12-03T18:36:08.883000Z",
+      "size": 5859679059,
+      "modifiedAt": "2026-12-04T07:11:45.576000Z",
       "url": "https://drive.google.com/file/d/1iP0Os3dwuhjCeMVAjztgB3MU-AB4xV9R/view?usp=drivesdk"
     },
     {
@@ -1875,5 +1875,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "10f4105e1a849f323ec52c7adca24342c332516b0d901f77a962bd8b9a9b2cf1f"
+  "scanAfter": "11016f14462cc56f21947fb3be8a874dc970683a066c1a5a769cf7bfa7a1166cd"
 }
