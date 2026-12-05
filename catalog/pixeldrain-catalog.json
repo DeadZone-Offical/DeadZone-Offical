@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-05T17:25:38.920812Z",
+  "generatedAt": "2026-12-05T18:48:20.364195Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "guitar",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_GUITAR_A16_GL_20261205.zip",
+      "size": 4121785499,
+      "modifiedAt": "2026-12-05T18:48:04.998Z",
+      "url": "https://pixeldrain.com/u/7CjF3jmT"
+    },
     {
       "project": "GamingPlus",
       "codename": "guitar",
