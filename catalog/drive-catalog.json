@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-05T23:22:09.560835Z",
+  "generatedAt": "2026-12-05T23:50:11.522793Z",
   "artifacts": [
     {
       "id": "1zPKhIG-Rdp8uF58vsRB7DwiUWEr3Eh9e",
@@ -93,6 +93,28 @@
       "url": "https://drive.google.com/file/d/1q3jH542SaUzDn2jvEHTfhkzx_ZlAsdDE/view?usp=drivesdk"
     },
     {
+      "id": "138zWSrpK62mb8_fR2LvomYAXEM9NyIQO",
+      "path": "GamingPlus/nezha/OS4/DeadZone_GamingPlus_V1.1_NEZHA_A17_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "nezha",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.1_NEZHA_A17_CN_20261203.zip",
+      "size": 9615762518,
+      "modifiedAt": "2026-12-03T11:03:45.765000Z",
+      "url": "https://drive.google.com/file/d/138zWSrpK62mb8_fR2LvomYAXEM9NyIQO/view?usp=drivesdk"
+    },
+    {
+      "id": "1WSHKY_fxUAPhoK6PCefYscjMmxoQXOXW",
+      "path": "GamingPlus/zorn/OS3/DeadZone_GamingPlus_V1.1_ZORN_A16_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "zorn",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_ZORN_A16_CN_20261203.zip",
+      "size": 6451414685,
+      "modifiedAt": "2026-12-03T07:43:51.973000Z",
+      "url": "https://drive.google.com/file/d/1WSHKY_fxUAPhoK6PCefYscjMmxoQXOXW/view?usp=drivesdk"
+    },
+    {
       "id": "1Z4yDjaa5B8czw6WJVFqta7vBia53THdr",
       "path": "GamingPlus/zizhan/OS1/DeadZone_GamingPlus_V1.1_ZIZHAN_A14_CN_20261203.zip",
       "project": "GamingPlus",
@@ -113,6 +135,17 @@
       "size": 5775041247,
       "modifiedAt": "2026-12-03T07:05:48.211000Z",
       "url": "https://drive.google.com/file/d/1IzMSi3pDoBTx0V7yUenHNzw9jS0gb19s/view?usp=drivesdk"
+    },
+    {
+      "id": "19nhcyaT00Z1dlxGgbtSrXEzOIV4WhKp3",
+      "path": "GamingPlus/zeus/OS1/DeadZone_GamingPlus_V1.1_ZEUS_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "zeus",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_ZEUS_A14_CN_20261203.zip",
+      "size": 4850963039,
+      "modifiedAt": "2026-12-03T06:40:36.203000Z",
+      "url": "https://drive.google.com/file/d/19nhcyaT00Z1dlxGgbtSrXEzOIV4WhKp3/view?usp=drivesdk"
     },
     {
       "id": "1YgE1YcsCN97Z3KiG9FYjIFr5NTuZfst7",
@@ -1930,5 +1963,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1ae497d9c2be95f7f7e5c822ab1be55b097967630bc3c9df2654e4f39337f3ee1"
+  "scanAfter": "1d792d3675b17979a224665898aa9ce1fcbd52b150176d5571683efe8c8450a12"
 }
