@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-03T23:29:12.307144Z",
+  "generatedAt": "2026-12-05T17:25:38.920812Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "guitar",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_GUITAR_A16_CN_20261205.zip",
+      "size": 4339895279,
+      "modifiedAt": "2026-12-05T17:25:22.355Z",
+      "url": "https://pixeldrain.com/u/WZVMaSNE"
+    },
     {
       "project": "GamingPlus",
       "codename": "nezha",
