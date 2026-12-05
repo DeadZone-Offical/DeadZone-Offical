@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-05T19:20:30.477583Z",
+  "generatedAt": "2026-12-05T20:30:13.389726Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "flourite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_FLOURITE_A17_CN_20261205.zip",
+      "size": 6646019595,
+      "modifiedAt": "2026-12-05T20:29:56.283Z",
+      "url": "https://pixeldrain.com/u/8xMf8999"
+    },
     {
       "project": "GamingPlus",
       "codename": "houji",
