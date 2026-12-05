@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-05T20:30:13.389726Z",
+  "generatedAt": "2026-12-05T20:36:10.402700Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "dash",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_DASH_A17_CN_20261205.zip",
+      "size": 7786814931,
+      "modifiedAt": "2026-12-05T20:35:53.370Z",
+      "url": "https://pixeldrain.com/u/ZpS6fZfd"
+    },
     {
       "project": "GamingPlus",
       "codename": "flourite",
