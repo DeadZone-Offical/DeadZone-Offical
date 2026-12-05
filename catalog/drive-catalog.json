@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-05T08:41:08.554786Z",
+  "generatedAt": "2026-12-05T12:40:12.098893Z",
   "artifacts": [
+    {
+      "id": "16PXdO3fyberPFdAAPMoi8mnvSN4idJHh",
+      "path": "Stable/SOCRATES/OS3/DeadZone_Stable_V2.08_SOCRATES_OS3.0.304.0.WMKCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "socrates",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_SOCRATES_OS3.0.304.0.WMKCNXM_ChinaStable-A16.zip",
+      "size": 6282749888,
+      "modifiedAt": "2026-12-05T12:32:45.764000Z",
+      "url": "https://drive.google.com/file/d/16PXdO3fyberPFdAAPMoi8mnvSN4idJHh/view?usp=drivesdk"
+    },
     {
       "id": "1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU",
       "path": "Stable/DADA/OS4/DeadZone_Stable_V2.08_DADA_OS4.0.5.0.XOCCNXM_ChinaStable-A17.zip",
@@ -1292,17 +1303,6 @@
       "url": "https://drive.google.com/file/d/1z147CshFhBkabTOEuk2cR4V28498NKdx/view?usp=drivesdk"
     },
     {
-      "id": "16PXdO3fyberPFdAAPMoi8mnvSN4idJHh",
-      "path": "Stable/SOCRATES/OS3/DeadZone_Stable_V2.08_SOCRATES_OS3.0.304.0.WMKCNXM_ChinaStable-A16.zip",
-      "project": "Stable",
-      "codename": "socrates",
-      "os": "OS3",
-      "name": "DeadZone_Stable_V2.08_SOCRATES_OS3.0.304.0.WMKCNXM_ChinaStable-A16.zip",
-      "size": 6283691571,
-      "modifiedAt": "2026-11-28T21:55:50.866000Z",
-      "url": "https://drive.google.com/file/d/16PXdO3fyberPFdAAPMoi8mnvSN4idJHh/view?usp=drivesdk"
-    },
-    {
       "id": "1tcaZJlNNQnDB1Cfi0TktADc2cgOsJY7f",
       "path": "Stable/ROTHKO/OS3/DeadZone_Stable_V2.08_ROTHKO_OS3.0.308.0.WNNCNXM_ChinaStable-A16.zip",
       "project": "Stable",
@@ -1908,5 +1908,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "154facee1a1071352020a5d0499277215e9169e109fb12c4c92f58553fcc50ffc"
+  "scanAfter": "16085ee158f9572b699e503a70c7d8393474e803a15ac4ed84440b42f9a303da3"
 }
