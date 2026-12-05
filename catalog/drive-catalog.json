@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-05T18:05:09.596721Z",
+  "generatedAt": "2026-12-05T21:09:09.394202Z",
   "artifacts": [
+    {
+      "id": "1zPKhIG-Rdp8uF58vsRB7DwiUWEr3Eh9e",
+      "path": "Stable/ZORN/OS4/DeadZone_Stable_V2.08_ZORN_OS4.0.5.0.XOKCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "zorn",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ZORN_OS4.0.5.0.XOKCNXM_ChinaStable-A17.zip",
+      "size": 6887283100,
+      "modifiedAt": "2026-12-05T21:04:52.680000Z",
+      "url": "https://drive.google.com/file/d/1zPKhIG-Rdp8uF58vsRB7DwiUWEr3Eh9e/view?usp=drivesdk"
+    },
     {
       "id": "1lVt9zUiznh3k5_pX1_wmpG4EpRUhGqDk",
       "path": "Stable/PANDORA/OS4/DeadZone_Stable_V2.08_PANDORA_OS4.0.6.0.XBLCNXM_ChinaStable-A17.zip",
@@ -157,6 +168,17 @@
       "size": 6988225028,
       "modifiedAt": "2026-12-03T05:08:42.224000Z",
       "url": "https://drive.google.com/file/d/16X-fOoWicm_nwr4Ir0oczcSDMaABneHJ/view?usp=drivesdk"
+    },
+    {
+      "id": "1qcc4CX6iN92Kdh3DKszfquTBZL8Jawe5",
+      "path": "GamingPlus/unicorn/OS1/DeadZone_GamingPlus_V1.1_UNICORN_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "unicorn",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_UNICORN_A14_CN_20261203.zip",
+      "size": 5025048173,
+      "modifiedAt": "2026-12-03T05:01:35.195000Z",
+      "url": "https://drive.google.com/file/d/1qcc4CX6iN92Kdh3DKszfquTBZL8Jawe5/view?usp=drivesdk"
     },
     {
       "id": "1nu9_XVn0q2YocrUkAW1xFN6Gf4LB2DK9",
@@ -1083,17 +1105,6 @@
       "url": "https://drive.google.com/file/d/1cfJYxgNiTAmDUK3W4z5G5dLHk42nVBA2/view?usp=drivesdk"
     },
     {
-      "id": "1zPKhIG-Rdp8uF58vsRB7DwiUWEr3Eh9e",
-      "path": "Stable/ZORN/OS4/DeadZone_Stable_V2.08_ZORN_OS4.0.5.0.XOKCNXM_ChinaStable-A17.zip",
-      "project": "Stable",
-      "codename": "zorn",
-      "os": "OS4",
-      "name": "DeadZone_Stable_V2.08_ZORN_OS4.0.5.0.XOKCNXM_ChinaStable-A17.zip",
-      "size": 6887283069,
-      "modifiedAt": "2026-12-01T06:47:35.604000Z",
-      "url": "https://drive.google.com/file/d/1zPKhIG-Rdp8uF58vsRB7DwiUWEr3Eh9e/view?usp=drivesdk"
-    },
-    {
       "id": "1i2qQfjEu36B60TdkG5avNJ5gc90Qt5UV",
       "path": "Port/FIRE/OS4/DeadZone_Port_V1.06_FIRE_OS4.0.6.0.XPSMIXM_IndonesiaStable-A17.zip",
       "project": "Port",
@@ -1908,5 +1919,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "17796d1756d70b5d7037e942352476198e95a2d84098bfc54f9927ee262b9fb0d"
+  "scanAfter": "17bc1002d1fc49328781037a1327362650fa3c090317cce71a20657dac3f1226b"
 }
