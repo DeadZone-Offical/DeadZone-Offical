@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-04T14:44:15.857538Z",
+  "generatedAt": "2026-12-05T06:05:08.549409Z",
   "artifacts": [
+    {
+      "id": "1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU",
+      "path": "Stable/DADA/OS4/DeadZone_Stable_V2.08_DADA_OS4.0.5.0.XOCCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "dada",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_DADA_OS4.0.5.0.XOCCNXM_ChinaStable-A17.zip",
+      "size": 8676549971,
+      "modifiedAt": "2026-12-05T05:49:02.781000Z",
+      "url": "https://drive.google.com/file/d/1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU/view?usp=drivesdk"
+    },
     {
       "id": "12MSL0kBhOzT3utMmAdJXvww499zK0P0Y",
       "path": "Stable/NUWA/OS3/DeadZone_Stable_V2.08_NUWA_OS3.0.312.0.WMBCNXM_ChinaStable-A16.zip",
@@ -58,17 +69,6 @@
       "size": 5219413191,
       "modifiedAt": "2026-12-03T07:39:46.587000Z",
       "url": "https://drive.google.com/file/d/1Z4yDjaa5B8czw6WJVFqta7vBia53THdr/view?usp=drivesdk"
-    },
-    {
-      "id": "1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU",
-      "path": "Stable/DADA/OS4/DeadZone_Stable_V2.08_DADA_OS4.0.5.0.XOCCNXM_ChinaStable-A17.zip",
-      "project": "Stable",
-      "codename": "dada",
-      "os": "OS4",
-      "name": "DeadZone_Stable_V2.08_DADA_OS4.0.5.0.XOCCNXM_ChinaStable-A17.zip",
-      "size": 8676541480,
-      "modifiedAt": "2026-12-03T07:04:25.429000Z",
-      "url": "https://drive.google.com/file/d/1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU/view?usp=drivesdk"
     },
     {
       "id": "1a-rhc5lCgKxsWx2qkS7-ISGMv_tA1-Q3",
@@ -1886,5 +1886,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "13d5ce35d5726272765b585a2417c7e4c7269b5aa9f9087039a787802005641b8"
+  "scanAfter": "13e9f41090b441c159de5d9ea59cb4ad6138046a6b4188c98d9c3e98b09101ad0"
 }
