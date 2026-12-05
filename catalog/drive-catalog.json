@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-05T21:09:09.394202Z",
+  "generatedAt": "2026-12-05T23:22:09.560835Z",
   "artifacts": [
     {
       "id": "1zPKhIG-Rdp8uF58vsRB7DwiUWEr3Eh9e",
@@ -113,6 +113,17 @@
       "size": 5775041247,
       "modifiedAt": "2026-12-03T07:05:48.211000Z",
       "url": "https://drive.google.com/file/d/1IzMSi3pDoBTx0V7yUenHNzw9jS0gb19s/view?usp=drivesdk"
+    },
+    {
+      "id": "1YgE1YcsCN97Z3KiG9FYjIFr5NTuZfst7",
+      "path": "GamingPlus/yuechu/OS1/DeadZone_GamingPlus_V1.1_YUECHU_A14_CN_20261203.zip",
+      "project": "GamingPlus",
+      "codename": "yuechu",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_YUECHU_A14_CN_20261203.zip",
+      "size": 5520001960,
+      "modifiedAt": "2026-12-03T06:33:33.573000Z",
+      "url": "https://drive.google.com/file/d/1YgE1YcsCN97Z3KiG9FYjIFr5NTuZfst7/view?usp=drivesdk"
     },
     {
       "id": "1tSvsuRc4WUtv70qaRE3xcl8zMq3VNYUf",
@@ -1919,5 +1930,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "19b6ecf44772dec18cb6fd7ed3b68f649cf2425965b8ae706e24bc94e425177a8"
+  "scanAfter": "1ae497d9c2be95f7f7e5c822ab1be55b097967630bc3c9df2654e4f39337f3ee1"
 }
