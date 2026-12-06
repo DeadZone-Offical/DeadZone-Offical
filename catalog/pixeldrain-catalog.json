@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-05T22:35:48.413905Z",
+  "generatedAt": "2026-12-06T00:18:14.712524Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "flourite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_FLOURITE_A17_EU_20261206.zip",
+      "size": 6168086035,
+      "modifiedAt": "2026-12-06T00:17:56.859Z",
+      "url": "https://pixeldrain.com/u/6vWR1fFP"
+    },
     {
       "project": "GamingPlus",
       "codename": "miro",
