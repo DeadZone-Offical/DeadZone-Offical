@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-06T11:46:10.167372Z",
+  "generatedAt": "2026-12-07T19:56:24.243368Z",
   "artifacts": [
     {
       "id": "1MOGW6GhDrHrSxhPQmeN6dk3WGfFdcPCf",
@@ -14,6 +14,17 @@
       "size": 7987810345,
       "modifiedAt": "2026-12-05T22:00:42.833000Z",
       "url": "https://drive.google.com/file/d/1MOGW6GhDrHrSxhPQmeN6dk3WGfFdcPCf/view?usp=drivesdk"
+    },
+    {
+      "id": "1Kv8o0RqlvOltWrv81feavEwWKCOLPvlZ",
+      "path": "Stable/DITING/OS3/DeadZone_Stable_V2.08_DITING_OS3.0.3.0.VLFCNXM_ChinaStable-A15.zip",
+      "project": "Stable",
+      "codename": "diting",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_DITING_OS3.0.3.0.VLFCNXM_ChinaStable-A15.zip",
+      "size": 5572353576,
+      "modifiedAt": "2026-12-05T21:28:52.315000Z",
+      "url": "https://drive.google.com/file/d/1Kv8o0RqlvOltWrv81feavEwWKCOLPvlZ/view?usp=drivesdk"
     },
     {
       "id": "1zPKhIG-Rdp8uF58vsRB7DwiUWEr3Eh9e",
@@ -1996,5 +2007,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "01ca4f0ca6f57e0f0f984a4a3c2554dc4ceee626eff8b5bd7997e73e1856e0701"
+  "scanAfter": "04e29fe0cf25c85f22d3b181bcce3c0405f3d3e70e7413d5093901eb277f696ed"
 }
