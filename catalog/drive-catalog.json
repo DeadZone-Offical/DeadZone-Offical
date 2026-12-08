@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-07T19:56:24.243368Z",
+  "generatedAt": "2026-12-08T00:47:15.376290Z",
   "artifacts": [
     {
       "id": "1MOGW6GhDrHrSxhPQmeN6dk3WGfFdcPCf",
@@ -58,6 +58,17 @@
       "size": 6282749888,
       "modifiedAt": "2026-12-05T12:32:45.764000Z",
       "url": "https://drive.google.com/file/d/16PXdO3fyberPFdAAPMoi8mnvSN4idJHh/view?usp=drivesdk"
+    },
+    {
+      "id": "1hO6ucb7FYNhOh2Nny1WZ32PtwpNlv1OO",
+      "path": "Stable/ZORN/OS4/DeadZone_Stable_V2.08_ZORN_OS4.0.2.0.XOKEUXM_EEAStable-A17.zip",
+      "project": "Stable",
+      "codename": "zorn",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ZORN_OS4.0.2.0.XOKEUXM_EEAStable-A17.zip",
+      "size": 5850789375,
+      "modifiedAt": "2026-12-05T08:39:46.460000Z",
+      "url": "https://drive.google.com/file/d/1hO6ucb7FYNhOh2Nny1WZ32PtwpNlv1OO/view?usp=drivesdk"
     },
     {
       "id": "1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU",
@@ -2007,5 +2018,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "04e29fe0cf25c85f22d3b181bcce3c0405f3d3e70e7413d5093901eb277f696ed"
+  "scanAfter": "05dd0e68a6de905265b8ee8e9129b541f494d6308a0662f3526ae387c638d5352"
 }
