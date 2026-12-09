@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-08T00:47:15.376290Z",
+  "generatedAt": "2026-12-09T23:26:19.219452Z",
   "artifacts": [
     {
       "id": "1MOGW6GhDrHrSxhPQmeN6dk3WGfFdcPCf",
@@ -80,6 +80,17 @@
       "size": 8676549971,
       "modifiedAt": "2026-12-05T05:49:02.781000Z",
       "url": "https://drive.google.com/file/d/1xFlUS21ap_Rk6rsxvgNkBpc4p-yNC5TU/view?usp=drivesdk"
+    },
+    {
+      "id": "1J0KuLbiDMYmzU8oqfGZE87wOts5BTZSc",
+      "path": "Stable/ANNIBALE/OS4/DeadZone_Stable_V2.08_ANNIBALE_OS4.0.6.0.XPKMIXM_GlobalStable-A17.zip",
+      "project": "Stable",
+      "codename": "annibale",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ANNIBALE_OS4.0.6.0.XPKMIXM_GlobalStable-A17.zip",
+      "size": 7308127593,
+      "modifiedAt": "2026-12-05T03:20:49.027000Z",
+      "url": "https://drive.google.com/file/d/1J0KuLbiDMYmzU8oqfGZE87wOts5BTZSc/view?usp=drivesdk"
     },
     {
       "id": "12MSL0kBhOzT3utMmAdJXvww499zK0P0Y",
@@ -2018,5 +2029,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "0b063ed71b2d8a0593affd7406afd71ec73a259b54908f0319e92199fd6bc6e01"
+  "scanAfter": "102e320b84fa11ae4b4e05a1ea5eb6e54ecf18765912c1bbcf4278eb2951b0af4"
 }
