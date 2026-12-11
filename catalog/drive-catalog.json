@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-09T23:26:19.219452Z",
+  "generatedAt": "2026-12-11T21:55:25.211815Z",
   "artifacts": [
+    {
+      "id": "12Y_g6B3EMm8T9ofCOhFuVFhLn3KvbBPB",
+      "path": "GamingPlus/guitar/OS3/DeadZone_GamingPlus_V1.1_GUITAR_A16_CN_20261206.zip",
+      "project": "GamingPlus",
+      "codename": "guitar",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.1_GUITAR_A16_CN_20261206.zip",
+      "size": 4353988617,
+      "modifiedAt": "2026-12-06T04:50:48.382000Z",
+      "url": "https://drive.google.com/file/d/12Y_g6B3EMm8T9ofCOhFuVFhLn3KvbBPB/view?usp=drivesdk"
+    },
     {
       "id": "1MOGW6GhDrHrSxhPQmeN6dk3WGfFdcPCf",
       "path": "GamingPlus/miro/OS3/DeadZone_GamingPlus_V1.1_MIRO_A16_CN_20261205.zip",
@@ -2029,5 +2040,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "133cb7ddde98d587257b69f8a712bdc78a27ad7c4a54dde1251cb61cfb387b391"
+  "scanAfter": "148c4c8087e04389a159594d90aa0f4b6ed7744403c677ee048e5f745c113ed0d"
 }
