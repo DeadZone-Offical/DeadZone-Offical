@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-12T01:57:20.230293Z",
+  "generatedAt": "2026-12-12T19:26:08.121804Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "flourite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_FLOURITE_A16_CN_20261212.zip",
+      "size": 6214670410,
+      "modifiedAt": "2026-12-12T19:25:55.653Z",
+      "url": "https://pixeldrain.com/u/T5pjPEA7"
+    },
     {
       "project": "GamingPlus",
       "codename": "ziyi",
