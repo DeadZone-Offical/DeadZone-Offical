@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-11T02:47:12.896304Z",
+  "generatedAt": "2026-12-12T00:37:30.856128Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "ziyi",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.1_ZIYI_A15_CN_20261212.zip",
+      "size": 5329544794,
+      "modifiedAt": "2026-12-12T00:37:14.430Z",
+      "url": "https://pixeldrain.com/u/nyifxVKM"
+    },
     {
       "project": "GamingPlus",
       "codename": "popsicle",
