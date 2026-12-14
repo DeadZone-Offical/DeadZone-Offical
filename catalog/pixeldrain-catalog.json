@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-12T19:26:08.121804Z",
+  "generatedAt": "2026-12-14T00:02:22.177342Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "peridot",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_PERIDOT_A16_CN_20261214.zip",
+      "size": 6030594398,
+      "modifiedAt": "2026-12-14T00:02:03.365Z",
+      "url": "https://pixeldrain.com/u/yAGnBYEY"
+    },
     {
       "project": "GamingPlus",
       "codename": "flourite",
