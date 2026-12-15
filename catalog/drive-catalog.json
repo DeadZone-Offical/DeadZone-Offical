@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-14T20:03:17.800257Z",
+  "generatedAt": "2026-12-15T17:55:21.461757Z",
   "artifacts": [
+    {
+      "id": "128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ",
+      "path": "GamingPlus/houji/OS3/DeadZone_GamingPlus_V1.2_HOUJI_A16_CN_20261214.zip",
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.2_HOUJI_A16_CN_20261214.zip",
+      "size": 6225911966,
+      "modifiedAt": "2026-12-14T14:20:38.494000Z",
+      "url": "https://drive.google.com/file/d/128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ/view?usp=drivesdk"
+    },
     {
       "id": "1s6XeZ5PYFmuCA3-V2oqNdCPxsiTQ5U_w",
       "path": "GamingPlus/pandora/OS4/DeadZone_GamingPlus_V1.1_PANDORA_A17_CN_20261208.zip",
@@ -2084,5 +2095,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1fa05a24d2e9d20598cf1df290c322587e6895dfafe531c114eb93d6c34f73377"
+  "scanAfter": "0041064979724e6a39ce24e5a1836bfdfc816f13dcec8c89ec4b601c6b1059c13"
 }
