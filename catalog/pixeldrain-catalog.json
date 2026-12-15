@@ -1,8 +1,62 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-15T17:56:18.740777Z",
+  "generatedAt": "2026-12-15T21:40:17.799238Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "pandora",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_PANDORA_A17_CN_20261215.zip",
+      "size": 9212137159,
+      "modifiedAt": "2026-12-15T21:40:01.224Z",
+      "url": "https://pixeldrain.com/u/hEmEedqr"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "pandora",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_PANDORA_A17_CN_20261215.zip",
+      "size": 9336941174,
+      "modifiedAt": "2026-12-15T20:29:20.429Z",
+      "url": "https://pixeldrain.com/u/f7Shcfk9"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "myron",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_MYRON_A17_CN_20261215.zip",
+      "size": 9598326721,
+      "modifiedAt": "2026-12-15T19:15:55.528Z",
+      "url": "https://pixeldrain.com/u/uzqrtvmv"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "myron",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_MYRON_A17_CN_20261215.zip",
+      "size": 9606982825,
+      "modifiedAt": "2026-12-15T18:45:02.558Z",
+      "url": "https://pixeldrain.com/u/YERncBPU"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "myron",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_MYRON_A17_CN_20261215.zip",
+      "size": 9606924571,
+      "modifiedAt": "2026-12-15T18:43:57.911Z",
+      "url": "https://pixeldrain.com/u/nSc4vKsq"
+    },
+    {
+      "project": "GamingPlus",
+      "codename": "myron",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_MYRON_A17_CN_20261215.zip",
+      "size": 9606978642,
+      "modifiedAt": "2026-12-15T18:35:46.813Z",
+      "url": "https://pixeldrain.com/u/NQPFqxLq"
+    },
     {
       "project": "GamingPlus",
       "codename": "xaga",
