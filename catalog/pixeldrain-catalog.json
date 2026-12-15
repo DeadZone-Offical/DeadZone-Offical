@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-14T02:23:17.369331Z",
+  "generatedAt": "2026-12-15T16:52:31.577172Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "dash",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_DASH_A17_CN_20261215.zip",
+      "size": 8085628713,
+      "modifiedAt": "2026-12-15T16:52:15.503Z",
+      "url": "https://pixeldrain.com/u/c3KWavWb"
+    },
     {
       "project": "GamingPlus",
       "codename": "houji",
