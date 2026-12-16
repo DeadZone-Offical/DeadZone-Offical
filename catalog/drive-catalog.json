@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-15T17:55:21.461757Z",
+  "generatedAt": "2026-12-16T02:39:17.106249Z",
   "artifacts": [
     {
       "id": "128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ",
@@ -14,6 +14,17 @@
       "size": 6225911966,
       "modifiedAt": "2026-12-14T14:20:38.494000Z",
       "url": "https://drive.google.com/file/d/128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ/view?usp=drivesdk"
+    },
+    {
+      "id": "1l---GWVJcH0Os-uuutglo_n-IrgvjlML",
+      "path": "Stable/MONDRIAN/OS3/DeadZone_Stable_V2.08_MONDRIAN_OS3.0.8.0.VMNCNXM_ChinaStable-A15.zip",
+      "project": "Stable",
+      "codename": "mondrian",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_MONDRIAN_OS3.0.8.0.VMNCNXM_ChinaStable-A15.zip",
+      "size": 5488309921,
+      "modifiedAt": "2026-12-11T14:31:44.439000Z",
+      "url": "https://drive.google.com/file/d/1l---GWVJcH0Os-uuutglo_n-IrgvjlML/view?usp=drivesdk"
     },
     {
       "id": "1s6XeZ5PYFmuCA3-V2oqNdCPxsiTQ5U_w",
@@ -179,6 +190,17 @@
       "size": 5859679059,
       "modifiedAt": "2026-12-04T07:11:45.576000Z",
       "url": "https://drive.google.com/file/d/1iP0Os3dwuhjCeMVAjztgB3MU-AB4xV9R/view?usp=drivesdk"
+    },
+    {
+      "id": "1d7t6VXqFV7wDB9hD3QmayYMI1KVO0DHq",
+      "path": "Stable/ANNIBALE/OS4/DeadZone_Stable_V2.08_ANNIBALE_OS4.0.2.0.XPKEUXM_EEAStable-A17.zip",
+      "project": "Stable",
+      "codename": "annibale",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ANNIBALE_OS4.0.2.0.XPKEUXM_EEAStable-A17.zip",
+      "size": 7299350410,
+      "modifiedAt": "2026-12-03T23:28:50.969000Z",
+      "url": "https://drive.google.com/file/d/1d7t6VXqFV7wDB9hD3QmayYMI1KVO0DHq/view?usp=drivesdk"
     },
     {
       "id": "1Ch_FIoBFwxgM8vnd9J2WaZHFH-ZrNuxY",
@@ -2095,5 +2117,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "0041064979724e6a39ce24e5a1836bfdfc816f13dcec8c89ec4b601c6b1059c13"
+  "scanAfter": "032fae2f4ea0857befd39da0cc62620fcf9a6733a8d3b8e3d89e84ad90e6c26f5"
 }
