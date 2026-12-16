@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-15T21:40:17.799238Z",
+  "generatedAt": "2026-12-16T01:10:41.877521Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "nezha",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_NEZHA_A17_CN_20261216.zip",
+      "size": 9927629211,
+      "modifiedAt": "2026-12-16T01:10:25.293Z",
+      "url": "https://pixeldrain.com/u/DiHDXzms"
+    },
     {
       "project": "GamingPlus",
       "codename": "pandora",
