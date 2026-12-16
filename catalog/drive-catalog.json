@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-16T02:39:17.106249Z",
+  "generatedAt": "2026-12-16T14:14:18.556116Z",
   "artifacts": [
+    {
+      "id": "1Korry_fMPymAay6Otr8KXT10Pi3I5MkM",
+      "path": "Stable/MIRO/OS4/DeadZone_Stable_V2.08_MIRO_OS4.0.1.0.XOMTWXM_GlobalStable-A17.zip",
+      "project": "Stable",
+      "codename": "miro",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_MIRO_OS4.0.1.0.XOMTWXM_GlobalStable-A17.zip",
+      "size": 7144551000,
+      "modifiedAt": "2026-12-14T18:15:40.356000Z",
+      "url": "https://drive.google.com/file/d/1Korry_fMPymAay6Otr8KXT10Pi3I5MkM/view?usp=drivesdk"
+    },
     {
       "id": "128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ",
       "path": "GamingPlus/houji/OS3/DeadZone_GamingPlus_V1.2_HOUJI_A16_CN_20261214.zip",
@@ -2117,5 +2128,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "032fae2f4ea0857befd39da0cc62620fcf9a6733a8d3b8e3d89e84ad90e6c26f5"
+  "scanAfter": "05c6aa942db1884804b46933b90f9810a6f51dc9f435446ee87a2fca04a810fb7"
 }
