@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-17T14:59:02.558181Z",
+  "generatedAt": "2026-12-17T15:58:54.333536Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "flourite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_FLOURITE_A17_CN_20261217.zip",
+      "size": 6905359203,
+      "modifiedAt": "2026-12-17T15:58:23.287Z",
+      "url": "https://pixeldrain.com/u/RCiG5Gyr"
+    },
     {
       "project": "GamingPlus",
       "codename": "pandora",
