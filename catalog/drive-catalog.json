@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-17T06:35:16.469839Z",
+  "generatedAt": "2026-12-17T09:40:17.749985Z",
   "artifacts": [
     {
       "id": "1l---GWVJcH0Os-uuutglo_n-IrgvjlML",
@@ -36,6 +36,17 @@
       "size": 6225911966,
       "modifiedAt": "2026-12-14T14:20:38.494000Z",
       "url": "https://drive.google.com/file/d/128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ/view?usp=drivesdk"
+    },
+    {
+      "id": "13DzTbgEMVEC6KaljRJ5cj-9IVaXXZ2Tg",
+      "path": "Stable/ONYX/OS4/DeadZone_Stable_V2.08_ONYX_OS4.0.4.0.XOLCNXM_ChinaStable-A17.zip",
+      "project": "Stable",
+      "codename": "onyx",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ONYX_OS4.0.4.0.XOLCNXM_ChinaStable-A17.zip",
+      "size": 7831505487,
+      "modifiedAt": "2026-12-10T14:58:48.200000Z",
+      "url": "https://drive.google.com/file/d/13DzTbgEMVEC6KaljRJ5cj-9IVaXXZ2Tg/view?usp=drivesdk"
     },
     {
       "id": "1s6XeZ5PYFmuCA3-V2oqNdCPxsiTQ5U_w",
@@ -2128,5 +2139,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "0b57aa0d975f8e52b7c1483d71b239626a69334ec4c99da29f72bd4c9ce477b64"
+  "scanAfter": "0b767458d87a00511aa00d39b66538508286e4ffc6205de93acba3dfb6b9c5fe0"
 }
