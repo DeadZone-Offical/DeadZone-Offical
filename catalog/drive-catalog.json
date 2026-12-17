@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-16T14:14:18.556116Z",
+  "generatedAt": "2026-12-17T06:35:16.469839Z",
   "artifacts": [
+    {
+      "id": "1l---GWVJcH0Os-uuutglo_n-IrgvjlML",
+      "path": "Stable/MONDRIAN/OS3/DeadZone_Stable_V2.08_MONDRIAN_OS3.0.8.0.VMNCNXM_ChinaStable-A15.zip",
+      "project": "Stable",
+      "codename": "mondrian",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_MONDRIAN_OS3.0.8.0.VMNCNXM_ChinaStable-A15.zip",
+      "size": 5488310030,
+      "modifiedAt": "2026-12-17T06:30:58.943000Z",
+      "url": "https://drive.google.com/file/d/1l---GWVJcH0Os-uuutglo_n-IrgvjlML/view?usp=drivesdk"
+    },
     {
       "id": "1Korry_fMPymAay6Otr8KXT10Pi3I5MkM",
       "path": "Stable/MIRO/OS4/DeadZone_Stable_V2.08_MIRO_OS4.0.1.0.XOMTWXM_GlobalStable-A17.zip",
@@ -25,17 +36,6 @@
       "size": 6225911966,
       "modifiedAt": "2026-12-14T14:20:38.494000Z",
       "url": "https://drive.google.com/file/d/128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ/view?usp=drivesdk"
-    },
-    {
-      "id": "1l---GWVJcH0Os-uuutglo_n-IrgvjlML",
-      "path": "Stable/MONDRIAN/OS3/DeadZone_Stable_V2.08_MONDRIAN_OS3.0.8.0.VMNCNXM_ChinaStable-A15.zip",
-      "project": "Stable",
-      "codename": "mondrian",
-      "os": "OS3",
-      "name": "DeadZone_Stable_V2.08_MONDRIAN_OS3.0.8.0.VMNCNXM_ChinaStable-A15.zip",
-      "size": 5488309921,
-      "modifiedAt": "2026-12-11T14:31:44.439000Z",
-      "url": "https://drive.google.com/file/d/1l---GWVJcH0Os-uuutglo_n-IrgvjlML/view?usp=drivesdk"
     },
     {
       "id": "1s6XeZ5PYFmuCA3-V2oqNdCPxsiTQ5U_w",
@@ -2128,5 +2128,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "0adfb337f55fe93d193ac18d26505ce748433e5597915e910740492cf3b6dd3f8"
+  "scanAfter": "0b57aa0d975f8e52b7c1483d71b239626a69334ec4c99da29f72bd4c9ce477b64"
 }
