@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-17T09:40:17.749985Z",
+  "generatedAt": "2026-12-17T16:30:20.611563Z",
   "artifacts": [
     {
       "id": "1l---GWVJcH0Os-uuutglo_n-IrgvjlML",
@@ -16,6 +16,17 @@
       "url": "https://drive.google.com/file/d/1l---GWVJcH0Os-uuutglo_n-IrgvjlML/view?usp=drivesdk"
     },
     {
+      "id": "1IAZK812v6x2Nd6A9EXnfBcod9jrVV74e",
+      "path": "Stable/ZORN/OS4/DeadZone_Stable_V2.08_ZORN_OS4.0.1.0.XOKTWXM_GlobalStable-A17.zip",
+      "project": "Stable",
+      "codename": "zorn",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ZORN_OS4.0.1.0.XOKTWXM_GlobalStable-A17.zip",
+      "size": 5790634666,
+      "modifiedAt": "2026-12-14T19:39:38.868000Z",
+      "url": "https://drive.google.com/file/d/1IAZK812v6x2Nd6A9EXnfBcod9jrVV74e/view?usp=drivesdk"
+    },
+    {
       "id": "1Korry_fMPymAay6Otr8KXT10Pi3I5MkM",
       "path": "Stable/MIRO/OS4/DeadZone_Stable_V2.08_MIRO_OS4.0.1.0.XOMTWXM_GlobalStable-A17.zip",
       "project": "Stable",
@@ -27,6 +38,17 @@
       "url": "https://drive.google.com/file/d/1Korry_fMPymAay6Otr8KXT10Pi3I5MkM/view?usp=drivesdk"
     },
     {
+      "id": "1D1UUM1TzJVzrN2R3xkdfzwcrV5Hg3Qk6",
+      "path": "Stable/AMETHYST/OS3/DeadZone_Stable_V2.08_AMETHYST_OS3.0.306.0.WOPCNXM_ChinaStable-A16.zip",
+      "project": "Stable",
+      "codename": "amethyst",
+      "os": "OS3",
+      "name": "DeadZone_Stable_V2.08_AMETHYST_OS3.0.306.0.WOPCNXM_ChinaStable-A16.zip",
+      "size": 5787534733,
+      "modifiedAt": "2026-12-14T17:29:55.948000Z",
+      "url": "https://drive.google.com/file/d/1D1UUM1TzJVzrN2R3xkdfzwcrV5Hg3Qk6/view?usp=drivesdk"
+    },
+    {
       "id": "128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ",
       "path": "GamingPlus/houji/OS3/DeadZone_GamingPlus_V1.2_HOUJI_A16_CN_20261214.zip",
       "project": "GamingPlus",
@@ -36,6 +58,17 @@
       "size": 6225911966,
       "modifiedAt": "2026-12-14T14:20:38.494000Z",
       "url": "https://drive.google.com/file/d/128pE_ouAnJHwzRjNxbz88kjkuXxOxrsQ/view?usp=drivesdk"
+    },
+    {
+      "id": "1Glf9NM17StxYbkEHYVe8sRZL8qRUe75U",
+      "path": "Stable/ZORN/OS4/DeadZone_Stable_V2.08_ZORN_OS4.0.4.0.XOKMIXM_GlobalStable-A17.zip",
+      "project": "Stable",
+      "codename": "zorn",
+      "os": "OS4",
+      "name": "DeadZone_Stable_V2.08_ZORN_OS4.0.4.0.XOKMIXM_GlobalStable-A17.zip",
+      "size": 5859858499,
+      "modifiedAt": "2026-12-14T06:32:46.650000Z",
+      "url": "https://drive.google.com/file/d/1Glf9NM17StxYbkEHYVe8sRZL8qRUe75U/view?usp=drivesdk"
     },
     {
       "id": "13DzTbgEMVEC6KaljRJ5cj-9IVaXXZ2Tg",
@@ -2139,5 +2172,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "0d23fa1313efb87d4cf7563108b33c192886e64cb577dd131d73b350247459240"
+  "scanAfter": "102e320b84fa11ae4b4e05a1ea5eb6e54ecf18765912c1bbcf4278eb2951b0af4"
 }
