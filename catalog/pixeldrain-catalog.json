@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-18T22:11:22.515892Z",
+  "generatedAt": "2026-12-18T23:14:42.507957Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "pandora",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_PANDORA_A17_CN_20261219.zip",
+      "size": 9107748893,
+      "modifiedAt": "2026-12-18T23:14:21.035Z",
+      "url": "https://pixeldrain.com/u/Ap9FWNxE"
+    },
     {
       "project": "GamingPlus",
       "codename": "houji",
