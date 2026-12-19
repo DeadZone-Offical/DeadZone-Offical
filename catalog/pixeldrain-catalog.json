@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-18T23:14:42.507957Z",
+  "generatedAt": "2026-12-19T23:06:38.759440Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "dada",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_DADA_A17_GL_20261220.zip",
+      "size": 7848608875,
+      "modifiedAt": "2026-12-19T23:06:12.881Z",
+      "url": "https://pixeldrain.com/u/JgMGYkx8"
+    },
     {
       "project": "GamingPlus",
       "codename": "pandora",
