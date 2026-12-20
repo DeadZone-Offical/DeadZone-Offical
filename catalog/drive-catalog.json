@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-20T11:54:21.628671Z",
+  "generatedAt": "2026-12-20T17:48:21.748906Z",
   "artifacts": [
     {
       "id": "1D1UUM1TzJVzrN2R3xkdfzwcrV5Hg3Qk6",
@@ -47,6 +47,17 @@
       "size": 5488310030,
       "modifiedAt": "2026-12-17T06:30:58.943000Z",
       "url": "https://drive.google.com/file/d/1l---GWVJcH0Os-uuutglo_n-IrgvjlML/view?usp=drivesdk"
+    },
+    {
+      "id": "1RmNC7v8qmlbXS9uz0REui1OZ-weNEyok",
+      "path": "GamingPlus/amethyst/OS3/DeadZone_GamingPlus_V1.2_AMETHYST_A16_CN_20261216.zip",
+      "project": "GamingPlus",
+      "codename": "amethyst",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.2_AMETHYST_A16_CN_20261216.zip",
+      "size": 5583574683,
+      "modifiedAt": "2026-12-16T19:58:57.888000Z",
+      "url": "https://drive.google.com/file/d/1RmNC7v8qmlbXS9uz0REui1OZ-weNEyok/view?usp=drivesdk"
     },
     {
       "id": "1yZLaVC_HJTMjW1erljxJheKRsIa0QsAm",
@@ -2238,5 +2249,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1d45bf91d33d409796fe39b7cd0f191bac81c9e4fd907ad177b3cc7c62b124e01"
+  "scanAfter": "1f76e2c7a3a610f759eb76bcb77b0952ddd583769825b09401e88b781ebbe9d48"
 }
