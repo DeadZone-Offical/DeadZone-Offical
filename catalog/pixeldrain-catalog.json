@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-19T23:06:38.759440Z",
+  "generatedAt": "2026-12-20T11:07:01.501537Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "popsicle",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_POPSICLE_A17_CN_20261220.zip",
+      "size": 9099174708,
+      "modifiedAt": "2026-12-20T11:06:40.434Z",
+      "url": "https://pixeldrain.com/u/xkRmvqcJ"
+    },
     {
       "project": "GamingPlus",
       "codename": "dada",
