@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-20T11:38:21.071892Z",
+  "generatedAt": "2026-12-20T11:54:21.628671Z",
   "artifacts": [
     {
       "id": "1D1UUM1TzJVzrN2R3xkdfzwcrV5Hg3Qk6",
@@ -146,6 +146,17 @@
       "size": 3849318916,
       "modifiedAt": "2026-12-08T15:36:01.672000Z",
       "url": "https://drive.google.com/file/d/1KQG_QMEwkuSBCX55g11Fj_UmbZzTWhYW/view?usp=drivesdk"
+    },
+    {
+      "id": "11BmcIKa8boaFF2J3RH57Wd3tQ4XUZTMd",
+      "path": "GamingPlus/pandora/OS4/DeadZone_GamingPlus_V1.1_PANDORA_A17_CN_20261207.zip",
+      "project": "GamingPlus",
+      "codename": "pandora",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.1_PANDORA_A17_CN_20261207.zip",
+      "size": 8874732192,
+      "modifiedAt": "2026-12-07T19:30:05.634000Z",
+      "url": "https://drive.google.com/file/d/11BmcIKa8boaFF2J3RH57Wd3tQ4XUZTMd/view?usp=drivesdk"
     },
     {
       "id": "16O7KdW6Fp66_eVj3nDmkQLquCV7EYYUe",
@@ -2227,5 +2238,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1b13b0e105eb4e8908a387728ee726f9e2e036bcb3aa0582adc3647e0ca523743"
+  "scanAfter": "1bcc8d37b1f745ca9762efb7fb2aedbf37e5d9336a9aac563aa243023b2e6c777"
 }
