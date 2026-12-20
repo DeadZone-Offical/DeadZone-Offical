@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-20T11:17:04.776765Z",
+  "generatedAt": "2026-12-20T23:01:19.752475Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_HOUJI_A17_CN_20261221.zip",
+      "size": 6731008583,
+      "modifiedAt": "2026-12-20T23:00:59.535Z",
+      "url": "https://pixeldrain.com/u/rS2YoANL"
+    },
     {
       "project": "GamingPlus",
       "codename": "nezha",
