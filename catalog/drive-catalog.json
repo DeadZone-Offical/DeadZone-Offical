@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-19T21:12:20.395425Z",
+  "generatedAt": "2026-12-20T11:38:21.071892Z",
   "artifacts": [
     {
       "id": "1D1UUM1TzJVzrN2R3xkdfzwcrV5Hg3Qk6",
@@ -14,6 +14,17 @@
       "size": 5787537961,
       "modifiedAt": "2026-12-19T06:35:33.182000Z",
       "url": "https://drive.google.com/file/d/1D1UUM1TzJVzrN2R3xkdfzwcrV5Hg3Qk6/view?usp=drivesdk"
+    },
+    {
+      "id": "1vRpJOguRf9CGoPbCDd1g0uGh6-uDq90J",
+      "path": "GamingPlus/houji/OS4/DeadZone_GamingPlus_V1.2_HOUJI_A17_CN_20261219.zip",
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.2_HOUJI_A17_CN_20261219.zip",
+      "size": 6735292770,
+      "modifiedAt": "2026-12-19T02:54:51.637000Z",
+      "url": "https://drive.google.com/file/d/1vRpJOguRf9CGoPbCDd1g0uGh6-uDq90J/view?usp=drivesdk"
     },
     {
       "id": "1XgOWLRx3PRQt16jKplwtRmWwLNkGt_8E",
@@ -36,6 +47,17 @@
       "size": 5488310030,
       "modifiedAt": "2026-12-17T06:30:58.943000Z",
       "url": "https://drive.google.com/file/d/1l---GWVJcH0Os-uuutglo_n-IrgvjlML/view?usp=drivesdk"
+    },
+    {
+      "id": "1yZLaVC_HJTMjW1erljxJheKRsIa0QsAm",
+      "path": "GamingPlus/zircon/OS3/DeadZone_GamingPlus_V1.2_ZIRCON_A16_CN_20261215.zip",
+      "project": "GamingPlus",
+      "codename": "zircon",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.2_ZIRCON_A16_CN_20261215.zip",
+      "size": 6044465109,
+      "modifiedAt": "2026-12-15T20:03:57.207000Z",
+      "url": "https://drive.google.com/file/d/1yZLaVC_HJTMjW1erljxJheKRsIa0QsAm/view?usp=drivesdk"
     },
     {
       "id": "1neghzilnAi0qw3XiooBcGZvJgOmf86N8",
@@ -113,6 +135,17 @@
       "size": 8873624714,
       "modifiedAt": "2026-12-08T22:04:02.733000Z",
       "url": "https://drive.google.com/file/d/1s6XeZ5PYFmuCA3-V2oqNdCPxsiTQ5U_w/view?usp=drivesdk"
+    },
+    {
+      "id": "1KQG_QMEwkuSBCX55g11Fj_UmbZzTWhYW",
+      "path": "GamingPlus/pissarro/OS1/DeadZone_GamingPlus_V1.1_PISSARRO_A13_CN_20261208.zip",
+      "project": "GamingPlus",
+      "codename": "pissarro",
+      "os": "OS1",
+      "name": "DeadZone_GamingPlus_V1.1_PISSARRO_A13_CN_20261208.zip",
+      "size": 3849318916,
+      "modifiedAt": "2026-12-08T15:36:01.672000Z",
+      "url": "https://drive.google.com/file/d/1KQG_QMEwkuSBCX55g11Fj_UmbZzTWhYW/view?usp=drivesdk"
     },
     {
       "id": "16O7KdW6Fp66_eVj3nDmkQLquCV7EYYUe",
@@ -2194,5 +2227,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "18c540b0bf54cae77dd05c6407a85fe44e1e63dfe5f35fb999af6c920af7b19c2"
+  "scanAfter": "1b13b0e105eb4e8908a387728ee726f9e2e036bcb3aa0582adc3647e0ca523743"
 }
