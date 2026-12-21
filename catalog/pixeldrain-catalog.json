@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-21T14:48:28.110301Z",
+  "generatedAt": "2026-12-21T14:55:31.769593Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "piano",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_PIANO_A17_CN_20261221.zip",
+      "size": 9385222332,
+      "modifiedAt": "2026-12-21T14:55:14.431Z",
+      "url": "https://pixeldrain.com/u/JraoXoqx"
+    },
     {
       "project": "GamingPlus",
       "codename": "manet",
