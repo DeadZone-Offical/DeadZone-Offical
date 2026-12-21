@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-21T15:38:12.106169Z",
+  "generatedAt": "2026-12-21T17:51:20.241159Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "myron",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_MYRON_A17_CN_20261221.zip",
+      "size": 9364835274,
+      "modifiedAt": "2026-12-21T17:50:53.451Z",
+      "url": "https://pixeldrain.com/u/PDUdKEcH"
+    },
     {
       "project": "GamingPlus",
       "codename": "shuntian",
