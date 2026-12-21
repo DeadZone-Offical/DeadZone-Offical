@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-21T19:36:33.086478Z",
+  "generatedAt": "2026-12-21T21:53:55.693457Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "popsicle",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_POPSICLE_A17_CN_20261221.zip",
+      "size": 9099170177,
+      "modifiedAt": "2026-12-21T21:53:37.648Z",
+      "url": "https://pixeldrain.com/u/zDxY33Lj"
+    },
     {
       "project": "GamingPlus",
       "codename": "annibale",
