@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-22T15:50:24.369862Z",
+  "generatedAt": "2026-12-22T16:01:23.878391Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "onyx",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_ONYX_A17_CN_20261222.zip",
+      "size": 7724973621,
+      "modifiedAt": "2026-12-22T16:00:57.979Z",
+      "url": "https://pixeldrain.com/u/3jQAb57T"
+    },
     {
       "project": "GamingPlus",
       "codename": "onyx",
