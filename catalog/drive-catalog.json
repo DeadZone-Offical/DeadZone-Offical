@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-23T21:34:19.171466Z",
+  "generatedAt": "2026-12-23T23:15:22.534698Z",
   "artifacts": [
+    {
+      "id": "1hDrJBmKxuU_qM01iTU3KHeSg9H1vQJa0",
+      "path": "GamingPlus/kunzite/OS3/DeadZone_GamingPlus_V1.2_KUNZITE_A16_CN_20261220.zip",
+      "project": "GamingPlus",
+      "codename": "kunzite",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.2_KUNZITE_A16_CN_20261220.zip",
+      "size": 4901354973,
+      "modifiedAt": "2026-12-20T18:59:43.863000Z",
+      "url": "https://drive.google.com/file/d/1hDrJBmKxuU_qM01iTU3KHeSg9H1vQJa0/view?usp=drivesdk"
+    },
     {
       "id": "1D1UUM1TzJVzrN2R3xkdfzwcrV5Hg3Qk6",
       "path": "Stable/AMETHYST/OS3/DeadZone_Stable_V2.08_AMETHYST_OS3.0.306.0.WOPCNXM_ChinaStable-A16.zip",
@@ -2271,5 +2282,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "11057359449552c19db92a7e4d9891b08abef68f5c855fa30ac2d99ea57a321a2"
+  "scanAfter": "11a9f658e0d549de0efe3d950642cfb59e87bc6fe4b479351572181da24f9b214"
 }
