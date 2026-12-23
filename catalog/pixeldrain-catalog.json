@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-23T02:08:25.958562Z",
+  "generatedAt": "2026-12-23T14:14:13.395826Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "annibale",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_ANNIBALE_A17_CN_20261223.zip",
+      "size": 8539618828,
+      "modifiedAt": "2026-12-23T14:13:50.500Z",
+      "url": "https://pixeldrain.com/u/UAZNTza9"
+    },
     {
       "project": "GamingPlus",
       "codename": "peridot",
