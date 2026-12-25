@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-24T21:30:19.512600Z",
+  "generatedAt": "2026-12-25T08:56:29.948111Z",
   "artifacts": [
     {
       "id": "1Dpfw0u6MnExuXBv76sHG-_yoAi3r1sdt",
@@ -36,6 +36,17 @@
       "size": 4530398486,
       "modifiedAt": "2026-12-20T17:43:17.153000Z",
       "url": "https://drive.google.com/file/d/14EDhO2UUqIuKT-6khJ4NfT4BlMgmswCB/view?usp=drivesdk"
+    },
+    {
+      "id": "1YFN_oibxjPIdteg0KY97CDSfwizRmZ6o",
+      "path": "GamingPlus/dada/OS4/DeadZone_GamingPlus_V1.2_DADA_A17_GL_20261220.zip",
+      "project": "GamingPlus",
+      "codename": "dada",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.2_DADA_A17_GL_20261220.zip",
+      "size": 7848608302,
+      "modifiedAt": "2026-12-20T11:52:38.399000Z",
+      "url": "https://drive.google.com/file/d/1YFN_oibxjPIdteg0KY97CDSfwizRmZ6o/view?usp=drivesdk"
     },
     {
       "id": "1SHW9YyBj4BtPHPNZd3ST4cbw0dipOwdh",
@@ -2326,5 +2337,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1736469b85c591cd8eacef2a94e3fc4196e6c6fc5d36e191f9f224425ec9c4249"
+  "scanAfter": "17dffa13ffe67242286700f08b9976b189dc2e267f86e7553af65a1d37ff51a6d"
 }
