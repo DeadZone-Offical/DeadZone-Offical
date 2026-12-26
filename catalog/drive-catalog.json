@@ -2,8 +2,30 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-26T08:35:25.413732Z",
+  "generatedAt": "2026-12-26T19:44:31.604398Z",
   "artifacts": [
+    {
+      "id": "1pJ3_0mfLQlHHT0XMy6-YRinAKmH1kKSZ",
+      "path": "GamingPlus/aurora/OS4/DeadZone_GamingPlus_V1.2_AURORA_A17_CN_20261224.zip",
+      "project": "GamingPlus",
+      "codename": "aurora",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.2_AURORA_A17_CN_20261224.zip",
+      "size": 7459602204,
+      "modifiedAt": "2026-12-23T23:13:48.916000Z",
+      "url": "https://drive.google.com/file/d/1pJ3_0mfLQlHHT0XMy6-YRinAKmH1kKSZ/view?usp=drivesdk"
+    },
+    {
+      "id": "1ezmV-JxL1UFMPQPm0gQH_e4GC6DyCOpm",
+      "path": "GamingPlus/guitar/OS3/DeadZone_GamingPlus_V1.2_GUITAR_A16_CN_20261223.zip",
+      "project": "GamingPlus",
+      "codename": "guitar",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.2_GUITAR_A16_CN_20261223.zip",
+      "size": 4555857617,
+      "modifiedAt": "2026-12-23T03:22:50.852000Z",
+      "url": "https://drive.google.com/file/d/1ezmV-JxL1UFMPQPm0gQH_e4GC6DyCOpm/view?usp=drivesdk"
+    },
     {
       "id": "1Dpfw0u6MnExuXBv76sHG-_yoAi3r1sdt",
       "path": "GamingPlus/peridot/OS4/DeadZone_GamingPlus_V1.2_PERIDOT_A17_CN_20261223.zip",
@@ -2348,5 +2370,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1b44ca35efe0635d758548aa664ddcda2c562ef943c07d45cc19391c7e62e8b0f"
+  "scanAfter": "00623d5a6ce3a05a324a16721b155be8608b09904ae90695d73645ab812ae3ea6"
 }
