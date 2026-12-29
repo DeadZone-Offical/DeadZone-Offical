@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2026-12-26T19:44:31.604398Z",
+  "generatedAt": "2026-12-29T20:28:21.465096Z",
   "artifacts": [
     {
       "id": "1pJ3_0mfLQlHHT0XMy6-YRinAKmH1kKSZ",
@@ -47,6 +47,17 @@
       "size": 6453959164,
       "modifiedAt": "2026-12-21T20:05:55.287000Z",
       "url": "https://drive.google.com/file/d/14xKKDMwMMkLSm8juos2GHu1RVxLV7fqR/view?usp=drivesdk"
+    },
+    {
+      "id": "1zGPvV7OD3vl6YuP9zVUVx_bbN-jYx0i0",
+      "path": "GamingPlus/breeze/OS3/DeadZone_GamingPlus_V1.2_BREEZE_A16_CN_20261221.zip",
+      "project": "GamingPlus",
+      "codename": "breeze",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.2_BREEZE_A16_CN_20261221.zip",
+      "size": 4733714108,
+      "modifiedAt": "2026-12-21T14:34:43.560000Z",
+      "url": "https://drive.google.com/file/d/1zGPvV7OD3vl6YuP9zVUVx_bbN-jYx0i0/view?usp=drivesdk"
     },
     {
       "id": "1hDrJBmKxuU_qM01iTU3KHeSg9H1vQJa0",
@@ -2370,5 +2381,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1721e5f9d15c617675924bab2b33f731445a1ea16e1bdbb16d1a0de00c1aa18e0"
+  "scanAfter": "173dc33ccbf5ea778d2cbce21dffa094edb280570f1cc1d1ddbc0196cd09e76a6"
 }
