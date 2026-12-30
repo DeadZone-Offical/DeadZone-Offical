@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-30T20:51:34.190570Z",
+  "generatedAt": "2026-12-30T21:57:31.612377Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "dash",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_DASH_A17_CN_20261230.zip",
+      "size": 7871250330,
+      "modifiedAt": "2026-12-30T21:57:09.802Z",
+      "url": "https://pixeldrain.com/u/tdQMZY1G"
+    },
     {
       "project": "GamingPlus",
       "codename": "zorn",
