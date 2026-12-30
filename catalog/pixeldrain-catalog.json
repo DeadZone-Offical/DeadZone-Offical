@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-30T21:57:31.612377Z",
+  "generatedAt": "2026-12-30T21:59:49.420736Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "dash",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_DASH_A17_CN_20261230.zip",
+      "size": 7871268664,
+      "modifiedAt": "2026-12-30T21:59:27.457Z",
+      "url": "https://pixeldrain.com/u/mtidAFmP"
+    },
     {
       "project": "GamingPlus",
       "codename": "dash",
