@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-30T20:35:23.793229Z",
+  "generatedAt": "2026-12-30T20:51:34.190570Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "zorn",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.2_ZORN_A16_CN_20261230.zip",
+      "size": 6556256263,
+      "modifiedAt": "2026-12-30T20:51:12.979Z",
+      "url": "https://pixeldrain.com/u/vZRuheC8"
+    },
     {
       "project": "GamingPlus",
       "codename": "dada",
