@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T13:38:03.427255Z",
+  "generatedAt": "2027-01-01T13:38:25.577611Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "onyx",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_ONYX_A16_GL_20270101.zip",
+      "size": 6475756212,
+      "modifiedAt": "2027-01-01T13:38:12.785Z",
+      "url": "https://pixeldrain.com/u/buchRfZd"
+    },
     {
       "project": "GamingPlus",
       "codename": "peridot",
