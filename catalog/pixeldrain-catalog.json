@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T20:38:38.963277Z",
+  "generatedAt": "2027-01-01T20:46:11.298509Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "flourite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_FLOURITE_A17_EU_20270101.zip",
+      "size": 6140866192,
+      "modifiedAt": "2027-01-01T20:45:55.306Z",
+      "url": "https://pixeldrain.com/u/uQ79mHWb"
+    },
     {
       "project": "GamingPlus",
       "codename": "nezha",
