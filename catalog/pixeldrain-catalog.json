@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T14:13:18.112140Z",
+  "generatedAt": "2027-01-01T14:38:15.379399Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "xuanyuan",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_XUANYUAN_A16_GL_20270101.zip",
+      "size": 8376992973,
+      "modifiedAt": "2027-01-01T14:37:58.579Z",
+      "url": "https://pixeldrain.com/u/Tv1xaDdh"
+    },
     {
       "project": "GamingPlus",
       "codename": "steppe",
