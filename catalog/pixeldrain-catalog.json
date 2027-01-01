@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T08:07:55.060838Z",
+  "generatedAt": "2027-01-01T09:39:30.709360Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "xuanyuan",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_XUANYUAN_A17_GL_20270101.zip",
+      "size": 8654791686,
+      "modifiedAt": "2027-01-01T09:39:14.382Z",
+      "url": "https://pixeldrain.com/u/za3wL5QB"
+    },
     {
       "project": "GamingPlus",
       "codename": "zorn",
