@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T14:49:31.459386Z",
+  "generatedAt": "2027-01-01T15:08:38.712569Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "popsicle",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_POPSICLE_A17_CN_20270101.zip",
+      "size": 9170566220,
+      "modifiedAt": "2027-01-01T15:08:02.248Z",
+      "url": "https://pixeldrain.com/u/bki5uPsC"
+    },
     {
       "project": "GamingPlus",
       "codename": "zircon",
