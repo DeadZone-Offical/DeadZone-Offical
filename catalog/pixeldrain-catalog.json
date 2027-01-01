@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T13:15:01.958753Z",
+  "generatedAt": "2027-01-01T13:16:34.967313Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "muyu",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_MUYU_A16_GL_20270101.zip",
+      "size": 5806378229,
+      "modifiedAt": "2027-01-01T13:16:18.600Z",
+      "url": "https://pixeldrain.com/u/FwwZvRhH"
+    },
     {
       "project": "GamingPlus",
       "codename": "myron",
