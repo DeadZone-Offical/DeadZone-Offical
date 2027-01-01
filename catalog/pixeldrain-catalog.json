@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T22:46:08.787306Z",
+  "generatedAt": "2027-01-01T23:48:30.453668Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "pandora",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_PANDORA_A17_CN_20270102.zip",
+      "size": 9174866985,
+      "modifiedAt": "2027-01-01T23:48:12.779Z",
+      "url": "https://pixeldrain.com/u/MLYCeF8K"
+    },
     {
       "project": "GamingPlus",
       "codename": "annibale",
