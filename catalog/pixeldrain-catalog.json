@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T13:07:16.151374Z",
+  "generatedAt": "2027-01-01T13:15:01.958753Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "myron",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_MYRON_A16_GL_20270101.zip",
+      "size": 7590083907,
+      "modifiedAt": "2027-01-01T13:14:44.596Z",
+      "url": "https://pixeldrain.com/u/NJ1JYMn1"
+    },
     {
       "project": "GamingPlus",
       "codename": "moon",
