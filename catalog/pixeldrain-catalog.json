@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T14:43:48.573100Z",
+  "generatedAt": "2027-01-01T14:49:31.459386Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "zircon",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_ZIRCON_A16_GL_20270101.zip",
+      "size": 5804438903,
+      "modifiedAt": "2027-01-01T14:49:15.923Z",
+      "url": "https://pixeldrain.com/u/JhwiNE68"
+    },
     {
       "project": "GamingPlus",
       "codename": "yupei",
