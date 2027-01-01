@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T13:24:23.745800Z",
+  "generatedAt": "2027-01-01T13:38:03.427255Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "peridot",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_PERIDOT_A16_GL_20270101.zip",
+      "size": 5532303924,
+      "modifiedAt": "2027-01-01T13:37:48.233Z",
+      "url": "https://pixeldrain.com/u/xZfkQEL1"
+    },
     {
       "project": "GamingPlus",
       "codename": "obsidian",
