@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T15:25:04.827586Z",
+  "generatedAt": "2027-01-01T15:59:54.566598Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "flourite",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_FLOURITE_A17_CN_20270101.zip",
+      "size": 6743270818,
+      "modifiedAt": "2027-01-01T15:59:41.759Z",
+      "url": "https://pixeldrain.com/u/4GHLsg1D"
+    },
     {
       "project": "GamingPlus",
       "codename": "popsicle",
