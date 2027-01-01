@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T03:24:16.697266Z",
+  "generatedAt": "2027-01-01T08:07:55.060838Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "zorn",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_ZORN_A16_CN_20270101.zip",
+      "size": 7856704917,
+      "modifiedAt": "2027-01-01T08:07:26.823Z",
+      "url": "https://pixeldrain.com/u/dLFvFi4x"
+    },
     {
       "project": "GamingPlus",
       "codename": "houji",
