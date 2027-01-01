@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2026-12-31T11:22:12.737433Z",
+  "generatedAt": "2027-01-01T01:33:22.503597Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_HOUJI_A17_CN_20270101.zip",
+      "size": 6809514101,
+      "modifiedAt": "2027-01-01T01:33:07.637Z",
+      "url": "https://pixeldrain.com/u/tB4FG2J7"
+    },
     {
       "project": "GamingPlus",
       "codename": "lake",
