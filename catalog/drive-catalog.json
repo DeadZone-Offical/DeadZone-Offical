@@ -2,7 +2,7 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2027-01-01T15:26:20.642304Z",
+  "generatedAt": "2027-01-01T17:17:22.447449Z",
   "artifacts": [
     {
       "id": "1qdbmYC3L02bpjKZKEaqenENe0uyxKtsi",
@@ -14,6 +14,17 @@
       "size": 5843111626,
       "modifiedAt": "2027-01-01T14:36:58.808000Z",
       "url": "https://drive.google.com/file/d/1qdbmYC3L02bpjKZKEaqenENe0uyxKtsi/view?usp=drivesdk"
+    },
+    {
+      "id": "1bW8cZQ5OP9d-9abUJibr-7oFwdDc3U9i",
+      "path": "GamingPlus/taiko/OS3/DeadZone_GamingPlus_V1.3_TAIKO_A16_GL_20270101.zip",
+      "project": "GamingPlus",
+      "codename": "taiko",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.3_TAIKO_A16_GL_20270101.zip",
+      "size": 4941124228,
+      "modifiedAt": "2027-01-01T14:16:53.405000Z",
+      "url": "https://drive.google.com/file/d/1bW8cZQ5OP9d-9abUJibr-7oFwdDc3U9i/view?usp=drivesdk"
     },
     {
       "id": "1KEN-jXGE0BZ2QdJorlhXA-dplZbaOSSw",
@@ -2502,5 +2513,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "1ab5e942462c16d4191a481628fec886d8798c6cfa08e989b0aa31bc511e2198a"
+  "scanAfter": "1bcc8d37b1f745ca9762efb7fb2aedbf37e5d9336a9aac563aa243023b2e6c777"
 }
