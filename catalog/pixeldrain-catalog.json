@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T12:50:47.739671Z",
+  "generatedAt": "2027-01-01T13:07:16.151374Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "moon",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_MOON_A16_GL_20270101.zip",
+      "size": 4211328334,
+      "modifiedAt": "2027-01-01T13:07:01.062Z",
+      "url": "https://pixeldrain.com/u/zSt5XguE"
+    },
     {
       "project": "GamingPlus",
       "codename": "koto",
