@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2027-01-01T12:49:22.770218Z",
+  "generatedAt": "2027-01-01T14:08:21.398077Z",
   "artifacts": [
+    {
+      "id": "1b_GChuPeLZoqwdevXmBbcoqshmx17Ico",
+      "path": "GamingPlus/nuwa/OS3/DeadZone_GamingPlus_V1.3_NUWA_A16_GL_20270101.zip",
+      "project": "GamingPlus",
+      "codename": "nuwa",
+      "os": "OS3",
+      "name": "DeadZone_GamingPlus_V1.3_NUWA_A16_GL_20270101.zip",
+      "size": 5893032656,
+      "modifiedAt": "2027-01-01T13:13:03.691000Z",
+      "url": "https://drive.google.com/file/d/1b_GChuPeLZoqwdevXmBbcoqshmx17Ico/view?usp=drivesdk"
+    },
     {
       "id": "1u7SIYK2-zXrDK-KWqZ-_SShXE3rC1LyA",
       "path": "GamingPlus/kunzite/OS3/DeadZone_GamingPlus_V1.3_KUNZITE_A16_GL_20270101.zip",
@@ -2425,5 +2436,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "11016f14462cc56f21947fb3be8a874dc970683a066c1a5a769cf7bfa7a1166cd"
+  "scanAfter": "1203472bd8d959751f434b61d26951bfb27bde2f126ee3913b561a88a77f455b1"
 }
