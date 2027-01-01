@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T22:00:57.881449Z",
+  "generatedAt": "2027-01-01T22:28:57.465142Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "myron",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_MYRON_A17_TW_20270102.zip",
+      "size": 7930351187,
+      "modifiedAt": "2027-01-01T22:28:37.434Z",
+      "url": "https://pixeldrain.com/u/E6KcyWF9"
+    },
     {
       "project": "GamingPlus",
       "codename": "annibale",
