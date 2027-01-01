@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T12:47:20.760867Z",
+  "generatedAt": "2027-01-01T12:50:47.739671Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "koto",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_KOTO_A16_GL_20270101.zip",
+      "size": 4974217050,
+      "modifiedAt": "2027-01-01T12:50:27.293Z",
+      "url": "https://pixeldrain.com/u/NfRHGBRt"
+    },
     {
       "project": "GamingPlus",
       "codename": "ishtar",
