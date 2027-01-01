@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T15:59:54.566598Z",
+  "generatedAt": "2027-01-01T16:39:47.708849Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "onyx",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_ONYX_A17_GL_20270101.zip",
+      "size": 6684268336,
+      "modifiedAt": "2027-01-01T16:39:34.133Z",
+      "url": "https://pixeldrain.com/u/Qd1YMzTz"
+    },
     {
       "project": "GamingPlus",
       "codename": "flourite",
