@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T17:16:31.780110Z",
+  "generatedAt": "2027-01-01T17:42:04.780990Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "pudding",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_PUDDING_A17_GL_20270101.zip",
+      "size": 7595541849,
+      "modifiedAt": "2027-01-01T17:41:51.774Z",
+      "url": "https://pixeldrain.com/u/uZAbJpSV"
+    },
     {
       "project": "GamingPlus",
       "codename": "annibale",
