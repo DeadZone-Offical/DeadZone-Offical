@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T13:46:00.356517Z",
+  "generatedAt": "2027-01-01T14:07:21.788315Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "songyuan",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_SONGYUAN_A16_GL_20270101.zip",
+      "size": 7933000077,
+      "modifiedAt": "2027-01-01T14:07:05.396Z",
+      "url": "https://pixeldrain.com/u/d87Uzqye"
+    },
     {
       "project": "GamingPlus",
       "codename": "piano",
