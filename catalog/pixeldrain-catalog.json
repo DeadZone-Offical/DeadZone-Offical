@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T01:33:22.503597Z",
+  "generatedAt": "2027-01-01T01:34:31.687889Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_HOUJI_A17_GL_20270101.zip",
+      "size": 6197324502,
+      "modifiedAt": "2027-01-01T01:34:16.707Z",
+      "url": "https://pixeldrain.com/u/F8VkTgBb"
+    },
     {
       "project": "GamingPlus",
       "codename": "houji",
