@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T01:36:20.358359Z",
+  "generatedAt": "2027-01-01T02:52:49.207355Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "peridot",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_PERIDOT_A17_CN_20270101.zip",
+      "size": 6526278965,
+      "modifiedAt": "2027-01-01T02:52:28.528Z",
+      "url": "https://pixeldrain.com/u/jmhsWpgZ"
+    },
     {
       "project": "GamingPlus",
       "codename": "dash",
