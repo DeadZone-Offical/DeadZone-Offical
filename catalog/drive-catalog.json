@@ -2,8 +2,19 @@
   "version": 1,
   "source": "DeadZoneDrive",
   "sourceFolderId": "10JPnmpweh7qDNMYRbijnG-uENb3EhQ4r",
-  "generatedAt": "2027-01-01T17:17:22.447449Z",
+  "generatedAt": "2027-01-02T14:02:18.208431Z",
   "artifacts": [
+    {
+      "id": "1qA4-lHTeH98CykVvSK21_S-EA8b62mFa",
+      "path": "GamingPlus/houji/OS4/DeadZone_GamingPlus_V1.3_HOUJI_A17_GL_20270101.zip",
+      "project": "GamingPlus",
+      "codename": "houji",
+      "os": "OS4",
+      "name": "DeadZone_GamingPlus_V1.3_HOUJI_A17_GL_20270101.zip",
+      "size": 6197330284,
+      "modifiedAt": "2027-01-01T21:21:30.993000Z",
+      "url": "https://drive.google.com/file/d/1qA4-lHTeH98CykVvSK21_S-EA8b62mFa/view?usp=drivesdk"
+    },
     {
       "id": "1qdbmYC3L02bpjKZKEaqenENe0uyxKtsi",
       "path": "GamingPlus/uke/OS3/DeadZone_GamingPlus_V1.3_UKE_A16_GL_20270101.zip",
@@ -2513,5 +2524,5 @@
       "url": "https://drive.google.com/file/d/167cKg6PvCldYpfWYjOCRFo4dS5kfVYVJ/view?usp=drivesdk"
     }
   ],
-  "scanAfter": "10789472b2e19414875a4b3d61b30997361d8318160414ccbad8486c60ab41bd8"
+  "scanAfter": "113e4353ecfbefdfd05b61af82cd2c32381322b6f332b346cf9a734dad3ef60c4"
 }
