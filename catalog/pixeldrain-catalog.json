@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-02T03:04:03.677324Z",
+  "generatedAt": "2027-01-02T15:17:06.597070Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "dada",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_DADA_A17_CN_20270102.zip",
+      "size": 8642323308,
+      "modifiedAt": "2027-01-02T15:16:35.583Z",
+      "url": "https://pixeldrain.com/u/xPZu4fzu"
+    },
     {
       "project": "GamingPlus",
       "codename": "annibale",
