@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-02T02:20:10.981625Z",
+  "generatedAt": "2027-01-02T03:04:03.677324Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "annibale",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_ANNIBALE_A17_CN_20270102.zip",
+      "size": 8585980692,
+      "modifiedAt": "2027-01-02T03:03:49.340Z",
+      "url": "https://pixeldrain.com/u/sgbC4cib"
+    },
     {
       "project": "GamingPlus",
       "codename": "houji",
