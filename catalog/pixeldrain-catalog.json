@@ -1,8 +1,17 @@
 {
   "version": 1,
   "source": "DeadZonePixelDrain",
-  "generatedAt": "2027-01-01T23:48:30.453668Z",
+  "generatedAt": "2027-01-02T00:09:08.096079Z",
   "artifacts": [
+    {
+      "project": "GamingPlus",
+      "codename": "onyx",
+      "os": "unknown",
+      "name": "DeadZone_GamingPlus_V1.3_ONYX_A17_CN_20270102.zip",
+      "size": 7797048222,
+      "modifiedAt": "2027-01-02T00:08:52.242Z",
+      "url": "https://pixeldrain.com/u/4a4eivd4"
+    },
     {
       "project": "GamingPlus",
       "codename": "pandora",
